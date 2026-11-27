@@ -45,6 +45,159 @@
     "capturedAt": "2026-10-17"
   },
   {
+    "region": "al",
+    "step": "01-structure-and-name",
+    "file": "guides/al/01-structure-and-name/01.webp",
+    "url": "https://www.sos.alabama.gov/business-entities/llcs",
+    "alt": "Alabama Secretary of State LLC page with the $200.00 Secretary of State filing fee for a domestic LLC highlighted",
+    "caption": "If you are weighing an LLC, note the $200 filing fee before you decide.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "al",
+    "step": "01-structure-and-name",
+    "file": "guides/al/01-structure-and-name/02.webp",
+    "url": "https://www.sos.alabama.gov/business-entities/llcs",
+    "alt": "Alabama Secretary of State LLC page with the sentence on the words an LLC name must contain highlighted",
+    "caption": "Check the words an LLC name must contain. A sole proprietor can trade under their own name.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "al",
+    "step": "02-register-business",
+    "file": "guides/al/02-register-business/01.webp",
+    "url": "https://www.sos.alabama.gov/administrative-services/trademarks",
+    "alt": "Alabama Secretary of State trademarks page with the sentence defining a trade name highlighted",
+    "caption": "Read how a trade name is registered with the Secretary of State. It is optional for a sole proprietor.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "al",
+    "step": "02-register-business",
+    "file": "guides/al/02-register-business/02.webp",
+    "url": "https://www.sos.alabama.gov/business-entities/llcs",
+    "alt": "Alabama Secretary of State LLC page with the sentence requiring a Certificate of Name Reservation before filing highlighted",
+    "caption": "For an LLC, reserve the name first, then file the Certificate of Formation.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "al",
+    "step": "02-register-business",
+    "file": "guides/al/02-register-business/03.webp",
+    "url": "https://www.revenue.alabama.gov/individual-corporate/alabama-business-privilege-tax-and-corporate-share-tax/",
+    "alt": "Alabama Department of Revenue business privilege tax page with the sentence on the exemption for tax of $100 or less highlighted",
+    "caption": "If you have an LLC, check the business privilege tax rules. No return is required when the tax is $100 or less.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "al",
+    "step": "04-sales-tax",
+    "file": "guides/al/04-sales-tax/01.webp",
+    "url": "https://www.revenue.alabama.gov/sales-use/state-sales-use-tax-rates/",
+    "alt": "Alabama Department of Revenue state sales and use tax rates page with the general 4% rate highlighted",
+    "caption": "Note the state rate of 4%. City and county sales taxes are added on top.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "al",
+    "step": "04-sales-tax",
+    "file": "guides/al/04-sales-tax/02.webp",
+    "url": "https://www.revenue.alabama.gov/sales-use/sales-tax/",
+    "alt": "Alabama Department of Revenue sales tax page with the sentence that returns are due by the 20th of the following month highlighted",
+    "caption": "File your return by the 20th of the month after each month's sales.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "al",
+    "step": "05-local-licence",
+    "file": "guides/al/05-local-licence/01.webp",
+    "url": "https://www.revenue.alabama.gov/business-license/business-privilege-tax/",
+    "alt": "Alabama Department of Revenue business privilege license page with the sentence that the county probate judge or license commissioner issues the license highlighted",
+    "caption": "Get your state and county license from the county probate judge or license commissioner.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "al",
+    "step": "05-local-licence",
+    "file": "guides/al/05-local-licence/02.webp",
+    "url": "https://www.revenue.alabama.gov/business-license/business-privilege-tax/",
+    "alt": "Alabama Department of Revenue business privilege license page with the sentence telling you to check with every city office highlighted",
+    "caption": "Cities issue their own licenses, so check with every city where you do business.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ar",
+    "step": "01-structure-and-name",
+    "file": "guides/ar/01-structure-and-name/01.webp",
+    "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/frequently-asked-questions-faqs/corporations-faqs",
+    "alt": "Arkansas Secretary of State corporations FAQ with the definition of a sole proprietorship highlighted",
+    "caption": "Read how the Secretary of State describes a sole proprietorship. Nothing is filed with the state to start one.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ar",
+    "step": "01-structure-and-name",
+    "file": "guides/ar/01-structure-and-name/02.webp",
+    "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc",
+    "alt": "Arkansas Secretary of State LLC forms and fees table with the Certificate of Organization row highlighted",
+    "caption": "Compare the LLC route. The Certificate of Organization costs $45 online or $50 on paper.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ar",
+    "step": "02-register-business",
+    "file": "guides/ar/02-register-business/01.webp",
+    "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/frequently-asked-questions-faqs/corporations-faqs",
+    "alt": "Arkansas Secretary of State corporations FAQ with the line about recording a business name with the county clerk highlighted",
+    "caption": "Record a sole proprietor's business name with your county clerk, not the Secretary of State.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ar",
+    "step": "02-register-business",
+    "file": "guides/ar/02-register-business/02.webp",
+    "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc",
+    "alt": "Arkansas Secretary of State LLC forms and fees table with the Certificate of Organization and fictitious name rows highlighted",
+    "caption": "File the Certificate of Organization to form an LLC for $45 online. A fictitious name costs $22.50 online.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ar",
+    "step": "02-register-business",
+    "file": "guides/ar/02-register-business/03.webp",
+    "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/franchise-tax-report-forms/",
+    "alt": "Arkansas Secretary of State franchise tax page with the Limited Liability Company row showing $150 highlighted",
+    "caption": "Pay the $150 LLC franchise tax to the Secretary of State by May 1 each year.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ar",
+    "step": "04-sales-tax",
+    "file": "guides/ar/04-sales-tax/01.webp",
+    "url": "https://www.dfa.arkansas.gov/office/taxes/excise-tax-administration/sales-use-tax/register-for-a-tax-account/",
+    "alt": "Arkansas DFA register for a tax account page with the apply link and the $50 permit fee highlighted",
+    "caption": "Apply for your sales tax permit through ATAP. The permit fee is $50, paid when you submit.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ar",
+    "step": "04-sales-tax",
+    "file": "guides/ar/04-sales-tax/02.webp",
+    "url": "https://www.dfa.arkansas.gov/office/taxes/excise-tax-administration/sales-use-tax/sales-use-tax-rates/state-sales-use-tax-rates/",
+    "alt": "Arkansas DFA state sales and use tax rates table with the 6.5% state rate row highlighted",
+    "caption": "Check the state rate of 6.5%. City and county rates are added on top.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ar",
+    "step": "05-local-licence",
+    "file": "guides/ar/05-local-licence/01.webp",
+    "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/frequently-asked-questions-faqs/business-services-faq",
+    "alt": "Arkansas Secretary of State business services FAQ with the answer on where to get a state business license highlighted",
+    "caption": "Check whether a state board or commission licenses what you sell. Then ask your city and county about local licenses.",
+    "capturedAt": "2026-11-27"
+  },
+  {
     "region": "az",
     "step": "01-structure-and-name",
     "file": "guides/az/01-structure-and-name/01.webp",
@@ -225,6 +378,132 @@
     "capturedAt": "2026-11-26"
   },
   {
+    "region": "co",
+    "step": "01-structure-and-name",
+    "file": "guides/co/01-structure-and-name/01.webp",
+    "url": "https://www.coloradosos.gov/pubs/info_center/fees/business.html",
+    "alt": "Colorado Secretary of State business fee schedule with the limited liability company Articles of Organization row highlighted",
+    "caption": "Note the $50 fee to file Articles of Organization if you choose an LLC. A sole proprietorship has no formation filing.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "co",
+    "step": "01-structure-and-name",
+    "file": "guides/co/01-structure-and-name/02.webp",
+    "url": "https://www.coloradosos.gov/pubs/business/businessHome.html",
+    "alt": "Colorado Secretary of State business home page with the name availability search link highlighted",
+    "caption": "Use the free name availability search to check an LLC name before you file.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "co",
+    "step": "02-register-business",
+    "file": "guides/co/02-register-business/01.webp",
+    "url": "https://www.coloradosos.gov/pubs/business/FAQs/tradeNames.html",
+    "alt": "Colorado Secretary of State trade names FAQ with the sentence that a Statement of Trade Name must be filed and paid for online highlighted",
+    "caption": "File your Statement of Trade Name online with the Secretary of State. There is no county filing.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "co",
+    "step": "02-register-business",
+    "file": "guides/co/02-register-business/02.webp",
+    "url": "https://www.coloradosos.gov/pubs/info_center/fees/business.html",
+    "alt": "Colorado Secretary of State business fee schedule with the Trade Name Statement and Trade Name Renewal rows highlighted",
+    "caption": "Pay $20 to file a trade name. A sole proprietor renews it each year for $5.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "co",
+    "step": "02-register-business",
+    "file": "guides/co/02-register-business/03.webp",
+    "url": "https://www.coloradosos.gov/pubs/business/FAQs/reports.html",
+    "alt": "Colorado Secretary of State periodic reports FAQ with the sentence about filing two months before or after the report month highlighted",
+    "caption": "If you have an LLC, file its $25 Periodic Report each year within two months either side of your report month.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "co",
+    "step": "05-local-licence",
+    "file": "guides/co/05-local-licence/01.webp",
+    "url": "https://www.coloradosos.gov/pubs/business/businessChecklist.html",
+    "alt": "Colorado Secretary of State checklist for new businesses with the line about contacting your city hall or county clerk for business licenses highlighted",
+    "caption": "Contact your city hall or county clerk to ask which local licenses you need.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ct",
+    "step": "01-structure-and-name",
+    "file": "guides/ct/01-structure-and-name/01.webp",
+    "url": "https://business.ct.gov/knowledge-base/articles/start-your-business/business-types-in-ct/choose-a-business-structure?language=en_US",
+    "alt": "Business.CT.gov Choose a business structure page with the sentence saying sole proprietorships file no forms highlighted",
+    "caption": "Connecticut does not ask a sole proprietor to file forms or pay fees to set up.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ct",
+    "step": "01-structure-and-name",
+    "file": "guides/ct/01-structure-and-name/02.webp",
+    "url": "https://business.ct.gov/knowledge-base/articles/domestic-limited-liability-companies-forms-and-fees?language=en_US",
+    "alt": "Business.CT.gov domestic LLC forms and fees table with the Certificate of Organization and Annual Report rows highlighted",
+    "caption": "If you are weighing an LLC, check the $120 filing fee and the $80 annual report.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ct",
+    "step": "02-register-business",
+    "file": "guides/ct/02-register-business/01.webp",
+    "url": "https://business.ct.gov/knowledge-base/articles/trade-names?language=en_US",
+    "alt": "Business.CT.gov Trade names page with the sentence about filing with the local town clerk highlighted",
+    "caption": "File your trade name with the clerk of the one town where you mainly do business.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ct",
+    "step": "02-register-business",
+    "file": "guides/ct/02-register-business/02.webp",
+    "url": "https://business.ct.gov/knowledge-base/articles/trade-names?language=en_US",
+    "alt": "Business.CT.gov Trade names page with the $20 filing fee sentence highlighted",
+    "caption": "The trade name filing fee is $20, paid to the town clerk.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ct",
+    "step": "02-register-business",
+    "file": "guides/ct/02-register-business/03.webp",
+    "url": "https://business.ct.gov/knowledge-base/articles/domestic-limited-liability-companies-forms-and-fees?language=en_US",
+    "alt": "Business.CT.gov domestic LLC forms and fees table with the Annual Report row highlighted",
+    "caption": "An LLC files an $80 annual report online between January 1 and March 31.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ct",
+    "step": "04-sales-tax",
+    "file": "guides/ct/04-sales-tax/01.webp",
+    "url": "https://portal.ct.gov/drs/sales-tax/tax-information",
+    "alt": "Connecticut Department of Revenue Services sales tax page with the $100 registration fee sentence highlighted",
+    "caption": "Register through myconneCT. The Sales and Use Tax Permit costs $100.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ct",
+    "step": "04-sales-tax",
+    "file": "guides/ct/04-sales-tax/02.webp",
+    "url": "https://portal.ct.gov/drs/sales-tax/tax-information",
+    "alt": "Connecticut Department of Revenue Services sales tax page with the sentence saying there are no local sales taxes highlighted",
+    "caption": "The state rate is 6.35% on most goods, with no local sales taxes on top.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ct",
+    "step": "05-local-licence",
+    "file": "guides/ct/05-local-licence/01.webp",
+    "url": "https://business.ct.gov/knowledge-base/articles/business-licenses-and-permits?language=en_US",
+    "alt": "Business.CT.gov Business licenses and permits page with the New Business Checklist link highlighted",
+    "caption": "Use the New Business Checklist to see which state licenses a business like yours needs.",
+    "capturedAt": "2026-11-27"
+  },
+  {
     "region": "fl",
     "step": "01-structure-and-name",
     "file": "guides/fl/01-structure-and-name/01.webp",
@@ -321,6 +600,69 @@
     "url": "https://dor.georgia.gov/taxes/business-taxes/sales-use-tax/tax-rates",
     "alt": "Georgia Department of Revenue tax rates page with the sentence on which rate applies highlighted",
     "caption": "Charge the rate for the county where your customer takes delivery.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ia",
+    "step": "01-structure-and-name",
+    "file": "guides/ia/01-structure-and-name/01.webp",
+    "url": "https://revenue.iowa.gov/taxes/file-my-taxes/business-taxes/starting-business",
+    "alt": "Iowa Department of Revenue Starting a Business page with the FEIN question opened and the sole proprietor line highlighted",
+    "caption": "Read the Department of Revenue's starting a business page. It explains what a sole proprietor with no employees needs.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ia",
+    "step": "01-structure-and-name",
+    "file": "guides/ia/01-structure-and-name/02.webp",
+    "url": "https://revenue.iowa.gov/taxes/file-my-taxes/business-taxes/starting-business",
+    "alt": "Iowa Department of Revenue Starting a Business page with the estimated income tax section opened and its first sentence highlighted",
+    "caption": "Iowa taxes your business profit on your own return, so plan for estimated income tax payments.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ia",
+    "step": "02-register-business",
+    "file": "guides/ia/02-register-business/01.webp",
+    "url": "https://washingtoncounty.iowa.gov/308/Trade-Name-Forms",
+    "alt": "Washington County, Iowa Recorder Trade Name Forms page with the sentence about recording trade names for sole proprietorships highlighted",
+    "caption": "Sole proprietors record a trade name with their county recorder. This example is Washington County; use your own county's page.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ia",
+    "step": "02-register-business",
+    "file": "guides/ia/02-register-business/02.webp",
+    "url": "https://washingtoncounty.iowa.gov/308/Trade-Name-Forms",
+    "alt": "Washington County, Iowa Recorder Trade Name Forms page with the recording fee sentence highlighted",
+    "caption": "Check the recording fee and download your county's trade name form.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ia",
+    "step": "04-sales-tax",
+    "file": "guides/ia/04-sales-tax/01.webp",
+    "url": "https://revenue.iowa.gov/taxes/business-permit-registration",
+    "alt": "Iowa Department of Revenue Business Permit Registration page with the online registration section opened and the Register Online link highlighted",
+    "caption": "Open Online Permit Business Registration and choose Register Online to apply through GovConnectIowa.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ia",
+    "step": "04-sales-tax",
+    "file": "guides/ia/04-sales-tax/02.webp",
+    "url": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/sales-use-tax-guide",
+    "alt": "Iowa Sales and Use Tax Guide with the sentence giving the 6% rate and the 1% local option sales tax highlighted",
+    "caption": "The state rate is 6%, and most places add a 1% local option sales tax.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ia",
+    "step": "05-local-licence",
+    "file": "guides/ia/05-local-licence/01.webp",
+    "url": "https://opportunityiowa.gov/business/small-business-entrepreneurs/small-business-resources/business-license-information-center",
+    "alt": "Iowa Economic Development Authority Business License Information Center page with the sentence saying Iowa has no general business license highlighted",
+    "caption": "Iowa has no general business license. Follow the link to the Business License Information Center to search by activity.",
     "capturedAt": "2026-11-27"
   },
   {
@@ -466,6 +808,123 @@
     "alt": "WhatIsMyIP.com home page with an example IPv4 address, its Copy button and the IPv6 address row highlighted",
     "caption": "Your IPv4 address is at the top (1). Click Copy beside it (2) to copy it. The row below (3) is your IPv6 address. If you see both, send both. This shot uses example addresses and hides the map.",
     "capturedAt": "2026-11-26"
+  },
+  {
+    "region": "ks",
+    "step": "01-structure-and-name",
+    "file": "guides/ks/01-structure-and-name/01.webp",
+    "url": "https://sos.ks.gov/businesses/register-a-business.html",
+    "alt": "Kansas Secretary of State Register a Business page with the sentence saying sole proprietors do not register highlighted",
+    "caption": "Note that sole proprietors do not register with the Kansas Secretary of State.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ks",
+    "step": "01-structure-and-name",
+    "file": "guides/ks/01-structure-and-name/02.webp",
+    "url": "https://sos.ks.gov/businesses/register-a-business.html",
+    "alt": "Kansas Secretary of State Register a Business page with the DL Articles of Organization form link highlighted",
+    "caption": "If you are weighing an LLC, open form DL to see the filing fee and what the articles ask for.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ks",
+    "step": "02-register-business",
+    "file": "guides/ks/02-register-business/01.webp",
+    "url": "https://sos.ks.gov/businesses/register-a-business.html",
+    "alt": "Kansas Secretary of State Register a Business page with the note that DBA and trade names are not registered highlighted",
+    "caption": "Note that Kansas does not register assumed, fictitious, trade or DBA names, so there is no name filing.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ks",
+    "step": "02-register-business",
+    "file": "guides/ks/02-register-business/02.webp",
+    "url": "https://sos.ks.gov/businesses/information-reports.html",
+    "alt": "Kansas Secretary of State Information Reports page with the April 15 due date for for-profit businesses highlighted",
+    "caption": "If you form an LLC, its information report is due by April 15 every second year.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ks",
+    "step": "04-sales-tax",
+    "file": "guides/ks/04-sales-tax/01.webp",
+    "url": "https://www.ksrevenue.gov/busregistration.html",
+    "alt": "Kansas Department of Revenue Business Registration page with the Business Tax Registration Online link highlighted",
+    "caption": "Start your sales tax registration online through the KDOR Customer Service Center.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ks",
+    "step": "04-sales-tax",
+    "file": "guides/ks/04-sales-tax/02.webp",
+    "url": "https://www.ksrevenue.gov/faqs-taxbusreg.html",
+    "alt": "Kansas Department of Revenue business registration FAQ with the answer that there is no registration fee highlighted",
+    "caption": "Note that there is no fee to register for Kansas sales tax.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ks",
+    "step": "04-sales-tax",
+    "file": "guides/ks/04-sales-tax/03.webp",
+    "url": "https://www.ksrevenue.gov/bustaxtypessales.html",
+    "alt": "Kansas Department of Revenue Sales (Retailers) page with the 6.5 percent state rate sentence highlighted",
+    "caption": "The state rate is 6.5%. City and county sales taxes are added on top.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ks",
+    "step": "05-local-licence",
+    "file": "guides/ks/05-local-licence/01.webp",
+    "url": "https://ksbiz.kansas.gov/plan/research-licenses-permits/",
+    "alt": "Kansas Business One Stop Research Licenses and Permits page with the advice to check with county and local government highlighted",
+    "caption": "Check the state list for your products, then ask your county and city about local permits.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "la",
+    "step": "01-structure-and-name",
+    "file": "guides/la/01-structure-and-name/01.webp",
+    "url": "https://www.sos.la.gov/business-services/forms-fee-schedule#accordion-item-af583fa2",
+    "alt": "Louisiana Secretary of State forms and fee schedule with the $125 LLC Articles of Organization row highlighted",
+    "caption": "If you are weighing an LLC, check the Articles of Organization fee on the Secretary of State's fee schedule.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "la",
+    "step": "01-structure-and-name",
+    "file": "guides/la/01-structure-and-name/02.webp",
+    "url": "https://www.sos.la.gov/business-services/forms-fee-schedule#accordion-item-8c7cc3ec",
+    "alt": "Louisiana Secretary of State forms and fee schedule with the $35 LLC annual report row highlighted",
+    "caption": "Check the yearly annual report fee an LLC pays in the same table.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "la",
+    "step": "02-register-business",
+    "file": "guides/la/02-register-business/01.webp",
+    "url": "https://www.sos.la.gov/business-services/frequently-asked-questions#accordion-item-83022cb3",
+    "alt": "Louisiana Secretary of State business FAQ with the sentence saying DBAs are filed with the parish clerk of court highlighted",
+    "caption": "Read where a DBA is filed: with your parish clerk of court, not the Secretary of State.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "la",
+    "step": "02-register-business",
+    "file": "guides/la/02-register-business/02.webp",
+    "url": "https://www.sos.la.gov/business-services/forms-fee-schedule#accordion-item-ae0e75a6",
+    "alt": "Louisiana Secretary of State forms and fee schedule with the $95 trade name registration row highlighted",
+    "caption": "The optional state trade name registration has its own fee on the Secretary of State's schedule.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "la",
+    "step": "05-local-licence",
+    "file": "guides/la/05-local-licence/01.webp",
+    "url": "https://geauxbiz.sos.la.gov/",
+    "alt": "geauxBIZ home page with the business license checklist link highlighted",
+    "caption": "Open the geauxBIZ business license checklist to list possible licenses for your industry and parish.",
+    "capturedAt": "2026-11-27"
   },
   {
     "region": "ma",
@@ -702,6 +1161,60 @@
     "capturedAt": "2026-11-27"
   },
   {
+    "region": "mn",
+    "step": "01-structure-and-name",
+    "file": "guides/mn/01-structure-and-name/01.webp",
+    "url": "https://www.revisor.mn.gov/statutes/cite/322C.0201",
+    "alt": "Minnesota Statutes section 322C.0201 with the sentence setting the $135 LLC filing payment highlighted",
+    "caption": "If you are weighing an LLC, check the filing fee set in state law before you decide.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "mn",
+    "step": "01-structure-and-name",
+    "file": "guides/mn/01-structure-and-name/02.webp",
+    "url": "https://www.revisor.mn.gov/statutes/cite/322C.0208",
+    "alt": "Minnesota Statutes section 322C.0208 with the December 31 annual renewal deadline highlighted",
+    "caption": "Note that an LLC files a renewal by December 31 each year, with no fee.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "mn",
+    "step": "02-register-business",
+    "file": "guides/mn/02-register-business/01.webp",
+    "url": "https://www.revisor.mn.gov/statutes/cite/333.01",
+    "alt": "Minnesota Statutes section 333.01 with the newspaper publication requirement for an assumed name certificate highlighted",
+    "caption": "Read the rule that an assumed name certificate is filed with the Secretary of State and then published.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "mn",
+    "step": "02-register-business",
+    "file": "guides/mn/02-register-business/02.webp",
+    "url": "https://www.revisor.mn.gov/statutes/cite/333.055",
+    "alt": "Minnesota Statutes section 333.055 with the $30 assumed name filing fee highlighted",
+    "caption": "Check the assumed name filing fee and that the annual renewal has no fee.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "mn",
+    "step": "04-sales-tax",
+    "file": "guides/mn/04-sales-tax/01.webp",
+    "url": "https://www.revisor.mn.gov/statutes/cite/297A.62",
+    "alt": "Minnesota Statutes section 297A.62 with the 6.5 percent general sales tax rate highlighted",
+    "caption": "See the 6.5% general rate in state law. A further 0.375% in the next subdivision makes 6.875%.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "mn",
+    "step": "04-sales-tax",
+    "file": "guides/mn/04-sales-tax/02.webp",
+    "url": "https://www.revisor.mn.gov/statutes/cite/297A.66",
+    "alt": "Minnesota Statutes section 297A.66 with the $100,000 threshold for out-of-state sellers highlighted",
+    "caption": "Out-of-state sellers: check the 200 sales or $100,000 threshold for collecting Minnesota sales tax.",
+    "capturedAt": "2026-11-27"
+  },
+  {
     "region": "mo",
     "step": "01-structure-and-name",
     "file": "guides/mo/01-structure-and-name/01.webp",
@@ -771,6 +1284,42 @@
     "url": "https://dor.mo.gov/taxation/business/tax-types/sales-use/",
     "alt": "Missouri Department of Revenue Sales/Use Tax page with the sentence on the 4.225 percent state rate highlighted",
     "caption": "The state rate is 4.225%, and cities, counties and districts add local tax.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ms",
+    "step": "01-structure-and-name",
+    "file": "guides/ms/01-structure-and-name/01.webp",
+    "url": "https://www.dor.ms.gov/individual/individual-income-tax-frequently-asked-questions",
+    "alt": "Mississippi Department of Revenue individual income tax FAQ with the answer on the income tax rate highlighted",
+    "caption": "Check how Mississippi taxes your profit. The first $10,000 of taxable income is exempt, and the rate on the rest is changing, so confirm it for your tax year.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ms",
+    "step": "04-sales-tax",
+    "file": "guides/ms/04-sales-tax/01.webp",
+    "url": "https://www.dor.ms.gov/business/sales-use-tax/mississippi-sales-and-use-taxes",
+    "alt": "Mississippi Department of Revenue sales and use taxes page with the sentence requiring a permit before doing business highlighted",
+    "caption": "Get a sales tax permit from the Department of Revenue before you sell. The state rate is 7%.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ms",
+    "step": "04-sales-tax",
+    "file": "guides/ms/04-sales-tax/02.webp",
+    "url": "https://www.dor.ms.gov/business/sales-use-tax/registration-information-sales-and-use-tax-applicants",
+    "alt": "Mississippi Department of Revenue registration page with the sentence asking applicants to allow two weeks highlighted",
+    "caption": "Register online through TAP. Your permit comes by mail, so allow two weeks.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ms",
+    "step": "04-sales-tax",
+    "file": "guides/ms/04-sales-tax/03.webp",
+    "url": "https://www.dor.ms.gov/business/sales-use-tax/reporting-requirements",
+    "alt": "Mississippi Department of Revenue reporting requirements page with the sentence on the 20th day due date highlighted",
+    "caption": "File each return by the 20th of the month after the reporting period.",
     "capturedAt": "2026-11-27"
   },
   {
@@ -954,6 +1503,51 @@
     "capturedAt": "2026-10-18"
   },
   {
+    "region": "nm",
+    "step": "01-structure-and-name",
+    "file": "guides/nm/01-structure-and-name/01.webp",
+    "url": "https://biz.nm.gov/business-navigator/register-legal-business-structure/",
+    "alt": "New Mexico Business Portal page on registering a business structure with the sentence that sole proprietorships do not have to register highlighted",
+    "caption": "A sole proprietorship does not register with the Secretary of State. An LLC does.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "nm",
+    "step": "02-register-business",
+    "file": "guides/nm/02-register-business/01.webp",
+    "url": "https://www.sos.nm.gov/business-services/",
+    "alt": "New Mexico Secretary of State Business Services page with the notice that all business filings have moved online highlighted",
+    "caption": "File LLC articles of organization online. The Secretary of State no longer accepts paper filings.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "nm",
+    "step": "04-sales-tax",
+    "file": "guides/nm/04-sales-tax/01.webp",
+    "url": "https://www.tax.newmexico.gov/businesses/who-must-register-a-business/",
+    "alt": "New Mexico Taxation and Revenue Department page on who must register a business with the sentence that there is no fee to register highlighted",
+    "caption": "Register with the Taxation and Revenue Department for a Business Tax Identification Number. There is no fee.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "nm",
+    "step": "04-sales-tax",
+    "file": "guides/nm/04-sales-tax/02.webp",
+    "url": "https://www.tax.newmexico.gov/businesses/gross-receipts-overview/",
+    "alt": "New Mexico gross receipts overview page with the sentence that gross receipts tax is imposed on businesses highlighted",
+    "caption": "Gross receipts tax is imposed on your business. If you pass it on, state it separately on the invoice.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "nm",
+    "step": "04-sales-tax",
+    "file": "guides/nm/04-sales-tax/03.webp",
+    "url": "https://www.tax.newmexico.gov/businesses/determining-nexus/",
+    "alt": "New Mexico determining nexus page with the $100,000 taxable gross receipts threshold highlighted",
+    "caption": "Sellers with no physical presence register once they reach $100,000 of taxable gross receipts in the previous calendar year.",
+    "capturedAt": "2026-11-27"
+  },
+  {
     "region": "ns",
     "step": "01-structure-and-name",
     "file": "guides/ns/01-structure-and-name/01.webp",
@@ -1015,6 +1609,69 @@
     "alt": "Nunavut Legal Registries partnerships and business names page with the 60-day registration rule and the fee schedule link highlighted",
     "caption": "Register a business name with Nunavut Legal Registries within 60 days of first using it. The fee is $50.",
     "capturedAt": "2026-10-18"
+  },
+  {
+    "region": "nv",
+    "step": "01-structure-and-name",
+    "file": "guides/nv/01-structure-and-name/01.webp",
+    "url": "https://tax.nv.gov/manage-a-business/start-run-a-business/",
+    "alt": "Nevada Department of Taxation Start / Run a Business page with the Step 2: Apply for a Business License heading highlighted",
+    "caption": "Note that Nevada expects a State Business License from the Secretary of State, even for a sole proprietor.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "nv",
+    "step": "01-structure-and-name",
+    "file": "guides/nv/01-structure-and-name/02.webp",
+    "url": "https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada/",
+    "alt": "Nevada Department of Taxation Income Tax in Nevada section with the sentence saying the state does not impose an income tax on individuals highlighted",
+    "caption": "Nevada has no state income tax on individuals. You still pay federal income tax.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "nv",
+    "step": "02-register-business",
+    "file": "guides/nv/02-register-business/01.webp",
+    "url": "https://www.clarkcountynv.gov/government/elected_officials/county_clerk/fictitious-firm-name",
+    "alt": "Clark County Clerk Fictitious Firm Name page with the sentence about renewing every five years highlighted",
+    "caption": "File a fictitious firm name with your county clerk. This example is Clark County, where it is renewed every five years.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "nv",
+    "step": "02-register-business",
+    "file": "guides/nv/02-register-business/02.webp",
+    "url": "https://www.clarkcountynv.gov/government/elected_officials/county_clerk/fees",
+    "alt": "Clark County Clerk fee schedule with the fictitious firm name filing row and its $25.00 fee highlighted",
+    "caption": "Check your county clerk's fee. Clark County charges $25 to file or renew (seen November 2026; confirm current fee).",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "nv",
+    "step": "04-sales-tax",
+    "file": "guides/nv/04-sales-tax/01.webp",
+    "url": "https://tax.nv.gov/manage-a-business/start-run-a-business/",
+    "alt": "Nevada Department of Taxation Start / Run a Business page with the Step 3: Apply for Required Tax Permits heading and the My Nevada Tax link highlighted",
+    "caption": "Apply for your sales tax permit online at My Nevada Tax. You need your State Business License first.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "nv",
+    "step": "04-sales-tax",
+    "file": "guides/nv/04-sales-tax/02.webp",
+    "url": "https://tax.nv.gov/manage-a-business/start-run-a-business/",
+    "alt": "Nevada Department of Taxation Business Registration Fees table with the sales tax permit per location row highlighted",
+    "caption": "The sales tax permit costs $15 per location (seen November 2026; confirm current fee).",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "nv",
+    "step": "04-sales-tax",
+    "file": "guides/nv/04-sales-tax/03.webp",
+    "url": "https://tax.nv.gov/tax-types/sales-tax-use-tax/",
+    "alt": "Nevada Department of Taxation Sales Tax and Use Tax page with the Tax Rates section open and the 6.85% base rate sentence highlighted",
+    "caption": "The base state rate is 6.85%. Counties add their own taxes, so check the rate sheet for your county.",
+    "capturedAt": "2026-11-27"
   },
   {
     "region": "ny",
@@ -1080,6 +1737,78 @@
     "capturedAt": "2026-11-27"
   },
   {
+    "region": "ok",
+    "step": "01-structure-and-name",
+    "file": "guides/ok/01-structure-and-name/01.webp",
+    "url": "https://oklahoma.gov/sos/businesses/business-services/business-organization-structures.html",
+    "alt": "Oklahoma Secretary of State Business Organization Structures page with the sole proprietorship description highlighted",
+    "caption": "Read the Secretary of State's overview of a sole proprietorship, the simplest way to start.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ok",
+    "step": "01-structure-and-name",
+    "file": "guides/ok/01-structure-and-name/02.webp",
+    "url": "https://oklahoma.gov/sos/businesses/business-services/fees.html",
+    "alt": "Oklahoma Secretary of State fee table with the Articles of Organization for an Oklahoma LLC row highlighted",
+    "caption": "If you are weighing an LLC, check the $100 Articles of Organization fee in the fee table.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ok",
+    "step": "02-register-business",
+    "file": "guides/ok/02-register-business/01.webp",
+    "url": "https://oklahoma.gov/sos/businesses/business-services/fees.html",
+    "alt": "Oklahoma Secretary of State fee table with the Trade Name row highlighted",
+    "caption": "A Trade Name Report filed with the Secretary of State costs $25.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ok",
+    "step": "02-register-business",
+    "file": "guides/ok/02-register-business/02.webp",
+    "url": "https://oklahoma.gov/sos/businesses/business-services/fees.html",
+    "alt": "Oklahoma Secretary of State fee table with the Annual Certificates for an Oklahoma or foreign LLC row highlighted",
+    "caption": "If you form an LLC, budget $25 each year for its annual certificate.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ok",
+    "step": "04-sales-tax",
+    "file": "guides/ok/04-sales-tax/01.webp",
+    "url": "https://oklahoma.gov/tax/businesses/sales-use-tax.html",
+    "alt": "Oklahoma Tax Commission sales and use tax page with the sentence giving the 4.5% state rate highlighted",
+    "caption": "The state sales tax rate is 4.5%. County and city sales taxes are added on top.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ok",
+    "step": "04-sales-tax",
+    "file": "guides/ok/04-sales-tax/02.webp",
+    "url": "https://oklahoma.gov/business/operate/licenses-and-permits.html",
+    "alt": "Oklahoma Business Hub licenses and permits page with the sales tax permit cost of $20 plus a handling fee highlighted",
+    "caption": "Register through the Tax Commission's portal. The permit costs $20 plus a handling fee.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ok",
+    "step": "05-local-licence",
+    "file": "guides/ok/05-local-licence/01.webp",
+    "url": "https://oklahoma.gov/business/operate/licenses-and-permits.html",
+    "alt": "Oklahoma Business Hub licenses and permits page with the Common Licensing Requirements by Industry heading highlighted",
+    "caption": "Pick your type of business to see common state licensing requirements.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ok",
+    "step": "05-local-licence",
+    "file": "guides/ok/05-local-licence/02.webp",
+    "url": "https://oklahoma.gov/business/operate/licenses-and-permits.html",
+    "alt": "Oklahoma Business Hub licenses and permits page with the sentence about city licensing highlighted",
+    "caption": "Ask your city whether it requires a local business license.",
+    "capturedAt": "2026-11-27"
+  },
+  {
     "region": "on",
     "step": "01-structure-and-name",
     "file": "guides/on/01-structure-and-name/01.webp",
@@ -1123,6 +1852,69 @@
     "alt": "City of Toronto business regulations page with the list of businesses that do not need a licence open and the retail stores item highlighted",
     "caption": "Each city sets its own rules. Toronto, for example, says retail stores selling new, non-food items do not need a municipal operating licence. Look up your own city or town's licensing page in the same way.",
     "capturedAt": "2026-10-06"
+  },
+  {
+    "region": "or",
+    "step": "01-structure-and-name",
+    "file": "guides/or/01-structure-and-name/01.webp",
+    "url": "https://sos.oregon.gov/business/Pages/obr-business-types.aspx",
+    "alt": "Oregon Secretary of State Business Types page with the sentence describing a sole proprietorship highlighted",
+    "caption": "Open the Sole Proprietorships section on the Secretary of State's Business Types page. It is the simplest way to start.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "or",
+    "step": "01-structure-and-name",
+    "file": "guides/or/01-structure-and-name/02.webp",
+    "url": "https://sos.oregon.gov/business/Pages/obr-business-types.aspx",
+    "alt": "Oregon Secretary of State Business Types page with the sentence describing a limited liability company highlighted",
+    "caption": "Read the Oregon Limited Liability Company section if you are thinking about an LLC.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "or",
+    "step": "02-register-business",
+    "file": "guides/or/02-register-business/01.webp",
+    "url": "https://sos.oregon.gov/business/Pages/faq.aspx",
+    "alt": "Oregon Secretary of State business FAQ with the answer on when a renewal is due highlighted",
+    "caption": "Open \"When is my renewal due?\" in the Secretary of State's FAQ. An assumed business name renews every two years and an LLC every year.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "or",
+    "step": "02-register-business",
+    "file": "guides/or/02-register-business/02.webp",
+    "url": "https://sos.oregon.gov/business/register/Pages/domestic-limited-liability-companies-forms.aspx",
+    "alt": "Oregon Limited Liability Companies forms page with the registered agent requirement highlighted",
+    "caption": "Read the registered agent rule before you file Articles of Organization. The agent needs a physical street address in Oregon.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "or",
+    "step": "04-sales-tax",
+    "file": "guides/or/04-sales-tax/01.webp",
+    "url": "https://www.oregon.gov/dor/programs/businesses/Pages/sales-tax.aspx",
+    "alt": "Oregon Department of Revenue sales tax page with the paragraph saying Oregon has no general sales tax highlighted",
+    "caption": "Read the Department of Revenue's statement that Oregon has no general sales tax, so there is no permit to get.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "or",
+    "step": "04-sales-tax",
+    "file": "guides/or/04-sales-tax/02.webp",
+    "url": "https://www.oregon.gov/dor/programs/businesses/Pages/corporate-activity-tax.aspx",
+    "alt": "Oregon Department of Revenue Corporate Activity Tax page with the $750,000 exclusion row highlighted",
+    "caption": "Open \"Who is subject to the CAT?\" on the Corporate Activity Tax page. A business with $750,000 or less of Oregon commercial activity is excluded.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "or",
+    "step": "05-local-licence",
+    "file": "guides/or/05-local-licence/01.webp",
+    "url": "https://apps.oregon.gov/SOS/LicenseDirectory",
+    "alt": "Oregon Business Xpress License Directory page with the Start Your License Search heading highlighted",
+    "caption": "Search the Business Xpress License Directory by keyword to see whether what you sell needs a state license, then check with your city and county.",
+    "capturedAt": "2026-11-27"
   },
   {
     "region": "pa",
@@ -1303,6 +2095,105 @@
     "alt": "Montréal get an occupancy permit page for Le Plateau-Mont-Royal with the sentence about using part of your home for professional purposes highlighted",
     "caption": "Each municipality sets its own rules. In Montréal, a certificate of occupancy is needed to use part of your home for professional purposes, and fees vary by borough. Check with your own municipality or borough.",
     "capturedAt": "2026-10-18"
+  },
+  {
+    "region": "sc",
+    "step": "01-structure-and-name",
+    "file": "guides/sc/01-structure-and-name/01.webp",
+    "url": "https://sos.sc.gov/online-filings/business-entities",
+    "alt": "South Carolina Secretary of State Business Entities page with the sentence about sole proprietorships highlighted",
+    "caption": "A sole proprietorship does not file with the Secretary of State, so there is nothing to register to start.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "sc",
+    "step": "01-structure-and-name",
+    "file": "guides/sc/01-structure-and-name/02.webp",
+    "url": "https://sos.sc.gov/faqs-about-business-entities",
+    "alt": "Secretary of State business entities FAQ with the answer about exclusive rights to a business name highlighted",
+    "caption": "If you are weighing an LLC, note that filing one does not give you an exclusive right to the name.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "sc",
+    "step": "02-register-business",
+    "file": "guides/sc/02-register-business/01.webp",
+    "url": "https://scbos.sc.gov/business-compliance/registrations/doing-business-dba",
+    "alt": "SC Business One Stop Doing Business As page with the sentence saying the state does not register DBAs highlighted",
+    "caption": "South Carolina does not register DBAs, so start with your city or county.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "sc",
+    "step": "02-register-business",
+    "file": "guides/sc/02-register-business/02.webp",
+    "url": "https://scbos.sc.gov/business-compliance/registrations/doing-business-dba",
+    "alt": "SC Business One Stop Doing Business As page with the How to use a DBA in South Carolina heading highlighted",
+    "caption": "Follow the list: check the name, record it on your local license, and list it on your tax and EIN applications.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "sc",
+    "step": "02-register-business",
+    "file": "guides/sc/02-register-business/03.webp",
+    "url": "https://sos.sc.gov/faqs-about-business-entities",
+    "alt": "Secretary of State business entities FAQ with the answer saying the office does not register DBA or trade names highlighted",
+    "caption": "The Secretary of State confirms it does not register DBA or trade names. It files LLCs.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "sc",
+    "step": "04-sales-tax",
+    "file": "guides/sc/04-sales-tax/01.webp",
+    "url": "https://dor.sc.gov/businesses/apply-business-tax-account/licensing-retail-license",
+    "alt": "SCDOR licensing page with the Retail License fee of $50 highlighted in the license table",
+    "caption": "The Retail License costs $50 per location (seen November 2026; confirm current fee).",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "sc",
+    "step": "04-sales-tax",
+    "file": "guides/sc/04-sales-tax/02.webp",
+    "url": "https://dor.sc.gov/businesses/apply-business-tax-account/licensing-retail-license",
+    "alt": "SCDOR licensing page with the Business Tax Application on MyDORWAY link highlighted",
+    "caption": "Apply with the Business Tax Application on MyDORWAY.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "sc",
+    "step": "04-sales-tax",
+    "file": "guides/sc/04-sales-tax/03.webp",
+    "url": "https://dor.sc.gov/sales-use-tax-index/sales-tax",
+    "alt": "SCDOR Sales Tax page with the sentence giving the 6% statewide rate highlighted",
+    "caption": "The statewide rate is 6%. Counties can add local sales taxes on top.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "sc",
+    "step": "04-sales-tax",
+    "file": "guides/sc/04-sales-tax/04.webp",
+    "url": "https://dor.sc.gov/sales-use-tax-index/sales-tax/remote-sellers",
+    "alt": "SCDOR remote sellers page with the $100,000 gross revenue threshold highlighted",
+    "caption": "Sellers outside South Carolina need a Retail License once sales into the state exceed $100,000.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "sc",
+    "step": "05-local-licence",
+    "file": "guides/sc/05-local-licence/01.webp",
+    "url": "https://scbos.sc.gov/business-compliance/licenses/business-license",
+    "alt": "SC Business One Stop business license page with the sentence saying there is no statewide business license highlighted",
+    "caption": "South Carolina has no statewide business license. Your county or city issues it.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "sc",
+    "step": "05-local-licence",
+    "file": "guides/sc/05-local-licence/02.webp",
+    "url": "https://scbos.sc.gov/business-compliance/licenses/business-license",
+    "alt": "SC Business One Stop business license page with the Step 1 heading about checking your location highlighted",
+    "caption": "Start by checking whether your city and county each require a license.",
+    "capturedAt": "2026-11-27"
   },
   {
     "region": "shared-ca",
@@ -1518,6 +2409,78 @@
     "url": "https://gov.texas.gov/business/page/business-permits-office",
     "alt": "Texas Business Permit Office page with the General Business License section highlighted",
     "caption": "Read the General Business License section. Texas has no general license, so check the licenses guide and your city and county instead.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ut",
+    "step": "01-structure-and-name",
+    "file": "guides/ut/01-structure-and-name/01.webp",
+    "url": "https://commerce.utah.gov/corporations/business-entities/dba/",
+    "alt": "Utah Division of Corporations DBA page with the sole proprietor description highlighted",
+    "caption": "Read how the Division of Corporations describes a sole proprietor, including personal liability for debts.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ut",
+    "step": "01-structure-and-name",
+    "file": "guides/ut/01-structure-and-name/02.webp",
+    "url": "https://commerce.utah.gov/corporations/business-entities/business-name-conventions-and-policies/",
+    "alt": "Utah business name conventions page with the limited liability company name rule highlighted",
+    "caption": "Check the words an LLC name must include, and the rule for DBA names just above it.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ut",
+    "step": "02-register-business",
+    "file": "guides/ut/02-register-business/01.webp",
+    "url": "https://commerce.utah.gov/corporations/business-entities/dba/",
+    "alt": "Utah Division of Corporations Doing Business As page with the page heading highlighted",
+    "caption": "Start on the Division of Corporations DBA page to register an assumed name with the state.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ut",
+    "step": "02-register-business",
+    "file": "guides/ut/02-register-business/02.webp",
+    "url": "https://commerce.utah.gov/corporations/business-entities/domestic-limited-liability-company/",
+    "alt": "Utah Division of Corporations Domestic Limited Liability Company page with the page heading highlighted",
+    "caption": "If you chose an LLC, start on the Domestic Limited Liability Company page instead.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ut",
+    "step": "02-register-business",
+    "file": "guides/ut/02-register-business/03.webp",
+    "url": "https://commerce.utah.gov/corporations/faqs/how-to-renew-a-business/",
+    "alt": "Utah Division of Corporations renewal page with the renewal due dates highlighted",
+    "caption": "Note when you renew: every year for an LLC, every 3 years for a DBA.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ut",
+    "step": "04-sales-tax",
+    "file": "guides/ut/04-sales-tax/01.webp",
+    "url": "https://tax.utah.gov/business/sales-tax/sales/",
+    "alt": "Utah State Tax Commission sales and use tax page with the Taxpayer Access Point application line highlighted",
+    "caption": "Apply for your sales tax license through Taxpayer Access Point.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ut",
+    "step": "04-sales-tax",
+    "file": "guides/ut/04-sales-tax/02.webp",
+    "url": "https://tax.utah.gov/business/sales-tax/other-sales-tax/out-of-state-remote-sellers/",
+    "alt": "Utah State Tax Commission remote sellers page with the $100,000 gross revenue threshold highlighted",
+    "caption": "Sellers outside Utah must collect once sales into Utah pass $100,000 in gross revenue.",
+    "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ut",
+    "step": "05-local-licence",
+    "file": "guides/ut/05-local-licence/01.webp",
+    "url": "https://commerce.utah.gov/2021/11/15/business-licensing/",
+    "alt": "Utah Department of Commerce business licensing page with the city, town or county license requirement highlighted",
+    "caption": "Find your city, town or county in the list and ask its office about a business license.",
     "capturedAt": "2026-11-27"
   },
   {
