@@ -143,7 +143,11 @@
     "country": "US",
     "code": "AL",
     "name": "Alabama",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; shared step 13 resale certificate wording does not match Alabama."
   },
   {
     "id": "us-ak",
@@ -168,7 +172,11 @@
     "country": "US",
     "code": "AR",
     "name": "Arkansas",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; county DBA fee confirmed for Saline County only; SOS FAQ and franchise tax page disagree on who collects franchise tax."
   },
   {
     "id": "us-ca",
@@ -186,14 +194,22 @@
     "country": "US",
     "code": "CO",
     "name": "Colorado",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; sales tax page not captured."
   },
   {
     "id": "us-ct",
     "country": "US",
     "code": "CT",
     "name": "Connecticut",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "high",
+    "note": "Researched 2026-11-27; no counties, so steps 2 and 5 point to town offices."
   },
   {
     "id": "us-de",
@@ -272,28 +288,44 @@
     "country": "US",
     "code": "IA",
     "name": "Iowa",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; fees from statute and Department of Revenue; sos.iowa.gov blocked, step 2 shots use a county recorder page and its link is unchecked."
   },
   {
     "id": "us-ks",
     "country": "US",
     "code": "KS",
     "name": "Kansas",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "high",
+    "note": "Researched 2026-11-27; Kansas has no DBA registration."
   },
   {
     "id": "us-ky",
     "country": "US",
     "code": "KY",
     "name": "Kentucky",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "high",
+    "note": "Researched 2026-11-27; no screenshots because ky.gov blocks headless browsers."
   },
   {
     "id": "us-la",
     "country": "US",
     "code": "LA",
     "name": "Louisiana",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; parish DBA fee and sales tax registration fee not stated officially; step 4 not captured."
   },
   {
     "id": "us-me",
@@ -340,14 +372,22 @@
     "country": "US",
     "code": "MN",
     "name": "Minnesota",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; fees from Minnesota Statutes because sos.mn.gov, revenue.state.mn.us and mn.gov block automated requests."
   },
   {
     "id": "us-ms",
     "country": "US",
     "code": "MS",
     "name": "Mississippi",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; sos.ms.gov HTML blocked; annual report due date unconfirmed; step 2 not captured."
   },
   {
     "id": "us-mo",
@@ -379,7 +419,11 @@
     "country": "US",
     "code": "NV",
     "name": "Nevada",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; nvsos.gov and leg.state.nv.us blocked; EIN wanted before the State Business License."
   },
   {
     "id": "us-nh",
@@ -404,7 +448,11 @@
     "country": "US",
     "code": "NM",
     "name": "New Mexico",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; LLC $50 from statute only (SOS portal blocked); no LLC annual report found but not confirmed by SOS; sole proprietor DBA filing not confirmed."
   },
   {
     "id": "us-ny",
@@ -450,14 +498,22 @@
     "country": "US",
     "code": "OK",
     "name": "Oklahoma",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "high",
+    "note": "Researched 2026-11-27; Oklahoma wants an EIN before state registration, which differs from the shared step order."
   },
   {
     "id": "us-or",
     "country": "US",
     "code": "OR",
     "name": "Oregon",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; no state sales tax."
   },
   {
     "id": "us-pa",
@@ -482,7 +538,11 @@
     "country": "US",
     "code": "SC",
     "name": "South Carolina",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; no blocked sites; absence of an LLC annual report not confirmed."
   },
   {
     "id": "us-sd",
@@ -518,7 +578,11 @@
     "country": "US",
     "code": "UT",
     "name": "Utah",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "high",
+    "note": "Researched 2026-11-27."
   },
   {
     "id": "us-vt",
