@@ -1,6 +1,6 @@
-# US Spanish glossary
+# Spanish glossary (US and Canada)
 
-Terms the Spanish guides must use, so every guide says the same thing the same way. Style rules (usted, infinitive titles, number format) are in the `writing-style` skill, section "US Spanish (es-US)". Add a term here whenever you settle on one.
+Terms the Spanish guides must use, so every guide says the same thing the same way. Style rules (usted, infinitive titles, number format) are in the `writing-style` skill, section "Spanish (es-US, es-CA)". Add a term here whenever you settle on one.
 
 Rules specific to translations:
 
@@ -160,3 +160,80 @@ Rules specific to translations:
 | certificate of formation (NJ, WA) | certificado de constitución (Certificate of Formation) | same as TX |
 | processing fee (WA) | cargo de procesamiento | |
 | security breach | violación de seguridad | |
+
+## Canada
+
+Canadian bodies have no official Spanish names: keep the English name (French in Quebec) with a Spanish explanation the first time in a guide. The French glossary (`content/translations/fr/glossary.md`) lists each province's official names.
+
+| English | Spanish | Notes |
+|---|---|---|
+| Canada Revenue Agency (CRA) | Canada Revenue Agency (CRA, la agencia tributaria federal de Canadá) | then "la CRA" |
+| My Business Account | My Business Account (su cuenta de empresa en la CRA) | |
+| Business Registration Online (BRO) | Business Registration Online (BRO, el registro en línea de la CRA) | |
+| Business Number (BN) | Business Number (BN, número de empresa) | then "su BN" |
+| program account | cuenta de programa | |
+| GST | GST (impuesto federal sobre bienes y servicios) | |
+| HST | HST (impuesto armonizado sobre las ventas) | |
+| GST/HST | GST/HST | |
+| PST (BC, SK) | PST (impuesto provincial sobre las ventas) | |
+| RST (Manitoba) | RST (impuesto sobre las ventas al por menor) | |
+| QST | QST (impuesto sobre las ventas de Quebec) | |
+| input tax credit (ITC) | crédito por impuesto soportado (ITC) | |
+| small supplier | pequeño proveedor (small supplier) | |
+| registrant | persona inscrita | |
+| calendar quarter | trimestre calendario | |
+| Revenu Québec, Registraire des entreprises, clicSÉQUR | same, in French, with a Spanish explanation the first time | |
+| Quebec enterprise number (NEQ) | NEQ (número de empresa de Quebec) | |
+| sole proprietorship (Canada) | empresa individual (sole proprietorship) | same as US |
+| corporation / incorporate | corporación / constituir una corporación | |
+| business name registration | registro del nombre comercial | |
+| trade name (AB) | trade name (nombre comercial) | Alberta's own term |
+| NUANS report | informe NUANS | |
+| municipal business licence | licencia comercial municipal | |
+| home-based business / home occupation permit | negocio en casa / permiso de ocupación en el hogar | |
+| development permit | permiso de desarrollo | |
+| bylaw | reglamento municipal | |
+| T1 income tax return | declaración de impuestos T1 | |
+| instalments | pagos a cuenta | |
+| chequing account | cuenta corriente | Canada |
+| PIPEDA | PIPEDA (ley federal de privacidad) | |
+| CASL | CASL (ley canadiense contra el correo no deseado) | |
+| Quebec Law 25 | Ley 25 de Quebec | |
+| Competition Bureau | Competition Bureau (la oficina federal de competencia) | |
+| Health Canada | Health Canada (el ministerio federal de salud) | |
+| Consumer Packaging and Labelling Act | Consumer Packaging and Labelling Act (ley de empaquetado y etiquetado) | |
+| bilingual labelling | etiquetado bilingüe (inglés y francés) | |
+| Consumer Protection Act | Consumer Protection Act (ley de protección del consumidor) | |
+| registry agent (AB) | agente de registros (registry agent) | |
+| Ontario Business Registry | Ontario Business Registry (el registro de empresas de Ontario) | |
+| ServiceOntario | ServiceOntario (la oficina de servicios del gobierno de Ontario) | |
+| Charter of the French language | Charte de la langue française (la ley que protege el idioma francés en Quebec) | |
+| declaration of registration (QC) | declaración de registro ("déclaration d'immatriculation") | |
+| Montréal / borough | Montreal / distrito (arrondissement) | |
+| vendor's licence (SK PST) | licencia de vendedor (vendor's licence) | |
+| home insurance (Canada) | seguro de vivienda | |
+| payouts | depósitos | |
+| BC Registry | BC Registry (el registro de empresas de Columbia Británica) | |
+| Name Request (BC) | Name Request (solicitud de nombre) | |
+| Corporate Registry (AB, SK) | Corporate Registry (el registro de empresas de <provincia>) | |
+| Manitoba Companies Office | Manitoba Companies Office (la oficina de registro de empresas de Manitoba) | feminine |
+| PIPA (AB, BC) | Personal Information Protection Act (PIPA, ley de protección de la información personal) | |
+| name reservation | reserva del nombre | |
+| GST, HST, PST, QST, RST (gender) | masculine: "el GST", "registrarse para el GST" | they're "impuestos"; always with the article: "su número del GST", "su cuenta del HST", "su declaración del GST", "sus números del GST y del QST"; "registrarse para el GST", never "en el GST" |
+| GST/HST account (checklist) | Abrir una cuenta del GST/HST ante la CRA | "registrarse ante la CRA", not "con la CRA" |
+| CRA account | cuenta de la CRA (CRA account) | English in brackets the first time in step 3 |
+| Separate from your business name (heading) | Distinto de su nombre comercial | step 3 |
+| Selling outside <province> (heading) | Vender fuera de <provincia> | step 4 |
+| Business Number in later steps | su Business Number | glossed only in step 3 |
+| CASL (gender) | la CASL | a law: "conformes a la CASL" |
+| PIPEDA sentence | Su negocio está sujeto a la ley federal de privacidad de Canadá, **PIPEDA**. | |
+| Consumer rules (heading) | Reglas de protección del consumidor | "reglas", not "normas" |
+| Check the current requirements with ... | Confirme los requisitos vigentes con ... | |
+| (checked November 2026) | (verificado en noviembre de 2026) | |
+| sole proprietor (Canada, step 8) | dueño único | same as US |
+| bookkeeping software | software de contabilidad | same as US |
+| form T2125, TP-80 | Formulario T2125, Formulario TP-80 | |
+| example business names | keep in English: "Jane's Gift Shop", "Jane Doe Consulting", "Boutique Jane" | screenshots show the English names |
+| linkLabel after the dash | lower case unless a proper name: "CRA — registro de empresas" | |
+| City Hall | ayuntamiento (City Hall) | |
+| personally liable | responder personalmente | |

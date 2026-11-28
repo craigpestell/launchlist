@@ -1,6 +1,6 @@
 import type { Dictionary } from "./en";
 
-/** Interface text in US Spanish (usted). Same keys as en.ts. */
+/** Interface text in Spanish (neutral, usted), for the US and Canadian guides. Same keys as en.ts. */
 const plural = (n: number, one: string, many = `${one}s`) =>
   `${n} ${n === 1 ? one : many}`;
 
@@ -26,7 +26,7 @@ export const es: Dictionary = {
     start: "Iniciar un negocio",
     startBlurb: (n: number, units: string) => `Listas para ${n} ${units}`,
     run: "Administrar su negocio",
-    runBlurb: "Productos de su tienda en línea",
+    runBlurb: "Número de teléfono, pagos y productos",
     runIntro: "Configure las herramientas que su negocio necesita, esté donde esté.",
     help: "Ayuda rápida",
     helpBlurb: "Tareas informáticas y de soporte comunes",
@@ -44,8 +44,8 @@ export const es: Dictionary = {
           "Cuentas de nómina, seguro de compensación para trabajadores, normas laborales y registros de empleo.",
       },
       {
-        title: "Vender en otros estados",
-        summary: "Cuándo cobrar el impuesto sobre las ventas a clientes fuera de su estado.",
+        title: "Vender en otros estados o provincias",
+        summary: "Cuándo cobrar el impuesto sobre las ventas a clientes fuera de su estado o provincia.",
       },
       {
         title: "Administrar un negocio desde casa",

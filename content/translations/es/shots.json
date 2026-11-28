@@ -723,5 +723,235 @@
     "alt": "Página \"Limited Liability Company\" de Sunbiz, de Florida, con las filas de las tarifas de los Articles of Organization y de la designación del agente registrado resaltadas",
     "caption": "¿Va a formar una LLC? Los Articles of Organization (artículos de organización) cuestan $100 (1) y la designación del agente registrado, $25 (2): $125 en total.",
     "source": "15c99a63c89f"
+  },
+  "guides/ab/01-structure-and-name/01.webp": {
+    "alt": "Página \"Register a business name\" del gobierno de Alberta, con la sección \"Types of business names\" y la descripción del trade name (nombre comercial) resaltadas",
+    "caption": "Lea la sección \"Types of business names\" (tipos de nombres comerciales) de Alberta. El trade name (nombre comercial) es lo que registra cuando opera con un nombre distinto de su propio nombre personal.",
+    "source": "3c0e2eadc84c"
+  },
+  "guides/ab/01-structure-and-name/02.webp": {
+    "alt": "Página \"Register a business name\" del gobierno de Alberta, con el paso para obtener un NUANS Business Name Report (informe NUANS de nombres comerciales) resaltado",
+    "caption": "Antes de registrarse, considere pedir un informe NUANS. Alberta lo recomienda para encontrar nombres parecidos, pero es opcional y los miembros de NUANS lo cobran.",
+    "source": "95b704ab3e51"
+  },
+  "guides/ab/02-register-business/01.webp": {
+    "alt": "Página \"Register a business name\" del gobierno de Alberta, con el enlace al formulario \"Declaration of Trade Name\" resaltado",
+    "caption": "Llene el formulario Declaration of Trade Name (declaración de nombre comercial) antes de ir a un agente de registros (registry agent). Las sociedades colectivas usan otro formulario.",
+    "source": "27f88e34ba79"
+  },
+  "guides/ab/02-register-business/02.webp": {
+    "alt": "Página \"Find a business registry\" del gobierno de Alberta, con la lista de registros básicos de nivel 1 y la nota de que las tarifas de servicio varían resaltadas",
+    "caption": "Busque un agente de registros que tramite los registros básicos, entre ellos los nombres comerciales. Las tarifas de servicio no están reguladas y varían de un agente a otro, así que pregunte el total antes de ir.",
+    "source": "27f71c92c921"
+  },
+  "guides/ab/05-municipal-licence/01.webp": {
+    "alt": "Página \"Open a retail business\" de la ciudad de Calgary, con las ventas en línea o por teléfono y las ventas al por menor desde casa resaltadas en la lista de negocios que necesitan licencia",
+    "caption": "Cada municipio fija sus propias reglas. Calgary, por ejemplo, incluye las ventas en línea o por teléfono y las ventas al por menor desde casa entre los negocios que necesitan licencia. Consulte de la misma forma las reglas de su ciudad o pueblo.",
+    "source": "20cb4b9094ed"
+  },
+  "guides/bc/01-structure-and-name/01.webp": {
+    "alt": "Página de Name Request (solicitud de nombre), con el selector de acciones para empezar un nombre comercial nuevo",
+    "caption": "Abra Name Request y elija la acción que corresponde a lo que va a hacer. Para un negocio nuevo, elija la opción para obtener un nombre comercial.",
+    "source": "45dfec20bafa"
+  },
+  "guides/bc/01-structure-and-name/02.webp": {
+    "alt": "Página de Name Request, con la guía \"How to Build Your Name\"",
+    "caption": "Lea \"How to Build Your Name\" (cómo formar su nombre) antes de escribir nada. Un nombre necesita una parte distintiva y una descripción, y no debe chocar con un nombre existente.",
+    "source": "60de3575bfb4"
+  },
+  "guides/bc/02-register-business/01.webp": {
+    "alt": "Página de inicio de BC Registries and Online Services (el registro de empresas de Columbia Británica), con el botón \"Create Account\" resaltado",
+    "caption": "Empiece en la página de inicio de BC Registries y elija \"Create Account\" (crear una cuenta).",
+    "source": "df3148069d50"
+  },
+  "guides/bc/02-register-business/02.webp": {
+    "alt": "Página para crear una cuenta, con la opción de iniciar sesión con la BC Services Card (la tarjeta de servicios de Columbia Británica)",
+    "caption": "Las cuentas se crean con una BC Services Card. Configúrela antes de empezar.",
+    "source": "d59513f547cd"
+  },
+  "guides/bc/02-register-business/03.webp": {
+    "alt": "Página de Name Request, con el selector de acciones",
+    "caption": "Verifique y reserve su nombre comercial con Name Request antes de registrarse.",
+    "source": "fd99a72fc48a"
+  },
+  "guides/bc/05-pst/01.webp": {
+    "alt": "Página de inicio de sesión de eTaxBC, con la opción \"Enrol now\" resaltada",
+    "caption": "En la página de inicio de eTaxBC, use \"Enrol now\" (inscribirse ahora) para crear un perfil de eTaxBC. Se registrará para el PST (impuesto provincial sobre las ventas) desde su perfil.",
+    "source": "f9b0f8dae116"
+  },
+  "guides/mb/01-structure-and-name/01.webp": {
+    "alt": "Página del gobierno de Manitoba sobre cómo elegir la estructura de su negocio, con la sección de la empresa individual y el punto sobre la responsabilidad personal resaltados",
+    "caption": "Lea la guía de Manitoba sobre las estructuras de negocio. La empresa individual es la forma más sencilla de empezar, pero la persona propietaria responde personalmente por todas las deudas del negocio.",
+    "source": "7e739ea3b809"
+  },
+  "guides/mb/01-structure-and-name/02.webp": {
+    "alt": "Página de nombres comerciales de la Manitoba Companies Office (la oficina de registro de empresas de Manitoba), con el enlace a la información sobre cómo elegir un nombre comercial resaltado",
+    "caption": "Lea las pautas de la Companies Office para elegir un nombre comercial antes de solicitar la reserva del nombre.",
+    "source": "1059b1b4c945"
+  },
+  "guides/mb/02-register-business/01.webp": {
+    "alt": "Página de formularios y tarifas de nombres comerciales de la Manitoba Companies Office, con la fila \"Request for Name Reservation\" resaltada",
+    "caption": "Empiece con una solicitud de reserva del nombre (\"Request for Name Reservation\"). Cuesta $45, y el nombre aprobado se reserva durante 90 días.",
+    "source": "ad79a92416a7"
+  },
+  "guides/mb/02-register-business/02.webp": {
+    "alt": "Página de formularios y tarifas de nombres comerciales de la Manitoba Companies Office, con la fila \"Business Name Registration\" resaltada",
+    "caption": "Luego presente el Business Name Registration (registro del nombre comercial). Presentarlo en línea es lo más rápido, y cuesta $60 por tres años.",
+    "source": "951f35cb1875"
+  },
+  "guides/mb/05-pst/01.webp": {
+    "alt": "Página de impuestos de Manitoba Finance (el ministerio de finanzas de Manitoba), con el enlace \"Sign up for TAXcess\" y el enlace \"Do I Need to Register\" resaltados",
+    "caption": "Consulte \"Do I Need to Register?\" (¿debo registrarme?), luego regístrese en TAXcess y registre una cuenta del RST (impuesto sobre las ventas al por menor). El registro es gratis.",
+    "source": "e94fc8b8c2c1"
+  },
+  "guides/mb/06-municipal-licence/01.webp": {
+    "alt": "Página de la ciudad de Winnipeg sobre negocios en casa, con la oración que dice que se exige un permiso de desarrollo para negocios en casa resaltada",
+    "caption": "Cada municipio fija sus propias reglas. Winnipeg, por ejemplo, exige un permiso de desarrollo para negocios en casa si el correo del negocio llega a su casa o si hace allí el papeleo. Consulte de la misma forma las reglas de su municipio.",
+    "source": "b0d417530e3b"
+  },
+  "guides/nb/01-structure-and-name/01.webp": {
+    "alt": "Página del Corporate Registry de Service New Brunswick (la agencia de servicios del gobierno provincial), con el enlace \"Register a business name\" resaltado",
+    "caption": "El Corporate Registry (el registro de empresas) de Service New Brunswick registra los nombres comerciales con los que operan las empresas individuales. Solo lo necesita si usa un nombre distinto del suyo.",
+    "source": "3b55c0b2b222"
+  },
+  "guides/nb/02-register-business/01.webp": {
+    "alt": "Página de Service New Brunswick para registrar o renovar un nombre comercial, con la oración sobre quién debe registrarse resaltada",
+    "caption": "Registre su nombre comercial si opera con cualquier nombre distinto del suyo. Preséntelo en los dos meses siguientes al inicio.",
+    "source": "b0ab1679349d"
+  },
+  "guides/nb/02-register-business/02.webp": {
+    "alt": "Página de Service New Brunswick para registrar o renovar un nombre comercial, en la pestaña \"Fees\", con la tarifa del Certificate of Business Name resaltada",
+    "caption": "Un Certificate of Business Name (certificado de nombre comercial) cuesta $112, incluidos los $12 de la Royal Gazette (el diario oficial de la provincia). Renovarlo cada cinco años cuesta $62.",
+    "source": "756f6c82f51a"
+  },
+  "guides/nb/05-municipal-licence/01.webp": {
+    "alt": "Página de la ciudad de Fredericton sobre zonificación y uso del suelo, con la pregunta sobre tener un negocio en casa resaltada",
+    "caption": "Cada municipio fija sus propias reglas. Fredericton, por ejemplo, permite una ocupación en el hogar (home occupation) en una casa unifamiliar o una minicasa, según su reglamento municipal de zonificación. Consulte de la misma forma las reglas de su ciudad o pueblo.",
+    "source": "0e27f410e196"
+  },
+  "guides/nl/05-municipal-licence/01.webp": {
+    "alt": "Página de la ciudad de St. John's sobre cómo iniciar un negocio, con el enlace a su guía de reglamentos municipales para negocios resaltado",
+    "caption": "Cada municipio fija sus propias reglas. St. John's, por ejemplo, publica una guía de los reglamentos y permisos municipales que se aplican a los negocios. Consulte de la misma forma las reglas de su ciudad o pueblo.",
+    "source": "aeaed7158eba"
+  },
+  "guides/ns/01-structure-and-name/01.webp": {
+    "alt": "Página del gobierno de Nueva Escocia sobre cómo elegir una estructura legal, con la descripción de la empresa individual resaltada",
+    "caption": "Lea la guía de Nueva Escocia sobre las estructuras legales. Una empresa individual es un negocio que pertenece a una sola persona y no está constituido como corporación.",
+    "source": "8badc2f343c1"
+  },
+  "guides/ns/02-register-business/01.webp": {
+    "alt": "Página del gobierno de Nueva Escocia para registrar una empresa individual, con la tarifa de registro de $68.55 resaltada",
+    "caption": "Primero reserve su nombre y luego registre la empresa individual. El registro cuesta $68.55 y debe renovarse cada año por la misma tarifa.",
+    "source": "28bff8f298d2"
+  },
+  "guides/ns/05-municipal-licence/01.webp": {
+    "alt": "Página de Halifax sobre permisos para mejoras en el hogar, en la pestaña \"Home Based Business\", con el requisito del permiso de desarrollo resaltado",
+    "caption": "Cada municipio fija sus propias reglas. Halifax, por ejemplo, exige un permiso de desarrollo para un negocio en casa. Consulte de la misma forma las reglas de su municipio.",
+    "source": "b4283bc281ad"
+  },
+  "guides/nt/01-structure-and-name/01.webp": {
+    "alt": "Página de nombres comerciales de NWT Corporate Registries (el registro de empresas de los Territorios del Noroeste), en la pestaña de tipos de entidad, con la descripción de la proprietorship (empresa individual) resaltada",
+    "caption": "Una empresa individual (proprietorship) pertenece a una sola persona, sin distinción legal entre usted y el negocio, así que usted responde personalmente.",
+    "source": "3515e79a644a"
+  },
+  "guides/nt/02-register-business/01.webp": {
+    "alt": "Pestaña de formularios de la página de nombres comerciales de NWT Corporate Registries, con los formularios para empresas individuales resaltados",
+    "caption": "Descargue los formularios para empresas individuales y envíe por correo postal o entregue en persona los originales firmados. La reserva cuesta $25 y el registro, $50.",
+    "source": "807acd18a7f1"
+  },
+  "guides/nt/05-municipal-licence/01.webp": {
+    "alt": "Página de la ciudad de Yellowknife sobre licencias comerciales, con la solicitud para negocios en casa resaltada",
+    "caption": "Todo negocio en los Territorios del Noroeste necesita una licencia. En Yellowknife, un negocio en casa solicita al mismo tiempo la licencia de la ciudad y el permiso de desarrollo.",
+    "source": "c4ffcae201a4"
+  },
+  "guides/nu/02-register-business/01.webp": {
+    "alt": "Página de sociedades y nombres comerciales de Nunavut Legal Registries (el registro oficial de Nunavut), con la regla de registro en 60 días y el enlace a la lista de tarifas resaltados",
+    "caption": "Registre un nombre comercial ante Nunavut Legal Registries dentro de los 60 días de empezar a usarlo. La tarifa es de $50.",
+    "source": "eaf6a791359a"
+  },
+  "guides/on/01-structure-and-name/01.webp": {
+    "alt": "Página del gobierno de Ontario sobre cómo elegir una estructura de propiedad, con la sección de la empresa individual resaltada",
+    "caption": "Lea la guía de Ontario sobre las estructuras de propiedad. La empresa individual es la forma más sencilla de empezar, pero usted responde personalmente por el negocio.",
+    "source": "5ad00d591dad"
+  },
+  "guides/on/01-structure-and-name/02.webp": {
+    "alt": "Página del Ontario Business Registry (el registro de empresas de Ontario), con el enlace de búsqueda resaltado",
+    "caption": "Busque en el Ontario Business Registry para verificar que nadie más use ya el nombre que quiere.",
+    "source": "3228b5a20cca"
+  },
+  "guides/on/02-register-business/01.webp": {
+    "alt": "Página del gobierno de Ontario para registrar su negocio en línea, con el requisito de correo electrónico y tarjeta y la tarifa de la empresa individual resaltados",
+    "caption": "Revise lo que necesita antes de empezar: una dirección de correo electrónico que funcione y una tarjeta de débito o de crédito. Durante el proceso creará un Ontario.ca Login (su cuenta de acceso del gobierno de Ontario) y una Ontario Business Account (su cuenta de empresa en Ontario), y una empresa individual cuesta $60.",
+    "source": "575485da85c8"
+  },
+  "guides/on/02-register-business/02.webp": {
+    "alt": "Página del gobierno de Ontario con la lista de tarifas de registro, con la tarifa de registro nuevo de una empresa individual resaltada",
+    "caption": "Registrar una empresa individual en línea cuesta $60 y entra en vigor de inmediato. Renovar el registro cada cinco años cuesta lo mismo, $60.",
+    "source": "69145364ecf3"
+  },
+  "guides/on/05-municipal-licence/01.webp": {
+    "alt": "Página de la ciudad de Toronto sobre reglamentos para negocios, con la lista de negocios que no necesitan licencia abierta y el punto de las tiendas minoristas resaltado",
+    "caption": "Cada ciudad fija sus propias reglas. Toronto, por ejemplo, indica que las tiendas minoristas que venden artículos nuevos que no son alimentos no necesitan una licencia municipal de operación. Consulte de la misma forma la página de licencias de su ciudad o pueblo.",
+    "source": "409ba5e27546"
+  },
+  "guides/qc/01-structure-and-name/01.webp": {
+    "alt": "Página de Québec.ca sobre las formas jurídicas de empresa, con la oración que dice que una empresa individual no tiene existencia legal separada de su dueño resaltada",
+    "caption": "Lea la guía de Quebec sobre las formas jurídicas. Una empresa individual no tiene existencia legal separada de usted, así que responde personalmente por sus deudas.",
+    "source": "4e7b1f28260b"
+  },
+  "guides/qc/02-register-business/01.webp": {
+    "alt": "Página de Québec.ca sobre el registro, con la regla sobre las empresas individuales que deben registrarse resaltada",
+    "caption": "Regístrese ante el Registraire des entreprises (el registro de empresas de Quebec) si el nombre de su negocio no incluye su nombre y apellido. El registro cuesta $41.",
+    "source": "67818898b5c0"
+  },
+  "guides/qc/05-municipal-licence/01.webp": {
+    "alt": "Página de Montreal para obtener un certificado de ocupación en Le Plateau-Mont-Royal, con la oración sobre usar parte de su casa con fines profesionales resaltada",
+    "caption": "Cada municipio fija sus propias reglas. En Montreal se necesita un certificado de ocupación (\"certificat d'occupation\") para usar parte de su casa con fines profesionales, y las tarifas varían según el distrito (arrondissement). Consulte con su municipio o su distrito.",
+    "source": "6ca042a144b2"
+  },
+  "guides/shared-ca/business-number/01.webp": {
+    "alt": "Página de registro de empresas de la Canada Revenue Agency (CRA, la agencia tributaria federal de Canadá), con el enlace \"Register with Business Registration Online\" resaltado",
+    "caption": "En la página de registro de empresas de la CRA, elija \"Register with Business Registration Online (BRO)\" (registrarse en Business Registration Online, el registro en línea de la CRA).",
+    "source": "c2482e747140"
+  },
+  "guides/shared-ca/business-number/02.webp": {
+    "alt": "Página de la CRA con las formas de registrarse para obtener un Business Number (BN, número de empresa) y cuentas de programa",
+    "caption": "Esta sección explica qué cubre un Business Number y qué cuentas de programa (como la del GST/HST) puede agregarle.",
+    "source": "ddb86561978d"
+  },
+  "guides/shared-ca/gst-hst/01.webp": {
+    "alt": "Página de la CRA sobre el GST/HST para empresas, con la sección \"Who needs to register\" resaltada",
+    "caption": "Consulte \"Who needs to register\" (quién debe registrarse) para el GST/HST. La mayoría de los negocios deben registrarse cuando sus ventas gravables superan los $30,000 en un solo trimestre calendario o en cuatro trimestres calendario consecutivos.",
+    "source": "98964f18f45d"
+  },
+  "guides/shared-ca/gst-hst/02.webp": {
+    "alt": "Página de la CRA sobre el GST/HST para empresas, con la sección \"Get a GST/HST number and manage your account\" resaltada",
+    "caption": "Cuando llegue el momento, abra \"Get a GST/HST number and manage your account\" (obtener un número del GST/HST y administrar su cuenta). El registro se hace en Business Registration Online (BRO, el registro en línea de la CRA), con su cuenta de la CRA.",
+    "source": "e485055f8296"
+  },
+  "guides/sk/01-structure-and-name/01.webp": {
+    "alt": "Página de Saskatchewan Corporate Registry (el registro de empresas de Saskatchewan) sobre cómo elegir un tipo de negocio, con la opción de empresa individual resaltada",
+    "caption": "Lea la guía del Corporate Registry sobre los tipos de negocio. La empresa individual es la forma más sencilla de empezar.",
+    "source": "5f079ce90770"
+  },
+  "guides/sk/02-register-business/01.webp": {
+    "alt": "Página de Saskatchewan Corporate Registry para buscar y reservar un nombre comercial, con la regla de vencimiento de la reserva del nombre resaltada",
+    "caption": "Reserve su nombre comercial antes de registrarlo. La reserva cuesta $50 y dura 90 días.",
+    "source": "1a9eeb3e3671"
+  },
+  "guides/sk/05-pst/01.webp": {
+    "alt": "Página del gobierno de Saskatchewan para solicitar un número del PST, con el registro en línea de empresas nuevas por medio de SETS resaltado",
+    "caption": "Obtenga en línea una licencia de vendedor (vendor's licence) del PST (impuesto provincial sobre las ventas) por medio de Saskatchewan eTax Services (SETS, el portal de impuestos en línea de Saskatchewan).",
+    "source": "9ccc6e7d5985"
+  },
+  "guides/sk/06-municipal-licence/01.webp": {
+    "alt": "Página de la ciudad de Saskatoon sobre la licencia para negocios en casa, con la tarifa de $135 de una licencia nueva resaltada",
+    "caption": "Cada municipio fija sus propias reglas. Saskatoon, por ejemplo, cobra $135 por una licencia nueva para negocios en casa y $95 al año por renovarla. Consulte de la misma forma las reglas de su ciudad o pueblo.",
+    "source": "b36817d52919"
+  },
+  "guides/yt/05-municipal-licence/01.webp": {
+    "alt": "Página de la ciudad de Whitehorse sobre la licencia comercial, con la información de la licencia comercial resaltada",
+    "caption": "Cada comunidad fija sus propias reglas. Whitehorse, por ejemplo, exige licencia a todos los negocios y un permiso de desarrollo para un negocio en casa. Consulte de la misma forma las reglas de su comunidad.",
+    "source": "5cb5e576e3c4"
   }
 }
