@@ -4,6 +4,11 @@
       "name": "Estados Unidos",
       "inName": "en Estados Unidos",
       "unit": "estados"
+    },
+    "CA": {
+      "name": "Canadá",
+      "inName": "en Canadá",
+      "unit": "provincias y territorios"
     }
   },
   "regions": {
@@ -210,6 +215,58 @@
     "wy": {
       "name": "Wyoming",
       "in": "en Wyoming"
+    },
+    "ab": {
+      "name": "Alberta",
+      "in": "en Alberta"
+    },
+    "bc": {
+      "name": "Columbia Británica",
+      "in": "en Columbia Británica"
+    },
+    "mb": {
+      "name": "Manitoba",
+      "in": "en Manitoba"
+    },
+    "nb": {
+      "name": "Nuevo Brunswick",
+      "in": "en Nuevo Brunswick"
+    },
+    "nl": {
+      "name": "Terranova y Labrador",
+      "in": "en Terranova y Labrador"
+    },
+    "ns": {
+      "name": "Nueva Escocia",
+      "in": "en Nueva Escocia"
+    },
+    "nt": {
+      "name": "Territorios del Noroeste",
+      "in": "en los Territorios del Noroeste"
+    },
+    "nu": {
+      "name": "Nunavut",
+      "in": "en Nunavut"
+    },
+    "on": {
+      "name": "Ontario",
+      "in": "en Ontario"
+    },
+    "pe": {
+      "name": "Isla del Príncipe Eduardo",
+      "in": "en la Isla del Príncipe Eduardo"
+    },
+    "qc": {
+      "name": "Quebec",
+      "in": "en Quebec"
+    },
+    "sk": {
+      "name": "Saskatchewan",
+      "in": "en Saskatchewan"
+    },
+    "yt": {
+      "name": "Yukón",
+      "in": "en Yukón"
     }
   }
 }

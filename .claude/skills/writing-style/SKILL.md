@@ -169,16 +169,17 @@ French covers the Canadian guides and the topic guides. US state guides are not 
 - The rule of about 20 words a sentence stretches a little in French; still split anything over 25.
 - The em dash rule holds; French uses the same commas and full stops instead.
 
-### US Spanish (es-US)
+### Spanish (es-US, es-CA)
 
-Spanish covers the topic guides and the US state guides. Canadian guides are not translated into Spanish.
+Spanish covers the topic guides, the US state guides and the Canadian province and territory guides, in one neutral Spanish for both countries.
 
 - **Neutral US Spanish**, as the IRS, USA.gov and state agencies write it in Spanish: "computadora" (not "ordenador"), "correo electrónico", "sitio web", "tienda en línea", "celular", "aplicación". Avoid regionalisms from any one country.
 - **Usted, always**, as US government sites do. Body text uses the usted imperative for actions: "Solicite su EIN en línea", "Anote su número".
 - **Titles, headings and checklist items use the infinitive**: "Solicitar un EIN (gratis)", "Anotar su número de permiso". Sentence case, as in English.
 - **Agencies and taxes**: use the official Spanish name where the agency has one (Servicio de Impuestos Internos (IRS), Administración de Pequeñas Empresas (SBA), Comisión Federal de Comercio (FTC)), keeping the English acronym. Most state agencies have no Spanish name: keep the English name and add a Spanish explanation the first time, "Texas Comptroller (la oficina de impuestos del estado)". Forms keep their English names and numbers: "Formulario SS-4", "Anexo C (Formulario 1040)".
 - **Buttons and menus** on an English-only site stay in English in quotes, with a Spanish gloss in parentheses the first time: "Apply Online" (solicitar en línea).
-- **Numbers** follow US usage: "$1,000.50", "5%", "6.25%". Dates: "15 de abril de 2027"; months and days in lower case. Time: "9 a.m.", "5:30 p.m.".
+- **Canadian guides**: federal and provincial bodies have no official Spanish names. Keep the English name (or the French one in Quebec, such as Revenu Québec and Registraire des entreprises), with a Spanish explanation the first time in a guide: "Canada Revenue Agency (CRA, la agencia tributaria federal de Canadá)". Taxes keep their acronym with a Spanish expansion the first time: GST (impuesto federal sobre bienes y servicios), HST, PST, QST. Province names in Spanish: Columbia Británica, Terranova y Labrador, Nueva Escocia, Isla del Príncipe Eduardo, Territorios del Noroeste, Yukón, Quebec. "Licence" becomes "licencia".
+- **Numbers** follow US and English-Canadian usage in both countries: "$1,000.50", "5%", "6.25%". Write "$" alone; the guide's country says which dollar. Dates: "15 de abril de 2027"; months and days in lower case. Time: "9 a.m.", "5:30 p.m.".
 - Use plain double quotes "…", not « » (that is Spain and Canada French usage).
 - Gender-neutral where it reads naturally ("la persona propietaria", "su negocio"), without forms like "propietari@" or "propietarix".
 - Spanish runs longer than English; keep sentences under about 25 words and split longer ones.

@@ -20,6 +20,7 @@
   "es": {
     "name": "Español",
     "countries": {
+      "CA": "es-CA",
       "US": "es-US"
     },
     "topics": "es-US",
