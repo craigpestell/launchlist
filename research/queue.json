@@ -252,14 +252,22 @@
     "country": "US",
     "code": "HI",
     "name": "Hawaii",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; county licence rules not confirmed (county sites and capitol.hawaii.gov block automated requests); LLC annual report fee shown as 15 dollars on the fee table, 12.50 on a 2023 sheet."
   },
   {
     "id": "us-id",
     "country": "US",
     "code": "ID",
     "name": "Idaho",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; no blocked sites; screenshots do not show the fees."
   },
   {
     "id": "us-il",
@@ -332,7 +340,11 @@
     "country": "US",
     "code": "ME",
     "name": "Maine",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; town clerk name filing fee not confirmed; maine.gov blocks automated browsers, so no screenshots."
   },
   {
     "id": "us-md",
@@ -405,14 +417,22 @@
     "country": "US",
     "code": "MT",
     "name": "Montana",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; sosmt.gov blocks automated requests, fees from the 2022 fee sheet and help center; annual report fee waiver for future years not confirmed; no state sales tax."
   },
   {
     "id": "us-ne",
     "country": "US",
     "code": "NE",
     "name": "Nebraska",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; no blocked sites; sales tax permit fee not stated; Secretary of State moves online filing to business.nebraska.gov on 2026-12-07, so links and screenshots may change."
   },
   {
     "id": "us-nv",
@@ -430,7 +450,11 @@
     "country": "US",
     "code": "NH",
     "name": "New Hampshire",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; state agency sites block automated requests, so facts come from statutes on gc.nh.gov and agency link URLs are unverified; no screenshots; no state sales tax."
   },
   {
     "id": "us-nj",
@@ -531,7 +555,11 @@
     "country": "US",
     "code": "RI",
     "name": "Rhode Island",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; tax.ri.gov blocks automated requests, so tax facts come from statutes and the registration page."
   },
   {
     "id": "us-sc",
@@ -618,7 +646,11 @@
     "country": "US",
     "code": "WV",
     "name": "West Virginia",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-27",
+    "publishedAt": "2026-11-27",
+    "confidence": "medium",
+    "note": "Researched 2026-11-27; statutes not read (code.wvlegislature.gov timed out); municipal B&O rates and city licence fees not confirmed."
   },
   {
     "id": "us-wi",
