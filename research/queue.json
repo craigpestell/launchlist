@@ -154,7 +154,11 @@
     "country": "US",
     "code": "AK",
     "name": "Alaska",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-30",
+    "publishedAt": "2026-11-30",
+    "confidence": "medium",
+    "note": "Researched 2026-11-30; no state sales or income tax; LLC filing fee conflicts (form says $250, regulation says $150); commerce.alaska.gov blocks automated requests."
   },
   {
     "id": "us-az",
