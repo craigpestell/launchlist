@@ -13,6 +13,10 @@ const defaultLocale = Object.keys(locales).find((l) => locales[l].default)!;
 // files, and any file with an extension (sitemap.xml, icons, screenshots).
 const notPages = [...Object.keys(locales), "api", "_next", "_vercel"].join("|");
 
+const NEW_ORIGIN = "https://mainstreetguides.com";
+const OLD_HOSTS =
+  "(?:(?:www\\.|launchlist\\.)?bizrocket\\.ca|start\\.craigpestell\\.com)";
+
 const nextConfig: NextConfig = {
   async rewrites() {
     return {
@@ -29,6 +33,14 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // The site moved to mainstreetguides.com on 2026-11-30. Its old
+      // addresses send every page to the same path on the new domain.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: OLD_HOSTS }],
+        destination: `${NEW_ORIGIN}/:path*`,
+        permanent: true,
+      },
       { source: `/${defaultLocale}`, destination: "/", permanent: true },
       { source: `/${defaultLocale}/:path*`, destination: "/:path*", permanent: true },
       // Before regions existed, BC steps lived at /steps/<slug>.
