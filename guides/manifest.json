@@ -478,6 +478,24 @@
   },
   {
     "region": "co",
+    "step": "04-sales-tax",
+    "file": "guides/co/04-sales-tax/01.webp",
+    "url": "https://tax.colorado.gov/standard-retail-license",
+    "alt": "Colorado Department of Revenue standard retail license page with the $50 deposit for new accounts highlighted",
+    "caption": "Apply for your sales tax license. It costs $16 or less, plus a $50 deposit that is refunded later.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "co",
+    "step": "04-sales-tax",
+    "file": "guides/co/04-sales-tax/02.webp",
+    "url": "https://tax.colorado.gov/out-of-state-businesses",
+    "alt": "Colorado Department of Revenue out-of-state businesses page with the Annual Sales Over $100,000 heading highlighted",
+    "caption": "Sellers outside Colorado need a license once their Colorado retail sales pass $100,000 in a year.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "co",
     "step": "05-local-licence",
     "file": "guides/co/05-local-licence/01.webp",
     "url": "https://www.coloradosos.gov/pubs/business/businessChecklist.html",
@@ -1197,6 +1215,69 @@
     "capturedAt": "2026-11-27"
   },
   {
+    "region": "ky",
+    "step": "01-structure-and-name",
+    "file": "guides/ky/01-structure-and-name/01.webp",
+    "url": "https://onestop.ky.gov/start/Pages/structure.aspx",
+    "alt": "Kentucky Business One Stop name and structure page with the sentence that sole proprietors file nothing with the Secretary of State highlighted",
+    "caption": "Read the Sole Proprietorship section. Sole proprietors file nothing with the Secretary of State.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "ky",
+    "step": "01-structure-and-name",
+    "file": "guides/ky/01-structure-and-name/02.webp",
+    "url": "https://www.sos.ky.gov/bus/business-filings/Pages/Fees.aspx",
+    "alt": "Kentucky Secretary of State fees page with the $40 Articles of Organization fee for a domestic LLC highlighted",
+    "caption": "If you want an LLC, note the $40 fee for Articles of Organization.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "ky",
+    "step": "02-register-business",
+    "file": "guides/ky/02-register-business/01.webp",
+    "url": "https://onestop.ky.gov/start/Pages/structure.aspx",
+    "alt": "Kentucky Business One Stop Sole Proprietorship section with the county clerk Certificate of Assumed Name rule highlighted",
+    "caption": "File a Certificate of Assumed Name with your county clerk if your business name does not include your real name.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "ky",
+    "step": "02-register-business",
+    "file": "guides/ky/02-register-business/02.webp",
+    "url": "https://www.sos.ky.gov/bus/business-filings/Pages/Annual-Reports.aspx",
+    "alt": "Kentucky Secretary of State annual reports page with the June 30 deadline highlighted",
+    "caption": "If you formed an LLC, file its $15 annual report between January 1 and June 30 each year.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "ky",
+    "step": "04-sales-tax",
+    "file": "guides/ky/04-sales-tax/01.webp",
+    "url": "https://revenue.ky.gov/Business/Pages/Register-Business.aspx",
+    "alt": "Kentucky Department of Revenue business registration page with the Tax Registration Application (Form 10A100) sentence highlighted",
+    "caption": "Apply online at MyTaxes.ky.gov with the Kentucky Tax Registration Application. Paper forms can take up to three weeks.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "ky",
+    "step": "04-sales-tax",
+    "file": "guides/ky/04-sales-tax/02.webp",
+    "url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+    "alt": "Kentucky Department of Revenue sales and use tax page with the 6 percent rate and no local taxes sentence highlighted",
+    "caption": "Note the 6% state rate. Kentucky has no local sales taxes.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "ky",
+    "step": "05-local-licence",
+    "file": "guides/ky/05-local-licence/01.webp",
+    "url": "https://onestop.ky.gov/start/Pages/localrequirements.aspx",
+    "alt": "Kentucky Business One Stop local requirements page with the sentence about city and county business licenses and occupational taxes highlighted",
+    "caption": "Contact the city and county where your business is based about a local license and occupational tax.",
+    "capturedAt": "2026-11-30"
+  },
+  {
     "region": "la",
     "step": "01-structure-and-name",
     "file": "guides/la/01-structure-and-name/01.webp",
@@ -1231,6 +1312,24 @@
     "alt": "Louisiana Secretary of State forms and fee schedule with the $95 trade name registration row highlighted",
     "caption": "The optional state trade name registration has its own fee on the Secretary of State's schedule.",
     "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "la",
+    "step": "04-sales-tax",
+    "file": "guides/la/04-sales-tax/01.webp",
+    "url": "https://revenue.louisiana.gov/businesses/general-sales-and-use-taxes/general-sales-use-tax/",
+    "alt": "Louisiana Department of Revenue general sales and use tax page with the sentence giving the 5% state rate highlighted",
+    "caption": "Check the state sales tax rate with the Department of Revenue. Parish and city taxes are added on top.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "la",
+    "step": "04-sales-tax",
+    "file": "guides/la/04-sales-tax/02.webp",
+    "url": "https://revenue.louisiana.gov/businesses/general-resources/business-registration/",
+    "alt": "Louisiana Department of Revenue starting a business page with the Access LaTAP link highlighted",
+    "caption": "Register for your sales tax account online through LaTAP.",
+    "capturedAt": "2026-11-30"
   },
   {
     "region": "la",
@@ -1422,6 +1521,60 @@
     "capturedAt": "2026-11-27"
   },
   {
+    "region": "me",
+    "step": "01-structure-and-name",
+    "file": "guides/me/01-structure-and-name/01.webp",
+    "url": "https://www.maine.gov/sos/corporations-commissions/information-about-entities/corporations-commissions/types-of-businesses",
+    "alt": "Maine Secretary of State types of businesses page with the sole proprietorship definition outlined",
+    "caption": "The Secretary of State lists a sole proprietorship among the business types that are not filed with its office.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "me",
+    "step": "01-structure-and-name",
+    "file": "guides/me/01-structure-and-name/02.webp",
+    "url": "https://www.maine.gov/sos/corporations-commissions/i-need-a-business-form/limited-liability-company-forms",
+    "alt": "Maine limited liability company forms table with the Certificate of Formation row outlined",
+    "caption": "An LLC files the Certificate of Formation, form MLLC-6. The fee shown is $175 (seen November 2026; confirm current fee).",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "me",
+    "step": "02-register-business",
+    "file": "guides/me/02-register-business/01.webp",
+    "url": "https://www.maine.gov/sos/corporations-commissions/business-resources-and-information/trade-name-protection",
+    "alt": "Maine Secretary of State trade name page with the paragraph about filing with the municipal clerk outlined",
+    "caption": "The Secretary of State says a sole proprietor's trade name is filed with the municipal clerk where the business is located, not with the state.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "me",
+    "step": "02-register-business",
+    "file": "guides/me/02-register-business/02.webp",
+    "url": "https://www.maine.gov/sos/corporations-commissions/filing-an-annual-report",
+    "alt": "Maine Secretary of State annual report page with the June 1st filing deadline outlined",
+    "caption": "If you formed an LLC, its annual report is due by June 1 each year.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "me",
+    "step": "04-sales-tax",
+    "file": "guides/me/04-sales-tax/01.webp",
+    "url": "https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax/rates-due-dates",
+    "alt": "Maine Revenue Services rates table with the General Sales row at 5.5% outlined",
+    "caption": "Maine Revenue Services lists the general sales tax rate as 5.5% (seen November 2026; confirm current rate).",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "me",
+    "step": "05-local-licence",
+    "file": "guides/me/05-local-licence/01.webp",
+    "url": "https://www.maine.gov/portal/business/starting.html",
+    "alt": "Maine.gov starting a business page with the sentence about state, city or town permits outlined",
+    "caption": "Maine's business portal says state, city or town permits or licenses may apply, and points to Business Answers to find them.",
+    "capturedAt": "2026-11-30"
+  },
+  {
     "region": "mi",
     "step": "01-structure-and-name",
     "file": "guides/mi/01-structure-and-name/01.webp",
@@ -1609,6 +1762,15 @@
     "alt": "Mississippi Department of Revenue individual income tax FAQ with the answer on the income tax rate highlighted",
     "caption": "Check how Mississippi taxes your profit. The first $10,000 of taxable income is exempt, and the rate on the rest is changing, so confirm it for your tax year.",
     "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "ms",
+    "step": "02-register-business",
+    "file": "guides/ms/02-register-business/01.webp",
+    "url": "https://www.sos.ms.gov/business-services/annual-reports",
+    "alt": "Mississippi Secretary of State Annual Reports page with the paragraph giving the January 1 to April 15 filing window highlighted",
+    "caption": "If you have an LLC, file its annual report online. The Secretary of State says it can be filed from January 1 and is due by April 15.",
+    "capturedAt": "2026-11-30"
   },
   {
     "region": "ms",
@@ -1942,6 +2104,60 @@
     "alt": "Nebraska Secretary of State new business information page with the sentence saying there is no general business license highlighted",
     "caption": "Open the Formation section. Nebraska has no general business license, so check your products and your city and county instead.",
     "capturedAt": "2026-11-28"
+  },
+  {
+    "region": "nh",
+    "step": "01-structure-and-name",
+    "file": "guides/nh/01-structure-and-name/01.webp",
+    "url": "https://gc.nh.gov/rsa/html/XXVIII/304-C/304-C-191.htm",
+    "alt": "New Hampshire statute RSA 304-C:191 listing LLC fees with the $100 certificate of formation line highlighted",
+    "caption": "Compare the LLC route. State law sets the fee for a certificate of formation at $100, and the annual report at $100 a year.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "nh",
+    "step": "01-structure-and-name",
+    "file": "guides/nh/01-structure-and-name/02.webp",
+    "url": "https://gc.nh.gov/rsa/html/XXXI/349/349-1.htm",
+    "alt": "New Hampshire statute RSA 349:1 on trade names with the rule for sole proprietors highlighted",
+    "caption": "Read the trade name rule. A sole proprietor using any name other than their own must register it with the Secretary of State.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "nh",
+    "step": "02-register-business",
+    "file": "guides/nh/02-register-business/01.webp",
+    "url": "https://gc.nh.gov/rsa/html/XXXI/349/349-7.htm",
+    "alt": "New Hampshire statute RSA 349:7 on trade name fees with the $50 registration fee sentence highlighted",
+    "caption": "Check the trade name fee in state law. Registering a trade name with the Secretary of State costs $50, and renewal costs $50.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "nh",
+    "step": "02-register-business",
+    "file": "guides/nh/02-register-business/02.webp",
+    "url": "https://gc.nh.gov/rsa/html/XXVIII/304-C/304-C-194.htm",
+    "alt": "New Hampshire statute RSA 304-C:194 on LLC annual reports with the January 1 to April 1 filing window highlighted",
+    "caption": "If you form an LLC, note the annual report window. The first report is due between January 1 and April 1 of the year after you form it.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "nh",
+    "step": "04-sales-tax",
+    "file": "guides/nh/04-sales-tax/01.webp",
+    "url": "https://gc.nh.gov/rsa/html/V/77-A/77-A-2.htm",
+    "alt": "New Hampshire statute RSA 77-A:2 on the business profits tax with the 7.5 percent rate sentence highlighted",
+    "caption": "New Hampshire has no sales tax. Read the business profits tax rate it charges instead, which is 7.5% of taxable business profits.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "nh",
+    "step": "04-sales-tax",
+    "file": "guides/nh/04-sales-tax/02.webp",
+    "url": "https://gc.nh.gov/rsa/html/V/77-E/77-E-2.htm",
+    "alt": "New Hampshire statute RSA 77-E:2 on the business enterprise tax with the 0.55 percent rate sentence highlighted",
+    "caption": "Read the business enterprise tax rate too. It is 0.55% of the enterprise value tax base.",
+    "capturedAt": "2026-11-30"
   },
   {
     "region": "nj",
@@ -3193,6 +3409,33 @@
     "alt": "Virginia Tax sales tax rates table with the 5.3% Everywhere else row highlighted",
     "caption": "Check the rate for where you sell: 5.3% in most of Virginia, higher in some regions.",
     "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "vt",
+    "step": "01-structure-and-name",
+    "file": "guides/vt/01-structure-and-name/01.webp",
+    "url": "https://sos.vermont.gov/business-services/business-filings/domestic-formation/llc/",
+    "alt": "Vermont Secretary of State Limited Liability Company page with the paragraph on online filing times highlighted",
+    "caption": "If you want an LLC, file online. The Secretary of State says online filing normally takes less than 1 business day and costs no extra.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "vt",
+    "step": "02-register-business",
+    "file": "guides/vt/02-register-business/01.webp",
+    "url": "https://sos.vermont.gov/business-services/business-filings/assumed-name/",
+    "alt": "Vermont Secretary of State Assumed Name Registration page with the line about sole proprietors using a name other than their own highlighted",
+    "caption": "A sole proprietor doing business under a name other than their own registers it as an assumed business name with the Secretary of State.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "vt",
+    "step": "04-sales-tax",
+    "file": "guides/vt/04-sales-tax/01.webp",
+    "url": "https://tax.vermont.gov/business/sales-and-use-tax/getting-started",
+    "alt": "Vermont Department of Taxes sales and use tax getting started page with the sentence about registering for a Business Tax Account and license highlighted",
+    "caption": "Register for a Vermont Business Tax Account and license before you collect any tax. The Department of Taxes says registration is free.",
+    "capturedAt": "2026-11-30"
   },
   {
     "region": "wa",

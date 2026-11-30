@@ -1,5 +1,6 @@
-// Not captured: maine.gov shows a block page (CloudFront 403) to automated browsers
-// (checked 2026-11-27). Kept for a run from a normal browser session.
+// Captured by hand on 2026-11-30 in the owner's own Chrome (see the new-guide
+// skill, section 5), because the site blocks automated browsers. The images and
+// manifest entries were added by hand; this script is kept for the selectors.
 import type { Locator } from "playwright";
 import { captureStep } from "../lib.mjs";
 import { markText } from "../mark.mjs";
