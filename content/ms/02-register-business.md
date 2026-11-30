@@ -27,7 +27,7 @@ Every LLC must keep a registered agent and a registered office in Mississippi. T
 
 ## Yearly report for an LLC
 
-A Mississippi LLC must file an **annual report with the Secretary of State every year**. The fee schedule lists it at $0 for a Mississippi LLC (seen November 2026; confirm current fee). State law lets the Secretary of State set the due date. Its Annual Reports page is reported to give April 15, with filing open from January 1, but we could not open that page ourselves, so confirm the date with the Secretary of State. An LLC that is more than 60 days late with its report can be dissolved by the state.
+A Mississippi LLC must file an **annual report with the Secretary of State every year**. The fee schedule lists it at $0 for a Mississippi LLC (seen November 2026; confirm current fee). State law lets the Secretary of State set the due date. Its Annual Reports page says an LLC's report can be filed from January 1 and is due by April 15 (seen November 2026), and that all annual reports must be filed online. An LLC that is more than 60 days late with its report can be dissolved by the state.
 
 Mississippi's franchise tax is described by the Department of Revenue as a tax on corporations. We could not confirm how it treats an LLC, so ask an accountant whether your LLC files anything with the Department of Revenue.
 

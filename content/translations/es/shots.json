@@ -1928,5 +1928,140 @@
     "alt": "Página de la Alaska Remote Seller Sales Tax Commission con la sección \"Alaskan-Based Sellers\" abierta y la frase sobre el certificado de reventa resaltada",
     "caption": "Abra \"Alaskan-Based Sellers\" (vendedores con sede en Alaska). Un vendedor fuera de toda zona con impuesto puede solicitar un certificado de reventa a la Commission.",
     "source": "cb1cf6ecc2b3"
+  },
+  "guides/me/01-structure-and-name/01.webp": {
+    "alt": "Página de tipos de negocios de la Secretary of State de Maine, con la definición de empresa individual resaltada",
+    "caption": "La Secretary of State incluye la empresa individual (sole proprietorship) entre los tipos de negocio que no se presentan ante su oficina.",
+    "source": "04249f8a5266"
+  },
+  "guides/me/01-structure-and-name/02.webp": {
+    "alt": "Tabla de formularios de compañías de responsabilidad limitada de Maine, con la fila del Certificate of Formation resaltada",
+    "caption": "Una LLC presenta el Certificate of Formation, formulario MLLC-6. La tarifa indicada es de $175 (visto en noviembre de 2026; confirme la tarifa vigente).",
+    "source": "9ef4f53104be"
+  },
+  "guides/me/02-register-business/01.webp": {
+    "alt": "Página de nombres comerciales de la Secretary of State de Maine, con el párrafo sobre el registro ante el secretario municipal resaltado",
+    "caption": "La Secretary of State indica que el nombre comercial de un dueño único se registra ante el secretario municipal del lugar donde está el negocio, no ante el estado.",
+    "source": "5f4b4e34165d"
+  },
+  "guides/me/02-register-business/02.webp": {
+    "alt": "Página del informe anual de la Secretary of State de Maine, con la fecha límite del 1 de junio resaltada",
+    "caption": "Si formó una LLC, su informe anual vence el 1 de junio de cada año.",
+    "source": "76456412572d"
+  },
+  "guides/me/04-sales-tax/01.webp": {
+    "alt": "Tabla de tasas de Maine Revenue Services, con la fila General Sales al 5.5% resaltada",
+    "caption": "Maine Revenue Services indica que la tasa general del impuesto sobre las ventas es de 5.5% (visto en noviembre de 2026; confirme la tasa vigente).",
+    "source": "f3d12db6ebe4"
+  },
+  "guides/me/05-local-licence/01.webp": {
+    "alt": "Página para iniciar un negocio de Maine.gov, con la oración sobre permisos estatales, de ciudad o de pueblo resaltada",
+    "caption": "El portal de negocios de Maine indica que pueden aplicarse permisos o licencias estatales, de ciudad o de pueblo, y remite a Business Answers para encontrarlos.",
+    "source": "c21fe2074c9e"
+  },
+  "guides/ky/01-structure-and-name/01.webp": {
+    "alt": "Página de nombre y estructura de Kentucky Business One Stop, con la oración que dice que los dueños únicos no presentan nada ante la Secretary of State resaltada",
+    "caption": "Lea la sección Sole Proprietorship. Los dueños únicos no presentan nada ante la Secretary of State.",
+    "source": "cf9afad44335"
+  },
+  "guides/ky/01-structure-and-name/02.webp": {
+    "alt": "Página de tarifas de la Secretary of State de Kentucky, con la tarifa de $40 de los Articles of Organization de una LLC local resaltada",
+    "caption": "Si quiere una LLC, tenga en cuenta la tarifa de $40 por los artículos de organización (Articles of Organization).",
+    "source": "ba39297ac92d"
+  },
+  "guides/ky/02-register-business/01.webp": {
+    "alt": "Sección Sole Proprietorship de Kentucky Business One Stop, con la regla del Certificate of Assumed Name ante el secretario del condado resaltada",
+    "caption": "Presente un Certificate of Assumed Name (certificado de nombre comercial) ante el secretario de su condado si el nombre de su negocio no incluye su nombre real.",
+    "source": "eb000f07e5aa"
+  },
+  "guides/ky/02-register-business/02.webp": {
+    "alt": "Página de informes anuales de la Secretary of State de Kentucky, con la fecha límite del 30 de junio resaltada",
+    "caption": "Si formó una LLC, presente su informe anual de $15 entre el 1 de enero y el 30 de junio de cada año.",
+    "source": "154d0aca4e47"
+  },
+  "guides/ky/04-sales-tax/01.webp": {
+    "alt": "Página de registro de negocios del Department of Revenue de Kentucky, con la oración sobre la Tax Registration Application (Formulario 10A100) resaltada",
+    "caption": "Solicite en línea en MyTaxes.ky.gov con la Kentucky Tax Registration Application. Los formularios en papel pueden tardar hasta tres semanas.",
+    "source": "d2eca5bc6982"
+  },
+  "guides/ky/04-sales-tax/02.webp": {
+    "alt": "Página del impuesto sobre las ventas y el uso del Department of Revenue de Kentucky, con la oración sobre la tasa del 6 por ciento y la ausencia de impuestos locales resaltada",
+    "caption": "Tenga en cuenta la tasa estatal del 6%. Kentucky no tiene impuestos locales sobre las ventas.",
+    "source": "9bcf797c12f3"
+  },
+  "guides/ky/05-local-licence/01.webp": {
+    "alt": "Página de requisitos locales de Kentucky Business One Stop, con la oración sobre licencias comerciales e impuestos ocupacionales de ciudades y condados resaltada",
+    "caption": "Comuníquese con la ciudad y el condado donde tiene su negocio para preguntar por la licencia local y el impuesto ocupacional.",
+    "source": "fee69d372d94"
+  },
+  "guides/nh/01-structure-and-name/01.webp": {
+    "alt": "Ley RSA 304-C:191 de New Hampshire, que enumera las tarifas de las LLC, con la línea del certificado de formación de $100 resaltada",
+    "caption": "Compare la opción de la LLC. La ley estatal fija la tarifa del certificado de formación en $100 y la del informe anual en $100 al año.",
+    "source": "465abaa96fd8"
+  },
+  "guides/nh/01-structure-and-name/02.webp": {
+    "alt": "Ley RSA 349:1 de New Hampshire sobre nombres comerciales, con la regla para dueños únicos resaltada",
+    "caption": "Lea la regla del nombre comercial. Un dueño único que use un nombre distinto del propio debe registrarlo ante la Secretary of State.",
+    "source": "15a578ead887"
+  },
+  "guides/nh/02-register-business/01.webp": {
+    "alt": "Ley RSA 349:7 de New Hampshire sobre tarifas de nombres comerciales, con la oración de la tarifa de registro de $50 resaltada",
+    "caption": "Revise la tarifa del nombre comercial en la ley estatal. Registrar un nombre comercial ante la Secretary of State cuesta $50, y la renovación cuesta $50.",
+    "source": "9528ece3a82b"
+  },
+  "guides/nh/02-register-business/02.webp": {
+    "alt": "Ley RSA 304-C:194 de New Hampshire sobre informes anuales de las LLC, con el plazo del 1 de enero al 1 de abril resaltado",
+    "caption": "Si forma una LLC, tenga en cuenta el plazo del informe anual. El primer informe vence entre el 1 de enero y el 1 de abril del año siguiente al de su formación.",
+    "source": "861acdf893ec"
+  },
+  "guides/nh/04-sales-tax/01.webp": {
+    "alt": "Ley RSA 77-A:2 de New Hampshire sobre el impuesto a las ganancias de negocios, con la oración de la tasa del 7.5 por ciento resaltada",
+    "caption": "New Hampshire no tiene impuesto sobre las ventas. Lea la tasa del impuesto a las ganancias de negocios (business profits tax) que cobra en su lugar: 7.5% de las ganancias gravables.",
+    "source": "3941354c100d"
+  },
+  "guides/nh/04-sales-tax/02.webp": {
+    "alt": "Ley RSA 77-E:2 de New Hampshire sobre el impuesto a las empresas, con la oración de la tasa del 0.55 por ciento resaltada",
+    "caption": "Lea también la tasa del impuesto a las empresas (business enterprise tax). Es de 0.55% de la base imponible del valor de la empresa.",
+    "source": "c03d4eb80cf5"
+  },
+  "guides/co/04-sales-tax/01.webp": {
+    "alt": "Página de la licencia minorista estándar del Department of Revenue de Colorado, con el depósito de $50 para cuentas nuevas resaltado",
+    "caption": "Solicite su licencia de impuesto sobre las ventas. Cuesta $16 o menos, más un depósito de $50 que se devuelve después.",
+    "source": "744727bb7bc2"
+  },
+  "guides/co/04-sales-tax/02.webp": {
+    "alt": "Página para negocios de otros estados del Department of Revenue de Colorado, con el encabezado Annual Sales Over $100,000 resaltado",
+    "caption": "Los vendedores de fuera de Colorado necesitan una licencia cuando sus ventas minoristas en Colorado pasan de $100,000 en un año.",
+    "source": "a50000b7480f"
+  },
+  "guides/la/04-sales-tax/01.webp": {
+    "alt": "Página del impuesto general sobre las ventas y el uso del Department of Revenue de Luisiana, con la oración de la tasa estatal del 5% resaltada",
+    "caption": "Revise la tasa estatal del impuesto sobre las ventas con el Department of Revenue. Los impuestos de la parroquia y de la ciudad se suman aparte.",
+    "source": "a081bd748054"
+  },
+  "guides/la/04-sales-tax/02.webp": {
+    "alt": "Página para iniciar un negocio del Department of Revenue de Luisiana, con el enlace Access LaTAP resaltado",
+    "caption": "Regístrese en línea para su cuenta de impuesto sobre las ventas por medio de LaTAP.",
+    "source": "3c8614242c54"
+  },
+  "guides/ms/02-register-business/01.webp": {
+    "alt": "Página Annual Reports de la Secretary of State de Mississippi, con el párrafo del plazo del 1 de enero al 15 de abril resaltado",
+    "caption": "Si tiene una LLC, presente su informe anual en línea. La Secretary of State indica que puede presentarse desde el 1 de enero y vence el 15 de abril.",
+    "source": "8fcf99a6d319"
+  },
+  "guides/vt/01-structure-and-name/01.webp": {
+    "alt": "Página Limited Liability Company de la Secretary of State de Vermont, con el párrafo sobre los plazos de la presentación en línea resaltado",
+    "caption": "Si quiere una LLC, preséntela en línea. La Secretary of State indica que el trámite en línea suele tardar menos de 1 día hábil y no cuesta más.",
+    "source": "7e7cd87a7734"
+  },
+  "guides/vt/02-register-business/01.webp": {
+    "alt": "Página Assumed Name Registration de la Secretary of State de Vermont, con la línea sobre dueños únicos que usan un nombre distinto del propio resaltada",
+    "caption": "Un dueño único que hace negocios con un nombre distinto del propio lo registra como nombre comercial (assumed business name) ante la Secretary of State.",
+    "source": "f1e67e08d8b2"
+  },
+  "guides/vt/04-sales-tax/01.webp": {
+    "alt": "Página de introducción al impuesto sobre las ventas y el uso del Department of Taxes de Vermont, con la oración sobre registrarse para una Business Tax Account y una licencia resaltada",
+    "caption": "Regístrese para una Vermont Business Tax Account y una licencia antes de cobrar el impuesto. El Department of Taxes indica que el registro es gratis.",
+    "source": "ecf4ab19ef0f"
   }
 }

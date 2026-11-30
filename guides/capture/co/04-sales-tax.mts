@@ -1,5 +1,6 @@
-// Not captured: tax.colorado.gov shows a bot check to automated browsers
-// (checked 2026-11-27). Kept for a run from a normal browser session.
+// Captured by hand on 2026-11-30 in the owner's own Chrome (see the new-guide
+// skill, section 5), because the site blocks automated browsers. The images and
+// manifest entries were added by hand; this script is kept for the selectors.
 import { captureStep } from "../lib.mjs";
 
 const LICENSE = "https://tax.colorado.gov/standard-retail-license";
@@ -22,16 +23,16 @@ await captureStep("co", "04-sales-tax", [
   },
   {
     n: 2,
-    alt: "Colorado Department of Revenue out-of-state businesses page with the $100,000 retail sales threshold highlighted",
+    alt: "Colorado Department of Revenue out-of-state businesses page with the Annual Sales Over $100,000 heading highlighted",
     caption:
       "Sellers outside Colorado need a license once their Colorado retail sales pass $100,000 in a year.",
     setup: async (page) => {
       await page.goto(REMOTE);
       await page
-        .getByText(/\$100,000/)
+        .getByRole("heading", { name: /Annual Sales Over \$100,000/ })
         .first()
         .evaluate((el) => el.scrollIntoView({ block: "center" }));
     },
-    highlight: (page) => [page.getByText(/\$100,000/).first()],
+    highlight: (page) => [page.getByRole("heading", { name: /Annual Sales Over \$100,000/ }).first()],
   },
 ]);

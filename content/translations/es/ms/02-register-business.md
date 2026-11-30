@@ -1,5 +1,5 @@
 ---
-source: 091136bdf171
+source: 33c31ec9e9aa
 title: "Registrar su nombre comercial o su LLC"
 summary: "Registre un nombre ficticio ante la Mississippi Secretary of State si quiere que conste, o forme allí su LLC."
 time: "1–3 horas"
@@ -28,7 +28,7 @@ Toda LLC debe tener un agente registrado y una oficina registrada en Mississippi
 
 ## Informe anual de una LLC
 
-Una LLC de Mississippi debe presentar un **informe anual ante la Secretary of State cada año**. La lista de tarifas lo indica en $0 para una LLC de Mississippi (visto en noviembre de 2026; confirme la tarifa vigente). La ley estatal deja que la Secretary of State fije la fecha límite. Según se informa, su página de informes anuales da el 15 de abril, con la presentación abierta desde el 1 de enero. No pudimos abrir esa página, así que confirme la fecha con la Secretary of State. El estado puede disolver una LLC que lleve más de 60 días de atraso con su informe.
+Una LLC de Mississippi debe presentar un **informe anual ante la Secretary of State cada año**. La lista de tarifas lo indica en $0 para una LLC de Mississippi (visto en noviembre de 2026; confirme la tarifa vigente). La ley estatal deja que la Secretary of State fije la fecha límite. Su página de informes anuales indica que el informe de una LLC puede presentarse desde el 1 de enero y vence el 15 de abril (visto en noviembre de 2026), y que todos los informes anuales deben presentarse en línea. El estado puede disolver una LLC que lleve más de 60 días de atraso con su informe.
 
 El Department of Revenue (la oficina de impuestos del estado) describe el franchise tax de Mississippi (un impuesto estatal sobre las empresas) como un impuesto para las corporaciones. No pudimos confirmar cómo trata a una LLC, así que pregunte a un contador si su LLC debe presentar algo ante el Department of Revenue.
 
