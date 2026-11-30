@@ -1,5 +1,5 @@
 ---
-source: f7edc4a8f48c
+source: 550cc956cae4
 title: "Ver qué reemplaza al impuesto sobre las ventas en Montana (sin impuesto estatal)"
 summary: "Montana no tiene impuesto general sobre las ventas ni permiso de vendedor: conozca la reventa y el resort tax local."
 time: "30–45 minutos"
@@ -24,7 +24,7 @@ El estado sí tiene algunos impuestos específicos, como los de alojamiento y al
 
 Los proveedores de otros estados suelen pedir un certificado de reventa antes de venderle sin el impuesto sobre las ventas de su estado. Montana no tiene un número de permiso que darles. En cambio, el Department of Revenue ofrece el **Montana Business Registry Resale Certificate** (el certificado de reventa de Montana). Lo completa con su número de registro del negocio ante la Secretary of State del paso 2 y se lo entrega al proveedor. No lo envíe al Department of Revenue.
 
-El proveedor puede aceptarlo, pero no está obligado. Algunos estados, como Washington, pueden pedir su propio formulario. Si un proveedor lo rechaza porque usted no tiene un número de permiso de impuesto sobre las ventas, el Department of Revenue pide que el proveedor se comunique con esa oficina. El paso 13 menciona un número de registro del impuesto estatal sobre las ventas. En Montana, use en su lugar este certificado y su número de registro del negocio.
+El proveedor puede aceptarlo, pero no está obligado. Algunos estados, como Washington, pueden pedir su propio formulario. Si un proveedor lo rechaza porque usted no tiene un número de permiso de impuesto sobre las ventas, el Department of Revenue pide que el proveedor se comunique con esa oficina. El paso 13 trata de las cuentas con proveedores.
 
 ## Resort taxes locales
 
@@ -34,6 +34,6 @@ El Department of Revenue indica estos lugares: Red Lodge, Virginia City, West Ye
 
 ## Vender a otros estados
 
-No tener impuesto sobre las ventas en Montana no lo libera de los impuestos de otros estados. El Department of Revenue señala que un negocio de Montana que vende en línea a compradores de un estado que exige el cobro a los vendedores en línea tendrá que cobrar y pagar el impuesto de ese estado. El paso 6 explica cuándo empieza esa obligación. Ese paso menciona un permiso de Montana. No existe, así que entiéndalo como referido solo a otros estados.
+No tener impuesto sobre las ventas en Montana no lo libera de los impuestos de otros estados. El Department of Revenue señala que un negocio de Montana que vende en línea a compradores de un estado que exige el cobro a los vendedores en línea tendrá que cobrar y pagar el impuesto de ese estado. El paso 6 explica cuándo empieza esa obligación.
 
 Los vendedores de fuera de Montana no tienen impuesto sobre las ventas de Montana que cobrar en los pedidos enviados aquí, y no hay un umbral de ventas que vigilar.

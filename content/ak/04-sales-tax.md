@@ -27,8 +27,8 @@ If you are based in Alaska, count only sales you ship outside your home city or 
 
 ## Buying stock to resell
 
-Suppliers will ask for a resale certificate before they sell to you without tax. A city or borough that charges sales tax issues its own. **If your business is outside any taxing area, you can apply to the Commission for a resale certificate.** The Commission also issues a remote reseller certificate for stock delivered into a member area where you have no local presence. Step 13 mentions a state sales tax registration number. In Alaska, use your local or Commission certificate instead.
+Suppliers will ask for a resale certificate before they sell to you without tax. A city or borough that charges sales tax issues its own. **If your business is outside any taxing area, you can apply to the Commission for a resale certificate.** The Commission also issues a remote reseller certificate for stock delivered into a member area where you have no local presence. Step 13 covers supplier accounts.
 
 ## Selling to other states
 
-Having no state sales tax does not excuse you from other states' taxes. Step 6 explains when online sales into other states make you owe their tax. That step mentions a home-state permit. Alaska has none, so read it as covering other states only.
+Having no state sales tax does not excuse you from other states' taxes. Step 6 explains when online sales into other states make you owe their tax.
