@@ -676,6 +676,10 @@
     "country": "US",
     "code": "WY",
     "name": "Wyoming",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-30",
+    "publishedAt": "2026-11-30",
+    "confidence": "high",
+    "note": "Researched 2026-11-30; wyomingbusiness.org sits behind Cloudflare, so its facts come from the Secretary of State and Department of Revenue pages."
   }
 ]
