@@ -953,5 +953,765 @@
     "alt": "Página de la ciudad de Whitehorse sobre la licencia comercial, con la información de la licencia comercial resaltada",
     "caption": "Cada comunidad fija sus propias reglas. Whitehorse, por ejemplo, exige licencia a todos los negocios y un permiso de desarrollo para un negocio en casa. Consulte de la misma forma las reglas de su comunidad.",
     "source": "5cb5e576e3c4"
+  },
+  "guides/al/01-structure-and-name/01.webp": {
+    "alt": "Página de las LLC de la Alabama Secretary of State, con la tarifa de $200.00 de la Secretary of State para registrar una LLC nacional resaltada",
+    "caption": "Si está considerando una LLC, tenga en cuenta la tarifa de $200 antes de decidir.",
+    "source": "da80051fe4e6"
+  },
+  "guides/al/01-structure-and-name/02.webp": {
+    "alt": "Página de las LLC de la Alabama Secretary of State, con la frase sobre las palabras que debe contener el nombre de una LLC resaltada",
+    "caption": "Revise las palabras que debe contener el nombre de una LLC. Un dueño único puede operar con su propio nombre.",
+    "source": "123cd9b96a41"
+  },
+  "guides/al/02-register-business/01.webp": {
+    "alt": "Página de marcas de la Alabama Secretary of State, con la frase que define un nombre comercial resaltada",
+    "caption": "Lea cómo se registra un nombre comercial ante la Secretary of State. Es opcional para un dueño único.",
+    "source": "8052d91974de"
+  },
+  "guides/al/02-register-business/02.webp": {
+    "alt": "Página de las LLC de la Alabama Secretary of State, con la frase que exige un Certificate of Name Reservation antes de presentar los documentos resaltada",
+    "caption": "Para una LLC, reserve primero el nombre y luego presente el Certificate of Formation (certificado de constitución).",
+    "source": "f37f1a4611c3"
+  },
+  "guides/al/02-register-business/03.webp": {
+    "alt": "Página del business privilege tax del Alabama Department of Revenue, con la frase sobre la exención cuando el impuesto es de $100 o menos resaltada",
+    "caption": "Si tiene una LLC, revise las reglas del business privilege tax. No hay que presentar declaración cuando el impuesto es de $100 o menos.",
+    "source": "9d14e741a246"
+  },
+  "guides/al/04-sales-tax/01.webp": {
+    "alt": "Página de tasas estatales del impuesto sobre las ventas y el uso del Alabama Department of Revenue, con la tasa general de 4% resaltada",
+    "caption": "Tenga en cuenta la tasa estatal de 4%. Los impuestos sobre las ventas de la ciudad y del condado se suman a ella.",
+    "source": "5dc42a84af22"
+  },
+  "guides/al/04-sales-tax/02.webp": {
+    "alt": "Página del impuesto sobre las ventas del Alabama Department of Revenue, con la frase de que las declaraciones vencen el día 20 del mes siguiente resaltada",
+    "caption": "Presente su declaración a más tardar el día 20 del mes siguiente a las ventas de cada mes.",
+    "source": "1e3687d5af83"
+  },
+  "guides/al/05-local-licence/01.webp": {
+    "alt": "Página de la licencia de privilegio comercial del Alabama Department of Revenue, con la frase de que el probate judge o el license commissioner del condado emite la licencia resaltada",
+    "caption": "Obtenga su licencia estatal y del condado del probate judge (juez de sucesiones) o del license commissioner (comisionado de licencias) del condado.",
+    "source": "ad514d1141cc"
+  },
+  "guides/al/05-local-licence/02.webp": {
+    "alt": "Página de la licencia de privilegio comercial del Alabama Department of Revenue, con la frase que indica consultar con cada oficina de la ciudad resaltada",
+    "caption": "Las ciudades emiten sus propias licencias, así que consulte con cada ciudad donde haga negocios.",
+    "source": "7aad3b042b9a"
+  },
+  "guides/ar/01-structure-and-name/01.webp": {
+    "alt": "Preguntas frecuentes sobre corporaciones de la Arkansas Secretary of State, con la definición de empresa individual resaltada",
+    "caption": "Lea cómo describe la Secretary of State una empresa individual (sole proprietorship). No hay que presentar nada ante el estado para crearla.",
+    "source": "190227063d35"
+  },
+  "guides/ar/01-structure-and-name/02.webp": {
+    "alt": "Tabla de formularios y tarifas de las LLC de la Arkansas Secretary of State, con la fila del Certificate of Organization resaltada",
+    "caption": "Compare con la opción de la LLC. El certificado de organización (Certificate of Organization) cuesta $45 en línea o $50 en papel.",
+    "source": "17167a0d4fa6"
+  },
+  "guides/ar/02-register-business/01.webp": {
+    "alt": "Preguntas frecuentes sobre corporaciones de la Arkansas Secretary of State, con la línea sobre registrar un nombre comercial ante el secretario del condado resaltada",
+    "caption": "Registre el nombre comercial de un dueño único ante el county clerk (secretario del condado), no ante la Secretary of State.",
+    "source": "c396bfc6092f"
+  },
+  "guides/ar/02-register-business/02.webp": {
+    "alt": "Tabla de formularios y tarifas de las LLC de la Arkansas Secretary of State, con las filas del Certificate of Organization y del nombre ficticio resaltadas",
+    "caption": "Presente el Certificate of Organization para formar una LLC por $45 en línea. Un nombre ficticio cuesta $22.50 en línea.",
+    "source": "5412dc86865a"
+  },
+  "guides/ar/02-register-business/03.webp": {
+    "alt": "Página del franchise tax de la Arkansas Secretary of State, con la fila de Limited Liability Company que muestra $150 resaltada",
+    "caption": "Pague el franchise tax de $150 de la LLC a la Secretary of State antes del 1 de mayo de cada año.",
+    "source": "1debeec183e4"
+  },
+  "guides/ar/04-sales-tax/01.webp": {
+    "alt": "Página para registrar una cuenta de impuestos del Arkansas DFA, con el enlace para solicitar y la tarifa de $50 del permiso resaltados",
+    "caption": "Solicite su permiso de impuesto sobre las ventas en ATAP. La tarifa del permiso es de $50 y se paga al enviar la solicitud.",
+    "source": "68eb7916cc2f"
+  },
+  "guides/ar/04-sales-tax/02.webp": {
+    "alt": "Tabla de tasas estatales del impuesto sobre las ventas y el uso del Arkansas DFA, con la fila de la tasa estatal de 6.5% resaltada",
+    "caption": "Revise la tasa estatal de 6.5%. Las tasas de la ciudad y del condado se suman a ella.",
+    "source": "da0ea2e1714b"
+  },
+  "guides/ar/05-local-licence/01.webp": {
+    "alt": "Preguntas frecuentes sobre servicios para negocios de la Arkansas Secretary of State, con la respuesta sobre dónde obtener una licencia comercial estatal resaltada",
+    "caption": "Verifique si una junta o comisión estatal otorga licencias para lo que vende. Luego pregunte a su ciudad y a su condado por las licencias locales.",
+    "source": "5eb8a6e84fcd"
+  },
+  "guides/co/01-structure-and-name/01.webp": {
+    "alt": "Tabla de tarifas para negocios de la Colorado Secretary of State, con la fila de los Articles of Organization de una compañía de responsabilidad limitada resaltada",
+    "caption": "Tenga en cuenta la tarifa de $50 por presentar los artículos de organización (Articles of Organization) si elige una LLC. Una empresa individual no tiene que registrarse para crearse.",
+    "source": "1d25eb4bee69"
+  },
+  "guides/co/01-structure-and-name/02.webp": {
+    "alt": "Página de negocios de la Colorado Secretary of State, con el enlace a la búsqueda de disponibilidad de nombres resaltado",
+    "caption": "Use la búsqueda gratuita de disponibilidad de nombres para revisar el nombre de una LLC antes de presentar los documentos.",
+    "source": "a514d6150f0e"
+  },
+  "guides/co/02-register-business/01.webp": {
+    "alt": "Preguntas frecuentes sobre nombres comerciales de la Colorado Secretary of State, con la frase de que el Statement of Trade Name debe presentarse y pagarse en línea resaltada",
+    "caption": "Presente su Statement of Trade Name (declaración de nombre comercial) en línea ante la Secretary of State. No hay que registrarlo en el condado.",
+    "source": "47ee68394a32"
+  },
+  "guides/co/02-register-business/02.webp": {
+    "alt": "Tabla de tarifas para negocios de la Colorado Secretary of State, con las filas de Trade Name Statement y Trade Name Renewal resaltadas",
+    "caption": "Pague $20 por registrar un nombre comercial. Un dueño único lo renueva cada año por $5.",
+    "source": "3466850743fb"
+  },
+  "guides/co/02-register-business/03.webp": {
+    "alt": "Preguntas frecuentes sobre informes periódicos de la Colorado Secretary of State, con la frase sobre presentarlo dos meses antes o después del mes del informe resaltada",
+    "caption": "Si tiene una LLC, presente cada año su Periodic Report de $25 dentro de los dos meses anteriores o posteriores a su mes de informe.",
+    "source": "9e13d7c75783"
+  },
+  "guides/co/05-local-licence/01.webp": {
+    "alt": "Lista de verificación para negocios nuevos de la Colorado Secretary of State, con la línea sobre comunicarse con el ayuntamiento o el secretario del condado por las licencias comerciales resaltada",
+    "caption": "Comuníquese con el ayuntamiento (City Hall) o con el county clerk (secretario del condado) para preguntar qué licencias locales necesita.",
+    "source": "3f7a0eee9a48"
+  },
+  "guides/ct/01-structure-and-name/01.webp": {
+    "alt": "Página \"Choose a business structure\" de Business.CT.gov, con la frase que dice que las empresas individuales no presentan formularios resaltada",
+    "caption": "Tenga en cuenta que Connecticut no le pide a un dueño único presentar formularios ni pagar tarifas para empezar.",
+    "source": "9d7f29a8bb06"
+  },
+  "guides/ct/01-structure-and-name/02.webp": {
+    "alt": "Tabla de formularios y tarifas para LLC de Business.CT.gov, con las filas del certificado de organización y del informe anual resaltadas",
+    "caption": "Si está considerando una LLC, revise la tarifa de registro de $120 y el informe anual de $80.",
+    "source": "eeaa7625df92"
+  },
+  "guides/ct/02-register-business/01.webp": {
+    "alt": "Página \"Trade names\" de Business.CT.gov, con la frase sobre presentar el nombre comercial ante el town clerk local resaltada",
+    "caption": "Presente su nombre comercial ante el secretario (town clerk) del único pueblo donde hace la mayor parte de su negocio.",
+    "source": "d5404ced7235"
+  },
+  "guides/ct/02-register-business/02.webp": {
+    "alt": "Página \"Trade names\" de Business.CT.gov, con la frase sobre la tarifa de registro de $20 resaltada",
+    "caption": "Tenga en cuenta que la tarifa por registrar un nombre comercial es de $20 y se paga al town clerk.",
+    "source": "d4046b55b907"
+  },
+  "guides/ct/02-register-business/03.webp": {
+    "alt": "Tabla de formularios y tarifas para LLC de Business.CT.gov, con la fila del informe anual resaltada",
+    "caption": "Si tiene una LLC, presente en línea su informe anual de $80 entre el 1 de enero y el 31 de marzo.",
+    "source": "43fe90aba2e1"
+  },
+  "guides/ct/04-sales-tax/01.webp": {
+    "alt": "Página del impuesto sobre las ventas del Connecticut Department of Revenue Services, con la frase sobre la tarifa de registro de $100 resaltada",
+    "caption": "Regístrese en myconneCT. El Sales and Use Tax Permit cuesta $100.",
+    "source": "3f7241902fd2"
+  },
+  "guides/ct/04-sales-tax/02.webp": {
+    "alt": "Página del impuesto sobre las ventas del Connecticut Department of Revenue Services, con la frase que dice que no hay impuestos locales sobre las ventas resaltada",
+    "caption": "Cobre la tasa estatal de 6.35% en la mayoría de los productos. No hay impuestos locales sobre las ventas encima.",
+    "source": "2ba93acfd263"
+  },
+  "guides/ct/05-local-licence/01.webp": {
+    "alt": "Página \"Business licenses and permits\" de Business.CT.gov, con el enlace a la New Business Checklist resaltado",
+    "caption": "Use la New Business Checklist para ver qué licencias estatales necesita un negocio como el suyo.",
+    "source": "6738aa9fd8d4"
+  },
+  "guides/hi/01-structure-and-name/01.webp": {
+    "alt": "Preguntas frecuentes de la Hawaii Business Registration Division, con la respuesta sobre qué tipos de negocio deben registrarse resaltada",
+    "caption": "Lea qué negocios deben registrarse ante la Business Registration Division. Las empresas individuales no están en la lista.",
+    "source": "d41b64f01cdc"
+  },
+  "guides/hi/01-structure-and-name/02.webp": {
+    "alt": "Página de LLC nacionales de la Hawaii Business Registration Division, con la tarifa de los artículos de organización resaltada",
+    "caption": "Compare la opción de una LLC. Los artículos de organización (Formulario LLC-1) cuestan $50, más $1 para los State Archives.",
+    "source": "857ff22efd78"
+  },
+  "guides/hi/02-register-business/01.webp": {
+    "alt": "Página de nombres comerciales de la Hawaii Business Registration Division, con la tarifa de registro resaltada",
+    "caption": "Tenga en cuenta que registrar un nombre comercial es opcional. La tarifa es de $50, más $1 para los State Archives.",
+    "source": "6ebd174efcd8"
+  },
+  "guides/hi/02-register-business/02.webp": {
+    "alt": "Tabla de tarifas para LLC de la Hawaii Business Registration Division, con la fila del informe anual resaltada",
+    "caption": "Si forma una LLC, anote el informe anual. La tabla de tarifas indica $15.",
+    "source": "18148795b4f1"
+  },
+  "guides/hi/04-sales-tax/01.webp": {
+    "alt": "Preguntas frecuentes del Hawaii Department of Taxation sobre el general excise tax, con la respuesta sobre la tasa del impuesto resaltada",
+    "caption": "Tenga en cuenta que Hawái no tiene impuesto sobre las ventas. El general excise tax es de 4% en las ventas al por menor, y cada condado suma un recargo de 0.5%.",
+    "source": "5897ca430218"
+  },
+  "guides/hi/04-sales-tax/02.webp": {
+    "alt": "Preguntas frecuentes del Hawaii Department of Taxation sobre el general excise tax, con la respuesta sobre cómo solicitar una licencia resaltada",
+    "caption": "Solicítela con el Formulario BB-1 en Hawaii Tax Online. La licencia cuesta $20, un solo pago.",
+    "source": "44a9c47c86d9"
+  },
+  "guides/hi/05-local-licence/01.webp": {
+    "alt": "Página de pasos para empezar un negocio del Hawaii Business Action Center, con la sección de permisos y licencias resaltada",
+    "caption": "Use la sección de permisos y licencias del Business Action Center para encontrar la agencia estatal o el condado que corresponde a su actividad.",
+    "source": "235190c3ac05"
+  },
+  "guides/ia/01-structure-and-name/01.webp": {
+    "alt": "Página \"Starting a Business\" del Iowa Department of Revenue, con la pregunta sobre el FEIN abierta y la línea sobre el dueño único resaltada",
+    "caption": "Lea la página para empezar un negocio del Department of Revenue. Explica lo que necesita un dueño único sin empleados.",
+    "source": "f44b024ad55d"
+  },
+  "guides/ia/01-structure-and-name/02.webp": {
+    "alt": "Página \"Starting a Business\" del Iowa Department of Revenue, con la sección del impuesto estimado sobre los ingresos abierta y su primera frase resaltada",
+    "caption": "Iowa grava la ganancia de su negocio en su propia declaración, así que prevea pagos de impuestos estimados sobre los ingresos.",
+    "source": "4a8142b2f8e8"
+  },
+  "guides/ia/02-register-business/01.webp": {
+    "alt": "Página \"Trade Name Forms\" del registrador del condado de Washington, Iowa, con la frase sobre inscribir nombres comerciales de empresas individuales resaltada",
+    "caption": "Inscriba su nombre comercial ante el registrador de su condado (county recorder) si es dueño único. Este ejemplo es del condado de Washington; use la página de su propio condado.",
+    "source": "233fedd67d7c"
+  },
+  "guides/ia/02-register-business/02.webp": {
+    "alt": "Página \"Trade Name Forms\" del registrador del condado de Washington, Iowa, con la frase sobre la tarifa de inscripción resaltada",
+    "caption": "Revise la tarifa de inscripción y descargue el formulario de nombre comercial de su condado.",
+    "source": "a9144a05e622"
+  },
+  "guides/ia/04-sales-tax/01.webp": {
+    "alt": "Página \"Business Permit Registration\" del Iowa Department of Revenue, con la sección de registro en línea abierta y el enlace \"Register Online\" resaltado",
+    "caption": "Abra \"Online Permit Business Registration\" (registro de permisos en línea) y elija \"Register Online\" (registrarse en línea) para solicitarlo en GovConnectIowa.",
+    "source": "1bd14d578fe1"
+  },
+  "guides/ia/04-sales-tax/02.webp": {
+    "alt": "Guía del impuesto sobre las ventas y el uso de Iowa, con la frase que indica la tasa de 6% y el local option sales tax de 1% resaltada",
+    "caption": "Tenga en cuenta que la tasa estatal es de 6%, y la mayoría de los lugares suman un local option sales tax de 1%.",
+    "source": "2cef65f647d5"
+  },
+  "guides/ia/05-local-licence/01.webp": {
+    "alt": "Página del Business License Information Center de la Iowa Economic Development Authority, con la frase que dice que Iowa no tiene licencia comercial general resaltada",
+    "caption": "Tenga en cuenta que Iowa no tiene una licencia comercial general. Siga el enlace al Business License Information Center para buscar por actividad.",
+    "source": "d25e83676cd8"
+  },
+  "guides/id/01-structure-and-name/01.webp": {
+    "alt": "Página \"Legal Structure\" del portal de negocios de Idaho, con el título \"Business Names and Entity Types\" resaltado",
+    "caption": "Lea cómo Idaho registra el nombre comercial de un dueño único y una LLC.",
+    "source": "66beb267b281"
+  },
+  "guides/id/01-structure-and-name/02.webp": {
+    "alt": "Página \"Assumed Business Name\" del portal de negocios de Idaho, con la regla sobre buscar el nombre para las empresas individuales resaltada",
+    "caption": "Busque primero el nombre. Una LLC debe elegir un nombre que ningún otro negocio haya registrado.",
+    "source": "a79d0ea65462"
+  },
+  "guides/id/02-register-business/01.webp": {
+    "alt": "Página \"Assumed Business Name\" del portal de negocios de Idaho, con la nota de que registrar un nombre no da protección de responsabilidad resaltada",
+    "caption": "Lea la página sobre el nombre comercial (Assumed Business Name) y luego regístrelo ante la Secretary of State.",
+    "source": "8b249ca2478a"
+  },
+  "guides/id/02-register-business/02.webp": {
+    "alt": "Página \"Register a Business\" del portal de negocios de Idaho, con la oración que dice que presentar los informes anuales es gratis resaltada",
+    "caption": "Tenga en cuenta que el estado no cobra por presentar un informe anual, y que los nombres comerciales no presentan uno.",
+    "source": "587881d8bf49"
+  },
+  "guides/id/04-sales-tax/01.webp": {
+    "alt": "Página \"Who Needs a Seller's Permit\" de la Idaho State Tax Commission, con la oración que dice que solicitarlo es gratis resaltada",
+    "caption": "Verifique qué permiso de vendedor (seller's permit) necesita. Solicitarlo es gratis.",
+    "source": "0488a6030379"
+  },
+  "guides/id/04-sales-tax/02.webp": {
+    "alt": "Guía básica del impuesto sobre las ventas y el uso de la Idaho State Tax Commission, con la tasa de 6% resaltada",
+    "caption": "Cobre el impuesto estatal sobre las ventas de 6%, más cualquier impuesto local que sume su ciudad.",
+    "source": "0ca9e1638c2f"
+  },
+  "guides/id/05-local-licence/01.webp": {
+    "alt": "Página \"Register a Business\" del portal de negocios de Idaho, con la oración que dice que Idaho no tiene una licencia comercial estatal resaltada",
+    "caption": "Pregunte al secretario de su ciudad si necesita una licencia comercial o un permiso de ocupación en el hogar.",
+    "source": "95eec68f3477"
+  },
+  "guides/ks/01-structure-and-name/01.webp": {
+    "alt": "Página \"Register a Business\" de la Kansas Secretary of State, con la oración que dice que los dueños únicos no se registran resaltada",
+    "caption": "Tenga en cuenta que los dueños únicos no se registran ante la Kansas Secretary of State.",
+    "source": "ff4f6e6bf76b"
+  },
+  "guides/ks/01-structure-and-name/02.webp": {
+    "alt": "Página \"Register a Business\" de la Kansas Secretary of State, con el enlace al formulario DL de artículos de organización resaltado",
+    "caption": "Si está pensando en una LLC, abra el formulario DL para ver la tarifa y lo que piden los artículos de organización.",
+    "source": "ba29b1762646"
+  },
+  "guides/ks/02-register-business/01.webp": {
+    "alt": "Página \"Register a Business\" de la Kansas Secretary of State, con la nota de que los nombres DBA y comerciales no se registran resaltada",
+    "caption": "Tenga en cuenta que Kansas no registra nombres comerciales, ficticios ni DBA, así que no hay ningún registro de nombre.",
+    "source": "5e930039472a"
+  },
+  "guides/ks/02-register-business/02.webp": {
+    "alt": "Página \"Information Reports\" de la Kansas Secretary of State, con la fecha de vencimiento del 15 de abril para negocios con fines de lucro resaltada",
+    "caption": "Si forma una LLC, su informe informativo (information report) vence el 15 de abril cada dos años.",
+    "source": "49a79b2721a8"
+  },
+  "guides/ks/04-sales-tax/01.webp": {
+    "alt": "Página \"Business Registration\" del Kansas Department of Revenue, con el enlace \"Business Tax Registration Online\" resaltado",
+    "caption": "Empiece su registro del impuesto sobre las ventas en línea en el KDOR Customer Service Center.",
+    "source": "32d250bd67db"
+  },
+  "guides/ks/04-sales-tax/02.webp": {
+    "alt": "Preguntas frecuentes sobre el registro de negocios del Kansas Department of Revenue, con la respuesta de que registrarse no tiene costo resaltada",
+    "caption": "Tenga en cuenta que registrarse para el impuesto sobre las ventas de Kansas no tiene costo.",
+    "source": "44b2e423f5d9"
+  },
+  "guides/ks/04-sales-tax/03.webp": {
+    "alt": "Página \"Sales (Retailers)\" del Kansas Department of Revenue, con la oración sobre la tasa estatal de 6.5% resaltada",
+    "caption": "La tasa estatal es de 6.5%. Los impuestos sobre las ventas de la ciudad y el condado se suman a ella.",
+    "source": "54efa6832346"
+  },
+  "guides/ks/05-local-licence/01.webp": {
+    "alt": "Página \"Research Licenses and Permits\" de Kansas Business One Stop, con la recomendación de consultar con el condado y el gobierno local resaltada",
+    "caption": "Revise la lista estatal para sus productos y luego pregunte a su condado y su ciudad por los permisos locales.",
+    "source": "0f03071903c4"
+  },
+  "guides/la/01-structure-and-name/01.webp": {
+    "alt": "Página de formularios y tarifas de la Louisiana Secretary of State, con la fila de $125 de los artículos de organización de una LLC resaltada",
+    "caption": "Si está pensando en una LLC, revise la tarifa de los artículos de organización (Articles of Organization) en la lista de tarifas de la Secretary of State.",
+    "source": "825d9c759b10"
+  },
+  "guides/la/01-structure-and-name/02.webp": {
+    "alt": "Página de formularios y tarifas de la Louisiana Secretary of State, con la fila de $35 del informe anual de una LLC resaltada",
+    "caption": "Revise en la misma tabla la tarifa del informe anual que paga una LLC cada año.",
+    "source": "184421cd6419"
+  },
+  "guides/la/02-register-business/01.webp": {
+    "alt": "Preguntas frecuentes sobre negocios de la Louisiana Secretary of State, con la frase que dice que los DBA se presentan ante el secretario del tribunal de la parroquia resaltada",
+    "caption": "Lea dónde se presenta un nombre comercial (DBA): ante el secretario del tribunal de su parroquia (parish clerk of court), no ante la Secretary of State.",
+    "source": "9d3045543e3d"
+  },
+  "guides/la/02-register-business/02.webp": {
+    "alt": "Página de formularios y tarifas de la Louisiana Secretary of State, con la fila de $95 del registro del trade name resaltada",
+    "caption": "El registro estatal opcional del trade name (nombre comercial) tiene su propia tarifa en la lista de la Secretary of State.",
+    "source": "6ab831cf8098"
+  },
+  "guides/la/05-local-licence/01.webp": {
+    "alt": "Página de inicio de geauxBIZ, con el enlace a la lista de verificación de licencias comerciales resaltado",
+    "caption": "Abra la lista de verificación de licencias comerciales de geauxBIZ para ver las posibles licencias para su industria y su parroquia.",
+    "source": "c5abfd8336b1"
+  },
+  "guides/mn/01-structure-and-name/01.webp": {
+    "alt": "Sección 322C.0201 de los Minnesota Statutes, con la frase que fija el pago de $135 para registrar una LLC resaltada",
+    "caption": "Si está pensando en una LLC, revise la tarifa que fija la ley estatal antes de decidir.",
+    "source": "9df63212b470"
+  },
+  "guides/mn/01-structure-and-name/02.webp": {
+    "alt": "Sección 322C.0208 de los Minnesota Statutes, con el plazo del 31 de diciembre para la renovación anual resaltado",
+    "caption": "Tenga en cuenta que una LLC presenta una renovación a más tardar el 31 de diciembre de cada año, sin costo.",
+    "source": "bb5ec9b3ae49"
+  },
+  "guides/mn/02-register-business/01.webp": {
+    "alt": "Sección 333.01 de los Minnesota Statutes, con el requisito de publicar en un periódico el certificado de nombre comercial resaltado",
+    "caption": "Lea la regla de que el certificado de nombre comercial (assumed name certificate) se presenta ante la Secretary of State y después se publica.",
+    "source": "89196c9720ff"
+  },
+  "guides/mn/02-register-business/02.webp": {
+    "alt": "Sección 333.055 de los Minnesota Statutes, con la tarifa de $30 para registrar un nombre comercial resaltada",
+    "caption": "Revise la tarifa de registro del nombre comercial y que la renovación anual no tiene costo.",
+    "source": "8f0a971b5bad"
+  },
+  "guides/mn/04-sales-tax/01.webp": {
+    "alt": "Sección 297A.62 de los Minnesota Statutes, con la tasa general del 6.5% del impuesto sobre las ventas resaltada",
+    "caption": "Vea la tasa general de 6.5% en la ley estatal. Otro 0.375% en la subdivisión siguiente da un total de 6.875%.",
+    "source": "78bf156cd1cf"
+  },
+  "guides/mn/04-sales-tax/02.webp": {
+    "alt": "Sección 297A.66 de los Minnesota Statutes, con el umbral de $100,000 para vendedores de fuera del estado resaltado",
+    "caption": "Vendedores de otros estados: revise el umbral de 200 ventas o $100,000 para cobrar el impuesto sobre las ventas de Minnesota.",
+    "source": "06a720077cb5"
+  },
+  "guides/ms/01-structure-and-name/01.webp": {
+    "alt": "Preguntas frecuentes del Mississippi Department of Revenue sobre el impuesto sobre los ingresos individuales, con la respuesta sobre la tasa resaltada",
+    "caption": "Revise cómo grava Mississippi su ganancia. Los primeros $10,000 de ingresos gravables están exentos y la tasa sobre el resto está cambiando, así que confírmela para su año tributario.",
+    "source": "12063d14e7db"
+  },
+  "guides/ms/04-sales-tax/01.webp": {
+    "alt": "Página de impuestos sobre las ventas y el uso del Mississippi Department of Revenue, con la frase que exige un permiso antes de hacer negocios resaltada",
+    "caption": "Obtenga un permiso de impuesto sobre las ventas del Department of Revenue antes de vender. La tasa estatal es de 7%.",
+    "source": "563a08e6b594"
+  },
+  "guides/ms/04-sales-tax/02.webp": {
+    "alt": "Página de registro del Mississippi Department of Revenue, con la frase que pide a los solicitantes calcular dos semanas resaltada",
+    "caption": "Regístrese en línea por TAP. Su permiso llega por correo postal, así que calcule dos semanas.",
+    "source": "d670471a59c9"
+  },
+  "guides/ms/04-sales-tax/03.webp": {
+    "alt": "Página de requisitos de declaración del Mississippi Department of Revenue, con la frase sobre el vencimiento el día 20 resaltada",
+    "caption": "Presente cada declaración antes del día 20 del mes siguiente al período.",
+    "source": "e0732749e0a8"
+  },
+  "guides/mt/01-structure-and-name/01.webp": {
+    "alt": "Artículo de ayuda de la Montana Secretary of State sobre dueños únicos, con la definición de dueño único resaltada",
+    "caption": "La Secretary of State describe a un dueño único como un negocio que pertenece a una sola persona. Solo se registra si usa un nombre comercial (assumed business name).",
+    "source": "f00aa06ff2a4"
+  },
+  "guides/mt/01-structure-and-name/02.webp": {
+    "alt": "Artículo de ayuda de la Montana Secretary of State sobre la disponibilidad de nombres, con la frase sobre la aprobación del nombre resaltada",
+    "caption": "Busque su nombre en el buscador de empresas de la Secretary of State. Un nombre no está garantizado hasta que se apruebe su registro.",
+    "source": "56641ebe24c2"
+  },
+  "guides/mt/02-register-business/01.webp": {
+    "alt": "Artículo de ayuda de la Montana Secretary of State sobre cómo registrar un nombre comercial, con la tarifa de $20 y la renovación cada cinco años resaltadas",
+    "caption": "Siga los pasos de la Secretary of State para registrar en línea un nombre comercial. La tarifa es de $20 y el nombre se renueva cada cinco años.",
+    "source": "8e2755090fa0"
+  },
+  "guides/mt/02-register-business/02.webp": {
+    "alt": "Artículo de ayuda de la Montana Secretary of State sobre informes anuales, con la exención de la tarifa para los informes presentados antes del 15 de abril resaltada",
+    "caption": "Una LLC presenta un informe anual cada año. Preséntelo entre el 1 de enero y el 15 de abril, cuando la Secretary of State no cobra la tarifa.",
+    "source": "42412614fa2c"
+  },
+  "guides/mt/04-sales-tax/01.webp": {
+    "alt": "Página del Montana Department of Revenue sobre el impuesto sobre las ventas, con la frase de que Montana no tiene un impuesto general sobre las ventas resaltada",
+    "caption": "El Department of Revenue confirma que Montana no tiene un impuesto general sobre las ventas. No hay ningún permiso que solicitar.",
+    "source": "3e9363aad03d"
+  },
+  "guides/mt/04-sales-tax/02.webp": {
+    "alt": "Página del Montana Department of Revenue sobre el impuesto sobre las ventas, con la sección \"Businesses Purchasing Goods for Resale\" abierta y la indicación de no enviar el formulario resaltada",
+    "caption": "Abra \"Businesses Purchasing Goods for Resale\" (negocios que compran productos para revender) para encontrar el Montana Business Registry Resale Certificate. Entréguelo a su proveedor, no al Department of Revenue.",
+    "source": "d71a232982fa"
+  },
+  "guides/mt/04-sales-tax/03.webp": {
+    "alt": "Página del Montana Department of Revenue sobre el resort tax local, con la frase que dice que el resort tax es un impuesto sobre las ventas resaltada",
+    "caption": "Consulte la página del Department of Revenue sobre el resort tax para ver si su pueblo o zona cobra un resort tax local.",
+    "source": "adf8efa5dae2"
+  },
+  "guides/mt/05-local-licence/01.webp": {
+    "alt": "Página de licencias comerciales del Montana SBDC, con la frase que dice que las oficinas locales de la ciudad y el condado emiten todas las licencias comerciales resaltada",
+    "caption": "El Small Business Development Center de Montana explica que las oficinas de la ciudad y el condado emiten las licencias comerciales. Comuníquese con su propia ciudad y su condado.",
+    "source": "334e042203dc"
+  },
+  "guides/ne/01-structure-and-name/01.webp": {
+    "alt": "Página de información para nuevos negocios de la Nebraska Secretary of State, con la descripción de la empresa individual resaltada",
+    "caption": "Abra la sección \"Formation\" (constitución) y lea cómo describe la Secretary of State una empresa individual. Se requieren pocos trámites.",
+    "source": "cbf93919d501"
+  },
+  "guides/ne/01-structure-and-name/02.webp": {
+    "alt": "Página de formularios y tarifas de la Nebraska Secretary of State, con la fila de la tarifa del certificado de organización de una LLC resaltada",
+    "caption": "Compare con la opción de una LLC. Abra \"Limited Liability Companies (Domestic)\" para ver la tarifa del certificado de organización.",
+    "source": "4f1b469ebaf7"
+  },
+  "guides/ne/02-register-business/01.webp": {
+    "alt": "Página de formularios y tarifas de la Nebraska Secretary of State, con la fila de la Application for Trade Name resaltada",
+    "caption": "Abra \"Trade Names, Trademarks, and Services Marks\" para encontrar la Application for Trade Name (solicitud de nombre comercial) y su tarifa.",
+    "source": "dda37a16a365"
+  },
+  "guides/ne/02-register-business/02.webp": {
+    "alt": "Página de informes anuales y bienales de la Nebraska Secretary of State, con las fechas del informe bienal de una LLC resaltadas",
+    "caption": "Si forma una LLC, anote el informe bienal: vence en los años impares, antes del 1 de abril.",
+    "source": "8608a1f2a939"
+  },
+  "guides/ne/04-sales-tax/01.webp": {
+    "alt": "Página del impuesto sobre las ventas y el uso del Nebraska Department of Revenue, con la tasa estatal de 5.5% resaltada",
+    "caption": "Revise la tasa estatal en la página del impuesto sobre las ventas y el uso del Department of Revenue. Las tasas locales aparecen debajo.",
+    "source": "59e775487ccb"
+  },
+  "guides/ne/04-sales-tax/02.webp": {
+    "alt": "Página para empezar un negocio del Nebraska Department of Revenue, con la frase sobre la emisión del Sales Tax Permit resaltada",
+    "caption": "Lea cómo registrarse. Puede solicitarlo en línea o con el Formulario 20, y el Department emite su Sales Tax Permit.",
+    "source": "2fb6ccb04488"
+  },
+  "guides/ne/05-local-licence/01.webp": {
+    "alt": "Página de información para nuevos negocios de la Nebraska Secretary of State, con la frase que dice que no hay licencia comercial general resaltada",
+    "caption": "Abra la sección \"Formation\" (constitución). Nebraska no tiene una licencia comercial general, así que revise sus productos y consulte con su ciudad y su condado.",
+    "source": "67029fedb66d"
+  },
+  "guides/nm/01-structure-and-name/01.webp": {
+    "alt": "Página del New Mexico Business Portal sobre registrar la estructura del negocio, con la oración de que las empresas individuales no tienen que registrarse resaltada",
+    "caption": "Una empresa individual no se registra ante la Secretary of State. Una LLC sí.",
+    "source": "21c87dbceb76"
+  },
+  "guides/nm/02-register-business/01.webp": {
+    "alt": "Página de Business Services de la New Mexico Secretary of State, con el aviso de que todos los trámites de negocios pasaron a hacerse en línea resaltado",
+    "caption": "Presente en línea los artículos de organización de su LLC. La Secretary of State ya no acepta trámites en papel.",
+    "source": "6b361aae3606"
+  },
+  "guides/nm/04-sales-tax/01.webp": {
+    "alt": "Página del New Mexico Taxation and Revenue Department sobre quién debe registrar un negocio, con la oración de que registrarse no tiene costo resaltada",
+    "caption": "Regístrese ante el Taxation and Revenue Department para obtener un Business Tax Identification Number. No tiene costo.",
+    "source": "04897d8c23ab"
+  },
+  "guides/nm/04-sales-tax/02.webp": {
+    "alt": "Página de información general sobre el gross receipts tax de New Mexico, con la oración de que el impuesto se cobra a los negocios resaltada",
+    "caption": "El gross receipts tax se cobra a su negocio. Si se lo traspasa al cliente, indíquelo por separado en la factura.",
+    "source": "4d2955cd2fbe"
+  },
+  "guides/nm/04-sales-tax/03.webp": {
+    "alt": "Página de New Mexico sobre cómo determinar el nexo, con el umbral de $100,000 en ingresos brutos gravables resaltado",
+    "caption": "Los vendedores sin presencia física se registran cuando llegan a $100,000 de ingresos brutos gravables en el año calendario anterior.",
+    "source": "e72e030b6d86"
+  },
+  "guides/nv/01-structure-and-name/01.webp": {
+    "alt": "Página \"Start / Run a Business\" del Nevada Department of Taxation, con el título \"Step 2: Apply for a Business License\" resaltado",
+    "caption": "Tenga en cuenta que Nevada exige una State Business License de la Secretary of State, incluso a un dueño único.",
+    "source": "33c7c04f9f59"
+  },
+  "guides/nv/01-structure-and-name/02.webp": {
+    "alt": "Sección \"Income Tax in Nevada\" del Nevada Department of Taxation, con la oración de que el estado no cobra impuesto sobre los ingresos de las personas resaltada",
+    "caption": "Nevada no cobra impuesto estatal sobre los ingresos de las personas. Igual paga el impuesto federal sobre los ingresos.",
+    "source": "43ab7929e69c"
+  },
+  "guides/nv/02-register-business/01.webp": {
+    "alt": "Página \"Fictitious Firm Name\" del Clark County Clerk, con la oración sobre renovarlo cada cinco años resaltada",
+    "caption": "Registre un nombre ficticio ante el secretario de su condado. Este ejemplo es del condado de Clark, donde se renueva cada cinco años.",
+    "source": "bfd6c9a9afe3"
+  },
+  "guides/nv/02-register-business/02.webp": {
+    "alt": "Lista de tarifas del Clark County Clerk, con la fila del registro de nombre ficticio y su tarifa de $25.00 resaltada",
+    "caption": "Consulte la tarifa del secretario de su condado. El condado de Clark cobra $25 por registrarlo o renovarlo (visto en noviembre de 2026; confirme la tarifa vigente).",
+    "source": "26c2b7f6a338"
+  },
+  "guides/nv/04-sales-tax/01.webp": {
+    "alt": "Página \"Start / Run a Business\" del Nevada Department of Taxation, con el título \"Step 3: Apply for Required Tax Permits\" y el enlace a My Nevada Tax resaltados",
+    "caption": "Solicite en línea su permiso de impuesto sobre las ventas en My Nevada Tax. Primero necesita su State Business License.",
+    "source": "8b8dedea3284"
+  },
+  "guides/nv/04-sales-tax/02.webp": {
+    "alt": "Tabla \"Business Registration Fees\" del Nevada Department of Taxation, con la fila del permiso de impuesto sobre las ventas por local resaltada",
+    "caption": "El permiso de impuesto sobre las ventas cuesta $15 por local (visto en noviembre de 2026; confirme la tarifa vigente).",
+    "source": "89f7f50a161e"
+  },
+  "guides/nv/04-sales-tax/03.webp": {
+    "alt": "Página \"Sales Tax and Use Tax\" del Nevada Department of Taxation, con la sección \"Tax Rates\" abierta y la oración sobre la tasa básica de 6.85% resaltada",
+    "caption": "La tasa estatal básica es de 6.85%. Los condados suman sus propios impuestos, así que consulte la hoja de tasas de su condado.",
+    "source": "a46eb96b8667"
+  },
+  "guides/ok/01-structure-and-name/01.webp": {
+    "alt": "Página Business Organization Structures de la Oklahoma Secretary of State, con la descripción de la empresa individual resaltada",
+    "caption": "Lea el resumen de la Secretary of State sobre la empresa individual (sole proprietorship), la forma más sencilla de empezar.",
+    "source": "51a13dc69cc1"
+  },
+  "guides/ok/01-structure-and-name/02.webp": {
+    "alt": "Tabla de tarifas de la Oklahoma Secretary of State, con la fila de los artículos de organización de una LLC de Oklahoma resaltada",
+    "caption": "Si está pensando en una LLC, revise en la tabla de tarifas los $100 de los artículos de organización (Articles of Organization).",
+    "source": "b6a0b58c46eb"
+  },
+  "guides/ok/02-register-business/01.webp": {
+    "alt": "Tabla de tarifas de la Oklahoma Secretary of State, con la fila de Trade Name resaltada",
+    "caption": "Un Trade Name Report (informe de nombre comercial) presentado ante la Secretary of State cuesta $25.",
+    "source": "5e093bf77f73"
+  },
+  "guides/ok/02-register-business/02.webp": {
+    "alt": "Tabla de tarifas de la Oklahoma Secretary of State, con la fila de los certificados anuales de una LLC de Oklahoma o de otro estado resaltada",
+    "caption": "Si forma una LLC, cuente con $25 cada año para su certificado anual.",
+    "source": "38ed303e4034"
+  },
+  "guides/ok/04-sales-tax/01.webp": {
+    "alt": "Página del impuesto sobre las ventas y el uso de la Oklahoma Tax Commission, con la oración que indica la tasa estatal de 4.5% resaltada",
+    "caption": "La tasa estatal del impuesto sobre las ventas es de 4.5%. Los impuestos sobre las ventas del condado y de la ciudad se suman a esa tasa.",
+    "source": "defe9db02741"
+  },
+  "guides/ok/04-sales-tax/02.webp": {
+    "alt": "Página de licencias y permisos del Oklahoma Business Hub, con el costo del permiso de impuesto sobre las ventas de $20 más un cargo de gestión resaltado",
+    "caption": "Regístrese por el portal de la Tax Commission. El permiso cuesta $20 más un cargo de gestión.",
+    "source": "ea6b6ebc2211"
+  },
+  "guides/ok/05-local-licence/01.webp": {
+    "alt": "Página de licencias y permisos del Oklahoma Business Hub, con el encabezado \"Common Licensing Requirements by Industry\" resaltado",
+    "caption": "Elija su tipo de negocio para ver los requisitos estatales de licencias más comunes.",
+    "source": "21d17cf11c8e"
+  },
+  "guides/ok/05-local-licence/02.webp": {
+    "alt": "Página de licencias y permisos del Oklahoma Business Hub, con la oración sobre las licencias de la ciudad resaltada",
+    "caption": "Pregunte a su ciudad si exige una licencia comercial local.",
+    "source": "b2c8609d7e0a"
+  },
+  "guides/or/01-structure-and-name/01.webp": {
+    "alt": "Página Business Types de la Oregon Secretary of State, con la oración que describe la empresa individual resaltada",
+    "caption": "Abra la sección \"Sole Proprietorships\" (empresas individuales) en la página Business Types de la Secretary of State. Es la forma más sencilla de empezar.",
+    "source": "326bd71d1c5a"
+  },
+  "guides/or/01-structure-and-name/02.webp": {
+    "alt": "Página Business Types de la Oregon Secretary of State, con la oración que describe la compañía de responsabilidad limitada resaltada",
+    "caption": "Lea la sección \"Oregon Limited Liability Company\" si está pensando en una LLC.",
+    "source": "45deec9630a4"
+  },
+  "guides/or/02-register-business/01.webp": {
+    "alt": "Preguntas frecuentes sobre negocios de la Oregon Secretary of State, con la respuesta sobre cuándo vence una renovación resaltada",
+    "caption": "Abra \"When is my renewal due?\" (cuándo vence mi renovación) en las preguntas frecuentes de la Secretary of State. Un nombre comercial se renueva cada dos años y una LLC cada año.",
+    "source": "b3ed771cfef8"
+  },
+  "guides/or/02-register-business/02.webp": {
+    "alt": "Página de formularios para compañías de responsabilidad limitada de Oregón, con el requisito del agente registrado resaltado",
+    "caption": "Lea la regla del agente registrado antes de presentar los artículos de organización (Articles of Organization). El agente necesita una dirección física en Oregón.",
+    "source": "42e379bd2a40"
+  },
+  "guides/or/04-sales-tax/01.webp": {
+    "alt": "Página del impuesto sobre las ventas del Oregon Department of Revenue, con el párrafo que dice que Oregón no tiene impuesto general sobre las ventas resaltado",
+    "caption": "Lea la afirmación del Department of Revenue de que Oregón no tiene impuesto general sobre las ventas, así que no hay permiso que obtener.",
+    "source": "03929ea9bd95"
+  },
+  "guides/or/04-sales-tax/02.webp": {
+    "alt": "Página del Corporate Activity Tax del Oregon Department of Revenue, con la fila de la exclusión de $750,000 resaltada",
+    "caption": "Abra \"Who is subject to the CAT?\" (quién está sujeto al CAT) en la página del Corporate Activity Tax. Un negocio con $750,000 o menos de actividad comercial en Oregón queda excluido.",
+    "source": "034018c407f0"
+  },
+  "guides/or/05-local-licence/01.webp": {
+    "alt": "Página del Oregon Business Xpress License Directory, con el encabezado \"Start Your License Search\" resaltado",
+    "caption": "Busque por palabra clave en el Business Xpress License Directory para ver si lo que vende necesita una licencia estatal, y luego consulte con su ciudad y su condado.",
+    "source": "95375ad74c99"
+  },
+  "guides/ri/01-structure-and-name/01.webp": {
+    "alt": "Tabla Costs and Fees del RI Department of State, con la fila de la tarifa del registro inicial resaltada",
+    "caption": "Compare la primera tarifa de registro: $20 por el nombre comercial de un dueño único, $150 por una LLC.",
+    "source": "1a63d66d89c4"
+  },
+  "guides/ri/01-structure-and-name/02.webp": {
+    "alt": "Tabla Costs and Fees del RI Department of State, con la fila del impuesto corporativo mínimo resaltada",
+    "caption": "Revise el costo anual. Una LLC debe el impuesto mínimo de $400 cada año y un dueño único no.",
+    "source": "a42ac66ae460"
+  },
+  "guides/ri/02-register-business/01.webp": {
+    "alt": "Página Register a Trade Name del RI Department of State, con la oración que indica la tarifa de registro de $20 resaltada",
+    "caption": "Registre su nombre comercial en línea ante el Department of State. La tarifa de registro es de $20.",
+    "source": "38c955321494"
+  },
+  "guides/ri/02-register-business/02.webp": {
+    "alt": "Página File Annual Renewal del RI Department of State, con la oración que dice que las renovaciones son gratuitas resaltada",
+    "caption": "Renueve el nombre comercial cada año entre el 1 de septiembre y el 30 de noviembre. La renovación es gratuita.",
+    "source": "1f3fa4fd8c12"
+  },
+  "guides/ri/02-register-business/03.webp": {
+    "alt": "Tabla de informes anuales del RI Department of State, con la fila de Limited Liability Company resaltada",
+    "caption": "Si formó una LLC, presente su informe anual entre el 1 de febrero y el 1 de mayo. La tarifa es de $50.",
+    "source": "faab4d1d9ef5"
+  },
+  "guides/ri/04-sales-tax/01.webp": {
+    "alt": "Página de registro en línea de la RI Division of Taxation, con \"Permit to make sales at retail\" resaltado",
+    "caption": "Use el formulario Business Application and Registration para solicitar un permiso para hacer ventas al por menor.",
+    "source": "ef2a7386cf33"
+  },
+  "guides/ri/04-sales-tax/02.webp": {
+    "alt": "Página de registro en línea de la RI Division of Taxation, con la oración sobre qué registro tiene tarifa resaltada",
+    "caption": "La página dice que solo la licencia de vendedor de cigarrillos tiene tarifa, así que el permiso de ventas al por menor no tiene ninguna.",
+    "source": "6e8fd578fe16"
+  },
+  "guides/ri/05-local-licence/01.webp": {
+    "alt": "Página Municipal Registration del RI Department of State, con la oración sobre comunicarse con la oficina de registros de la ciudad o el pueblo resaltada",
+    "caption": "Revise la lista del Department of State de las ciudades y los pueblos que registran a todos los negocios, y luego pregunte en la suya.",
+    "source": "89db8e07bfa3"
+  },
+  "guides/sc/01-structure-and-name/01.webp": {
+    "alt": "Página Business Entities de la South Carolina Secretary of State, con la frase sobre las empresas individuales resaltada",
+    "caption": "Una empresa individual no se registra ante la Secretary of State, así que no hay nada que registrar para empezar.",
+    "source": "caa8e976de8e"
+  },
+  "guides/sc/01-structure-and-name/02.webp": {
+    "alt": "Preguntas frecuentes sobre entidades comerciales de la Secretary of State, con la respuesta sobre los derechos exclusivos a un nombre de negocio resaltada",
+    "caption": "Si está pensando en una LLC, tenga en cuenta que formarla no le da un derecho exclusivo sobre el nombre.",
+    "source": "4888bb0af5ff"
+  },
+  "guides/sc/02-register-business/01.webp": {
+    "alt": "Página Doing Business As de SC Business One Stop, con la frase que dice que el estado no registra los DBA resaltada",
+    "caption": "Carolina del Sur no registra los DBA, así que empiece por su ciudad o su condado.",
+    "source": "eb4ab83dc423"
+  },
+  "guides/sc/02-register-business/02.webp": {
+    "alt": "Página Doing Business As de SC Business One Stop, con el encabezado \"How to use a DBA in South Carolina\" resaltado",
+    "caption": "Siga la lista: verifique el nombre, anótelo en su licencia local e indíquelo en sus solicitudes de impuestos y de EIN.",
+    "source": "6d15c465a8bd"
+  },
+  "guides/sc/02-register-business/03.webp": {
+    "alt": "Preguntas frecuentes sobre entidades comerciales de la Secretary of State, con la respuesta que dice que la oficina no registra nombres comerciales (DBA o trade names) resaltada",
+    "caption": "La Secretary of State confirma que no registra nombres comerciales (DBA o trade names). Registra las LLC.",
+    "source": "24ef92ed119a"
+  },
+  "guides/sc/04-sales-tax/01.webp": {
+    "alt": "Página de licencias del SCDOR, con la tarifa de $50 de la Retail License resaltada en la tabla de licencias",
+    "caption": "La Retail License cuesta $50 por local (visto en noviembre de 2026; confirme la tarifa vigente).",
+    "source": "e9cb4833b8ad"
+  },
+  "guides/sc/04-sales-tax/02.webp": {
+    "alt": "Página de licencias del SCDOR, con el enlace a la Business Tax Application en MyDORWAY resaltado",
+    "caption": "Presente su solicitud con la Business Tax Application en MyDORWAY.",
+    "source": "0155794cb60a"
+  },
+  "guides/sc/04-sales-tax/03.webp": {
+    "alt": "Página Sales Tax del SCDOR, con la frase que indica la tasa estatal de 6% resaltada",
+    "caption": "La tasa estatal es de 6%. Los condados pueden sumar impuestos locales sobre las ventas.",
+    "source": "4079dc31882f"
+  },
+  "guides/sc/04-sales-tax/04.webp": {
+    "alt": "Página de vendedores remotos del SCDOR, con el umbral de $100,000 en ingresos brutos resaltado",
+    "caption": "Los vendedores de fuera de Carolina del Sur necesitan una Retail License cuando sus ventas al estado superan los $100,000.",
+    "source": "2c3341f8842e"
+  },
+  "guides/sc/05-local-licence/01.webp": {
+    "alt": "Página de licencias comerciales de SC Business One Stop, con la frase que dice que no hay una licencia comercial estatal resaltada",
+    "caption": "Carolina del Sur no tiene una licencia comercial estatal. La emite su condado o su ciudad.",
+    "source": "4d577dd7f96d"
+  },
+  "guides/sc/05-local-licence/02.webp": {
+    "alt": "Página de licencias comerciales de SC Business One Stop, con el encabezado del paso 1 sobre verificar su ubicación resaltado",
+    "caption": "Empiece por verificar si su ciudad y su condado exigen cada uno una licencia.",
+    "source": "0e9db8b32aa4"
+  },
+  "guides/ut/01-structure-and-name/01.webp": {
+    "alt": "Página de DBA de la Utah Division of Corporations, con la descripción del propietario único resaltada",
+    "caption": "Lea cómo describe la Division of Corporations a un propietario único, incluida su responsabilidad personal por las deudas.",
+    "source": "7614b48787a9"
+  },
+  "guides/ut/01-structure-and-name/02.webp": {
+    "alt": "Página de reglas para nombres de negocios de Utah, con la regla para el nombre de una compañía de responsabilidad limitada resaltada",
+    "caption": "Revise las palabras que debe incluir el nombre de una LLC, y la regla para los nombres DBA justo arriba.",
+    "source": "a31a7d22d44d"
+  },
+  "guides/ut/02-register-business/01.webp": {
+    "alt": "Página Doing Business As de la Utah Division of Corporations, con el título de la página resaltado",
+    "caption": "Empiece en la página de DBA de la Division of Corporations para registrar un nombre comercial ante el estado.",
+    "source": "e302ff8369f5"
+  },
+  "guides/ut/02-register-business/02.webp": {
+    "alt": "Página Domestic Limited Liability Company de la Utah Division of Corporations, con el título de la página resaltado",
+    "caption": "Si eligió una LLC, empiece en cambio en la página Domestic Limited Liability Company.",
+    "source": "e54673f15650"
+  },
+  "guides/ut/02-register-business/03.webp": {
+    "alt": "Página de renovaciones de la Utah Division of Corporations, con las fechas de vencimiento de la renovación resaltadas",
+    "caption": "Anote cuándo debe renovar: cada año para una LLC, cada 3 años para un DBA.",
+    "source": "eb6d640e48eb"
+  },
+  "guides/ut/04-sales-tax/01.webp": {
+    "alt": "Página del impuesto sobre las ventas y el uso de la Utah State Tax Commission, con la línea de solicitud en Taxpayer Access Point resaltada",
+    "caption": "Solicite su licencia del impuesto sobre las ventas en Taxpayer Access Point.",
+    "source": "9923acb4d7ed"
+  },
+  "guides/ut/04-sales-tax/02.webp": {
+    "alt": "Página de vendedores remotos de la Utah State Tax Commission, con el umbral de $100,000 en ingresos brutos resaltado",
+    "caption": "Los vendedores de fuera de Utah deben cobrar el impuesto cuando sus ventas a Utah superan los $100,000 en ingresos brutos.",
+    "source": "6bf0f53aa9f5"
+  },
+  "guides/ut/05-local-licence/01.webp": {
+    "alt": "Página de licencias comerciales del Utah Department of Commerce, con el requisito de licencia de la ciudad, el pueblo o el condado resaltado",
+    "caption": "Busque su ciudad, pueblo o condado en la lista y pregunte en su oficina por una licencia comercial.",
+    "source": "0589bada45e2"
+  },
+  "guides/wv/01-structure-and-name/01.webp": {
+    "alt": "Página de estructuras de negocio de la West Virginia Secretary of State, con el encabezado de las estructuras que se forman a través del State Tax Department resaltado",
+    "caption": "Una empresa individual se forma a través del State Tax Department, no de la Secretary of State. Lo hará en el paso 2.",
+    "source": "7bf1d3b1d94c"
+  },
+  "guides/wv/01-structure-and-name/02.webp": {
+    "alt": "Tabla de tarifas de la West Virginia Secretary of State, con la fila de Limited Liability Company resaltada",
+    "caption": "Compare la opción de la LLC. La Secretary of State indica una tarifa de $100, más $1 por los trámites en línea.",
+    "source": "6befed903d76"
+  },
+  "guides/wv/02-register-business/01.webp": {
+    "alt": "Página de registro comercial de la West Virginia Tax Division, con la frase que exige un certificado de registro comercial resaltada",
+    "caption": "Todo negocio, incluido un propietario único, necesita un certificado de registro comercial del State Tax Department antes de empezar a operar.",
+    "source": "5929b728c04e"
+  },
+  "guides/wv/02-register-business/02.webp": {
+    "alt": "Tabla de tarifas de nombres comerciales de la West Virginia Secretary of State, con la fila de Sole Proprietorship resaltada",
+    "caption": "Si opera con otro nombre, regístrelo ante la Secretary of State. La tabla no indica ninguna tarifa para una empresa individual.",
+    "source": "db1c4b492c56"
+  },
+  "guides/wv/04-sales-tax/01.webp": {
+    "alt": "Página de preguntas sobre el impuesto sobre las ventas y el uso de la West Virginia Tax Division, con la respuesta sobre el certificado de ventas resaltada",
+    "caption": "Virginia Occidental no tiene un permiso de vendedor aparte. Su certificado de registro comercial también es su certificado de ventas.",
+    "source": "2a0cb1f4b965"
+  },
+  "guides/wv/04-sales-tax/02.webp": {
+    "alt": "Página del impuesto municipal sobre las ventas y el uso de la West Virginia Tax Division, con la frase sobre combinar las tasas estatal y municipal resaltada",
+    "caption": "La tasa estatal es de 6%. Muchas ciudades suman 1%, así que revise la lista de municipios en esta página.",
+    "source": "df77bb9d528a"
+  },
+  "guides/wv/04-sales-tax/03.webp": {
+    "alt": "Página de vendedores remotos de la West Virginia Tax Division, con la frase del umbral de registro resaltada",
+    "caption": "Los vendedores de fuera de Virginia Occidental se registran cuando superan $100,000 en ventas o 200 transacciones entregadas en el estado.",
+    "source": "abee8084974b"
+  },
+  "guides/wv/05-local-licence/01.webp": {
+    "alt": "Página de licencias y permisos de Business4WV, con la frase sobre las licencias comerciales locales resaltada",
+    "caption": "El sitio de negocios del estado dice que la mayoría de las ciudades y los condados exigen una licencia o un permiso local. Use sus enlaces para contactar a los suyos.",
+    "source": "ed2d8430edb9"
   }
 }
