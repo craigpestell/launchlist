@@ -237,3 +237,54 @@ Canadian bodies have no official Spanish names: keep the English name (French in
 | linkLabel after the dash | lower case unless a proper name: "CRA — registro de empresas" | |
 | City Hall | ayuntamiento (City Hall) | |
 | personally liable | responder personalmente | |
+| gross receipts tax | gross receipts tax (GRT, impuesto sobre los ingresos brutos) | keep the English name; New Mexico |
+| nontaxable transaction certificate | certificado de transacción no gravable (nontaxable transaction certificate, NTTC) | New Mexico |
+| business profits tax / business enterprise tax | BPT (impuesto sobre las ganancias del negocio) / BET (impuesto sobre la actividad empresarial) | keep the English name; New Hampshire |
+| meals and rooms tax | meals and rooms tax (impuesto sobre comidas y alojamiento) | New Hampshire |
+| State Business License | State Business License (licencia comercial estatal) | Nevada |
+| Annual List | Annual List (lista anual) | Nevada |
+| Commerce Tax | Commerce Tax (impuesto al comercio) | Nevada |
+| city or town clerk | secretario de la ciudad o del pueblo | |
+| county assessor | tasador del condado (county assessor) | |
+| parish (Louisiana) | parroquia | explain once as Louisiana's counties |
+| parish clerk of court | secretario del tribunal de la parroquia (parish clerk of court) | Louisiana |
+| sales tax certificate (Louisiana) | sales tax certificate (certificado de impuesto sobre las ventas) | |
+| occupational license tax | occupational license tax (impuesto de licencia ocupacional) | Louisiana |
+| retailer certificate | retailer certificate (certificado de minorista) | Maine |
+| qualified newspaper / proof of publication | periódico autorizado / comprobante de publicación | |
+| retail delivery fee | retail delivery fee (cargo por entrega minorista) | Colorado, Minnesota |
+| administratively dissolved | disuelta por vía administrativa | |
+| business privilege tax | business privilege tax (un impuesto estatal sobre las empresas) | Alabama |
+| privilege license | licencia de privilegio (privilege license) | Alabama |
+| probate judge / probate office | probate judge (juez de sucesiones) / probate office (la oficina del juez de sucesiones) | Alabama |
+| license commissioner | license commissioner (comisionado de licencias) | Alabama |
+| Statement of Trade Name | Statement of Trade Name (declaración de nombre comercial) | Colorado |
+| Periodic Report | Periodic Report (informe periódico) | Colorado |
+| home-rule city | ciudad con autonomía local (home-rule city) | |
+| delinquent (entity status) | morosa (delinquent) | |
+| information report | informe informativo (information report) | Kansas |
+| limited liability entity tax | limited liability entity tax (impuesto estatal sobre las entidades de responsabilidad limitada) | Kentucky |
+| Business One Stop | <State> Business One Stop (el portal estatal para negocios) | Kansas, Kentucky |
+| forfeited (entity status) | pierde su registro (forfeited) | |
+| semiannual | semestral | |
+| county tax collector | recaudador de impuestos del condado (county tax collector) | |
+| blanket certificate | certificado general (blanket certificate) | |
+| resort tax | resort tax (impuesto turístico local) | Montana |
+| disregarded entity | entidad no considerada (disregarded entity) | |
+| biennial report | informe bienal (biennial report) | |
+| occupation tax | impuesto de ocupación (occupation tax) | |
+| personal property return | declaración de bienes muebles (personal property return) | |
+| Retail License | Retail License (licencia de venta al por menor) | South Carolina's sales tax permit |
+| business registration certificate | certificado de registro comercial | West Virginia |
+| city hall | ayuntamiento (city hall) | |
+| expedited processing | trámite acelerado | |
+| trade name certificate | certificado de nombre comercial (trade name certificate) | Connecticut |
+| Secretary of the State (Connecticut) | Secretary of the State (Secretaría de Estado de Connecticut) | feminine |
+| general excise tax (GET) | general excise tax (GET, un impuesto general sobre los ingresos brutos de los negocios) | Hawaii; then "el GET" |
+| local option sales tax | local option sales tax (impuesto local opcional sobre las ventas) | Iowa |
+| record (a document with the county) | inscribir | "registrarse" stays for tax registration |
+| annual certificate | certificado anual (annual certificate) | Oklahoma |
+| Trade Name Report | Trade Name Report (informe de nombre comercial) | Oklahoma |
+| Corporate Activity Tax (CAT) | Corporate Activity Tax (CAT) | Oregon; no Spanish name |
+| Division of Taxation (Rhode Island) | Division of Taxation (la oficina de impuestos del estado) | feminine |
+| tax assessor | tasador de impuestos (tax assessor) | |
