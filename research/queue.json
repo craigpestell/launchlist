@@ -629,7 +629,11 @@
     "country": "US",
     "code": "VT",
     "name": "Vermont",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-30",
+    "publishedAt": "2026-11-30",
+    "confidence": "high",
+    "note": "Researched 2026-11-30; tax.vermont.gov and sos.vermont.gov block automated browsers, so no screenshots; myVTax is offline Dec 9-14 2026; privacy act takes effect 2028-01-01."
   },
   {
     "id": "us-va",
