@@ -288,3 +288,17 @@ Canadian bodies have no official Spanish names: keep the English name (French in
 | Corporate Activity Tax (CAT) | Corporate Activity Tax (CAT) | Oregon; no Spanish name |
 | Division of Taxation (Rhode Island) | Division of Taxation (la oficina de impuestos del estado) | feminine |
 | tax assessor | tasador de impuestos (tax assessor) | |
+| transient merchant | comerciante ambulante (transient merchant) | North Dakota; Attorney General license |
+| fictitious business name statement | declaración de nombre comercial ficticio (DBA) | South Dakota |
+| borough | borough (la división de Alaska equivalente a un condado) | Alaska; explain the first time |
+| endorsement (on a business license) | endoso (endorsement) | Alaska |
+| remote reseller certificate | certificado de revendedor a distancia (remote reseller certificate) | Alaska |
+| assumed business name | nombre comercial (assumed business name) | Vermont |
+| S corporation | corporación S | |
+| meals and lodging taxes | impuestos sobre comidas y alojamiento | Vermont |
+| Basic Business License (BBL) | Basic Business License (BBL, licencia comercial básica) | District of Columbia |
+| Clean Hands | Clean Hands (manos limpias) | District of Columbia |
+| unincorporated business franchise tax | unincorporated business franchise tax (impuesto sobre los negocios no constituidos como corporación) | District of Columbia |
+| Office of Tax and Revenue (OTR) | OTR (la oficina de impuestos del Distrito) | feminine |
+| DLCP | DLCP (la oficina de licencias y protección al consumidor del Distrito) | masculine, "el DLCP" |
+| annual license tax | annual license tax (impuesto anual de licencia) | Wyoming |

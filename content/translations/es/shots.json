@@ -1713,5 +1713,220 @@
     "alt": "Página de licencias y permisos de Business4WV, con la frase sobre las licencias comerciales locales resaltada",
     "caption": "El sitio de negocios del estado dice que la mayoría de las ciudades y los condados exigen una licencia o un permiso local. Use sus enlaces para contactar a los suyos.",
     "source": "ed2d8430edb9"
+  },
+  "guides/de/01-structure-and-name/01.webp": {
+    "alt": "Página de Delaware One Stop sobre cómo formar un negocio, con la oración sobre los dueños únicos resaltada",
+    "caption": "Lea cómo describe One Stop una empresa individual. No es una entidad legal, así que no hay nada que formar.",
+    "source": "18009c35aef6"
+  },
+  "guides/de/01-structure-and-name/02.webp": {
+    "alt": "Página sobre el impuesto de las LLC de la Delaware Division of Corporations, con la oración sobre el impuesto anual de $400 resaltada",
+    "caption": "Compare el costo anual de una LLC. Toda LLC de Delaware paga un impuesto anual de $400 a más tardar el 1 de junio.",
+    "source": "0843e52199d9"
+  },
+  "guides/de/02-register-business/01.webp": {
+    "alt": "Preguntas frecuentes sobre licencias comerciales de la Delaware Division of Revenue, con la respuesta sobre quién necesita una licencia resaltada",
+    "caption": "Empiece por la licencia comercial. La Division of Revenue (la oficina de impuestos del estado) dice que quien haga negocios en Delaware necesita una.",
+    "source": "81d5b62c42c9"
+  },
+  "guides/de/02-register-business/02.webp": {
+    "alt": "Página de nombres comerciales de Delaware One Stop, con la oración sobre la tarifa de $25 resaltada",
+    "caption": "Si opera con otro nombre, regístrelo en One Stop. La tarifa es un pago único de $25 por nombre comercial.",
+    "source": "42bf5c557298"
+  },
+  "guides/de/04-sales-tax/01.webp": {
+    "alt": "Preguntas frecuentes sobre licencias comerciales de la Delaware Division of Revenue, con la oración que dice que no hay impuesto estatal sobre las ventas resaltada",
+    "caption": "Delaware no tiene impuesto estatal sobre las ventas. En cambio, grava los ingresos brutos de la mayoría de los negocios.",
+    "source": "08165f54a2fe"
+  },
+  "guides/de/04-sales-tax/02.webp": {
+    "alt": "Preguntas frecuentes sobre el impuesto sobre los ingresos brutos de la Delaware Division of Revenue, con la respuesta sobre los productos enviados fuera del estado resaltada",
+    "caption": "Los pedidos que envía a clientes fuera de Delaware no están gravados. Guarde un comprobante de cada envío.",
+    "source": "600f970cc1ef"
+  },
+  "guides/de/05-local-licence/01.webp": {
+    "alt": "Preguntas frecuentes sobre licencias comerciales de la Delaware Division of Revenue, con la oración sobre las licencias de la ciudad y el condado resaltada",
+    "caption": "Su licencia estatal puede no ser la única. Su ciudad o condado también puede exigir su propia licencia comercial.",
+    "source": "87c7f069f34b"
+  },
+  "guides/dc/01-structure-and-name/01.webp": {
+    "alt": "Página \"Domestic Limited Liability Company\" del DLCP, con la oración sobre presentar los artículos de organización resaltada",
+    "caption": "Si está pensando en una LLC, lea cómo indica el DLCP que se presentan los artículos de organización.",
+    "source": "62244d990e0d"
+  },
+  "guides/dc/01-structure-and-name/02.webp": {
+    "alt": "Tarifas de la Corporations Division del DLCP para compañías de responsabilidad limitada, con la tarifa del certificado de organización resaltada",
+    "caption": "Revise la tarifa para formar una LLC y la del informe bienal antes de decidir.",
+    "source": "03304f0a9005"
+  },
+  "guides/dc/02-register-business/01.webp": {
+    "alt": "Página \"Trade Name\" del DLCP, con la definición de nombre comercial resaltada",
+    "caption": "Vea si el nombre de su negocio cuenta como nombre comercial (trade name) en DC.",
+    "source": "d27866a070e5"
+  },
+  "guides/dc/02-register-business/02.webp": {
+    "alt": "Página \"Trade Name\" del DLCP, con la sección \"Trade Name Filing Fees\" resaltada",
+    "caption": "Anote la tarifa del nombre comercial y que se renueva cada dos años a más tardar el 1 de abril.",
+    "source": "ecba17e639e7"
+  },
+  "guides/dc/04-sales-tax/01.webp": {
+    "alt": "Página \"New Business Registration\" de la OTR, con el enlace \"FR-500 New Business Registration\" resaltado",
+    "caption": "Abra el FR-500 New Business Registration en MyTax.DC.gov para obtener su cuenta del impuesto sobre las ventas.",
+    "source": "ee436d123b2a"
+  },
+  "guides/dc/04-sales-tax/02.webp": {
+    "alt": "Página \"New Business Registration\" de la OTR, con la oración sobre el orden de los registros ante el DLCP y la OTR resaltada",
+    "caption": "Siga el orden de la OTR: primero el DLCP, luego el FR-500 y después su licencia comercial.",
+    "source": "54238acc3f24"
+  },
+  "guides/dc/05-local-licence/01.webp": {
+    "alt": "Preguntas frecuentes del DLCP sobre la Basic Business License, con la oración que dice que las licencias General Business se otorgan a tiendas minoristas y tiendas minoristas en línea resaltada",
+    "caption": "Lea quién recibe una licencia General Business, incluidas las tiendas minoristas en línea.",
+    "source": "14804f532bc1"
+  },
+  "guides/dc/05-local-licence/02.webp": {
+    "alt": "Página \"General Sales and Services\" del DLCP, con las tarifas de las licencias de 2 y 4 años resaltadas",
+    "caption": "Revise la tarifa de la licencia General Business por 2 o por 4 años.",
+    "source": "5a3b448e69c2"
+  },
+  "guides/wy/01-structure-and-name/01.webp": {
+    "alt": "Preguntas frecuentes sobre negocios de la Wyoming Secretary of State, con la respuesta sobre el annual license tax de $60 resaltada",
+    "caption": "Revise el costo anual de una LLC. Una LLC con $300,000 o menos en activos en Wyoming paga un annual license tax (impuesto anual de licencia) de $60.",
+    "source": "a60397cf018c"
+  },
+  "guides/wy/02-register-business/01.webp": {
+    "alt": "Preguntas frecuentes sobre negocios de la Wyoming Secretary of State, con la respuesta de que registrar un nombre DBA no es obligatorio resaltada",
+    "caption": "Lea la respuesta de la Secretary of State: en Wyoming, registrar un nombre comercial (DBA) es opcional.",
+    "source": "188ca4df8505"
+  },
+  "guides/wy/02-register-business/02.webp": {
+    "alt": "Preguntas frecuentes sobre negocios de la Wyoming Secretary of State, con la respuesta sobre la fecha del informe anual resaltada",
+    "caption": "Si forma una LLC, su informe anual vence cada año el primer día del mes en que se formó.",
+    "source": "9971052a1430"
+  },
+  "guides/wy/04-sales-tax/01.webp": {
+    "alt": "Preguntas frecuentes sobre impuestos al consumo del Wyoming Department of Revenue, con la respuesta sobre la solicitud en línea en dos pasos resaltada",
+    "caption": "Haga la solicitud en dos pasos: abra una cuenta de WYIFS y luego solicite la licencia del impuesto sobre las ventas y el uso en ese mismo sistema.",
+    "source": "3887cfef7e08"
+  },
+  "guides/wy/04-sales-tax/02.webp": {
+    "alt": "Preguntas frecuentes sobre impuestos al consumo del Wyoming Department of Revenue, con la respuesta sobre la tasa estatal de 4% resaltada",
+    "caption": "La tasa estatal es de 4%, y los condados pueden sumar impuestos locales aprobados por los votantes.",
+    "source": "5a9f0c1f52af"
+  },
+  "guides/wy/04-sales-tax/03.webp": {
+    "alt": "Página de registro del impuesto sobre las ventas y el uso del Wyoming Department of Revenue, con el enlace \"Application - Regular Vendors\" resaltado",
+    "caption": "Para solicitarla en papel, use el formulario \"Application - Regular Vendors\" e incluya la tarifa de $60 (visto en noviembre de 2026; confirme la tarifa vigente).",
+    "source": "b902af574fad"
+  },
+  "guides/wy/05-local-licence/01.webp": {
+    "alt": "Preguntas frecuentes sobre negocios de la Wyoming Secretary of State, con la respuesta sobre las licencias específicas y el secretario de la ciudad resaltada",
+    "caption": "Pregunte en la oficina del secretario de la ciudad donde hace negocios qué licencias o permisos necesita.",
+    "source": "866ed632a035"
+  },
+  "guides/nd/01-structure-and-name/01.webp": {
+    "alt": "Página Sole Proprietorship de la North Dakota Secretary of State, con la oración que describe una empresa individual resaltada",
+    "caption": "Lea la descripción general de la empresa individual (sole proprietorship) de la Secretary of State, la forma más sencilla de empezar.",
+    "source": "996a035ecc92"
+  },
+  "guides/nd/01-structure-and-name/02.webp": {
+    "alt": "Página sobre las LLC de la North Dakota Secretary of State, con la tarifa de registro de una LLC resaltada",
+    "caption": "Si está considerando una LLC, abra \"Business Limited Liability Company\" para ver las tarifas de registro y del informe anual.",
+    "source": "ef19b5a56f1e"
+  },
+  "guides/nd/02-register-business/01.webp": {
+    "alt": "Página Register a Business de la North Dakota Secretary of State, con la oración sobre el registro de nombres comerciales resaltada",
+    "caption": "Abra \"Trade Name\" (nombre comercial) para ver que los nombres comerciales se registran en el FirstStop Portal y se renuevan cada 5 años.",
+    "source": "057424cacf8a"
+  },
+  "guides/nd/02-register-business/02.webp": {
+    "alt": "Página Maintain Registration de la North Dakota Secretary of State, con la oración sobre el plazo del informe anual resaltada",
+    "caption": "Si forma una LLC, abra \"Annual Report Deadlines\" (plazos del informe anual): los informes de una LLC vencen el 15 de noviembre, a partir del año siguiente a su registro.",
+    "source": "418325eff722"
+  },
+  "guides/nd/04-sales-tax/01.webp": {
+    "alt": "Página Sales and Use Tax de la North Dakota Office of State Tax Commissioner, con la tasa estatal de 5% resaltada",
+    "caption": "La tasa estatal del impuesto sobre las ventas es de 5% para la mayoría de las ventas al por menor; las ciudades y los condados pueden sumar la suya.",
+    "source": "a94d0ee135ec"
+  },
+  "guides/nd/04-sales-tax/02.webp": {
+    "alt": "Página Sales and Use Tax de la North Dakota Office of State Tax Commissioner, con el consejo de solicitar 30 días antes de abrir resaltado",
+    "caption": "Abra \"Apply for a Sales and Use Tax Permit\" (solicitar un permiso): haga la solicitud en ND TAP 30 días antes de abrir.",
+    "source": "27460ee360a5"
+  },
+  "guides/nd/05-local-licence/01.webp": {
+    "alt": "Página Start a Business de la North Dakota Secretary of State, con la primera oración de la sección Getting Licensed resaltada",
+    "caption": "Abra \"Getting Licensed\" (obtener licencias) para ver las licencias estatales que otorgan el Attorney General y la Secretary of State.",
+    "source": "cc04bab46478"
+  },
+  "guides/sd/01-structure-and-name/01.webp": {
+    "alt": "Página de tarifas de registro de la South Dakota Secretary of State, con las tarifas de Domestic Articles of Organization resaltadas",
+    "caption": "Busque \"Domestic Articles of Organization\" en la sección de LLC de la tabla de tarifas: (1) la tarifa en línea y (2) la tarifa en papel.",
+    "source": "11a37a7eacb6"
+  },
+  "guides/sd/01-structure-and-name/02.webp": {
+    "alt": "Página de búsqueda de disponibilidad de nombres de negocios de la South Dakota Secretary of State, con el formulario de búsqueda resaltado",
+    "caption": "Busque el nombre de su negocio en la búsqueda de disponibilidad de nombres de la Secretary of State.",
+    "source": "7cbdeb55bab3"
+  },
+  "guides/sd/01-structure-and-name/03.webp": {
+    "alt": "Página de impuestos del South Dakota Department of Revenue, con la oración que dice que el estado no cobra impuesto sobre los ingresos resaltada",
+    "caption": "Revise la sección \"Income Tax\" (impuesto sobre los ingresos). Dakota del Sur no cobra impuesto estatal sobre los ingresos.",
+    "source": "aaa715bf0ba2"
+  },
+  "guides/sd/02-register-business/01.webp": {
+    "alt": "Página de tarifas de registro de la South Dakota Secretary of State, con la tarifa de registro de un nombre comercial (DBA) resaltada",
+    "caption": "Busque la tabla \"Register a DBA (Fictitious) Business Name\": (1) la tarifa de registro y (2) la tarifa de renovación.",
+    "source": "a61e7928cb50"
+  },
+  "guides/sd/02-register-business/02.webp": {
+    "alt": "Página de servicios de nombres comerciales (DBA) de la South Dakota Secretary of State, con la opción Register a New DBA resaltada",
+    "caption": "Abra los servicios de nombres comerciales (DBA) y elija \"Register a New DBA\" (registrar un DBA nuevo). Las renovaciones aparecen debajo.",
+    "source": "9e481f7a6b28"
+  },
+  "guides/sd/04-sales-tax/01.webp": {
+    "alt": "Página del impuesto sobre las ventas y el uso del South Dakota Department of Revenue, con la tasa estatal de 4.2% resaltada",
+    "caption": "Revise la tasa estatal en la parte superior de la página del impuesto sobre las ventas y el uso del Department of Revenue.",
+    "source": "3c3c8c5af980"
+  },
+  "guides/sd/04-sales-tax/02.webp": {
+    "alt": "Página del impuesto sobre las ventas y el uso del South Dakota Department of Revenue, con la sección How To Get A License resaltada",
+    "caption": "En \"How To Get A License\" (cómo obtener una licencia), abra la Tax License Application para hacer la solicitud en línea.",
+    "source": "88e878c510e7"
+  },
+  "guides/sd/04-sales-tax/03.webp": {
+    "alt": "Página del impuesto municipal del South Dakota Department of Revenue, con el impuesto del condado sobre las ventas a partir del 1 de enero de 2027 resaltado",
+    "caption": "Tenga en cuenta los impuestos locales: (1) el impuesto del condado sobre las ventas a partir del 1 de enero de 2027 y (2) el impuesto municipal sobre las ventas, por lo general de 1% a 2%.",
+    "source": "74cb1e034d3e"
+  },
+  "guides/ak/01-structure-and-name/01.webp": {
+    "alt": "Página del impuesto sobre los ingresos personales del Alaska Department of Revenue, con la frase de que Alaska no tiene un impuesto sobre los ingresos personales resaltada",
+    "caption": "El Department of Revenue confirma que Alaska no tiene un impuesto sobre los ingresos personales, así que las ganancias de su negocio no pagan impuesto estatal sobre los ingresos.",
+    "source": "f6b1400f89c5"
+  },
+  "guides/ak/02-register-business/01.webp": {
+    "alt": "Sección 43.70.030 de los Alaska Statutes, con la tarifa de $50 al año de la licencia comercial resaltada",
+    "caption": "La ley de Alaska fija la tarifa de la licencia comercial estatal en $50 al año. Todo negocio necesita una, incluso un dueño único.",
+    "source": "ef34401d4bad"
+  },
+  "guides/ak/02-register-business/02.webp": {
+    "alt": "Alaska Administrative Code 3 AAC 16.065, con la tarifa de $100 del informe bienal de una compañía de responsabilidad limitada de Alaska resaltada",
+    "caption": "Una LLC presenta un informe bienal (biennial report) cada dos años. El reglamento fija la tarifa para una LLC de Alaska en $100.",
+    "source": "43ff44183372"
+  },
+  "guides/ak/04-sales-tax/01.webp": {
+    "alt": "Página del impuesto sobre las ventas y el uso del Alaska Department of Revenue, con la frase de que el estado no tiene impuesto sobre las ventas y el uso pero algunas jurisdicciones locales sí resaltada",
+    "caption": "El Department of Revenue confirma que Alaska no tiene impuesto estatal sobre las ventas, pero algunas ciudades y boroughs cobran el suyo.",
+    "source": "a371a6d94fe7"
+  },
+  "guides/ak/04-sales-tax/02.webp": {
+    "alt": "Página para vendedores de la Alaska Remote Seller Sales Tax Commission, con el umbral estatal de $100,000 resaltado",
+    "caption": "La Remote Seller Sales Tax Commission dice que los vendedores con $100,000 en ventas brutas hacia Alaska deben registrarse y cobrar el impuesto para sus miembros.",
+    "source": "689d226b172f"
+  },
+  "guides/ak/04-sales-tax/03.webp": {
+    "alt": "Página de la Alaska Remote Seller Sales Tax Commission con la sección \"Alaskan-Based Sellers\" abierta y la frase sobre el certificado de reventa resaltada",
+    "caption": "Abra \"Alaskan-Based Sellers\" (vendedores con sede en Alaska). Un vendedor fuera de toda zona con impuesto puede solicitar un certificado de reventa a la Commission.",
+    "source": "cb1cf6ecc2b3"
   }
 }
