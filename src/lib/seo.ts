@@ -21,9 +21,9 @@ import type { Topic } from "@/lib/topics";
  * new-guide skill (.claude/skills/new-guide/SKILL.md).
  */
 
-export const SITE_NAME = "LaunchList";
+export const SITE_NAME = "Main Street Guides";
 export const SITE_URL = (
-  process.env.APP_URL ?? "https://launchlist.bizrocket.ca"
+  process.env.APP_URL ?? "https://mainstreetguides.com"
 ).replace(/\/$/, "");
 
 /** Search results cut descriptions at about 155 to 160 characters. */

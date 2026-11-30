@@ -3,8 +3,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "LaunchList",
-    short_name: "LaunchList",
+    name: "Main Street Guides",
+    short_name: "Main Street",
     description:
       siteDescription(),
     start_url: "/",

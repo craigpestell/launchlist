@@ -1,6 +1,6 @@
 ---
 name: new-guide
-description: Create or extend any LaunchList guide - a region guide (a province, territory or US state), a step shared by a whole country (federal IDs and taxes), or a topic guide (a how-to that isn't tied to a place, like "Find your IP address") - with steps, checklists and annotated screenshots. Use when asked for a new guide, a new state or province, or a guide on a tool, website or task.
+description: Create or extend any Main Street Guides guide - a region guide (a province, territory or US state), a step shared by a whole country (federal IDs and taxes), or a topic guide (a how-to that isn't tied to a place, like "Find your IP address") - with steps, checklists and annotated screenshots. Use when asked for a new guide, a new state or province, or a guide on a tool, website or task.
 ---
 
 # New guide
@@ -69,7 +69,7 @@ Ask what the reader will do with the result, and check the guide against that. T
 - **Say where to go first.** The first checklist item and the first body section tell the reader to open the site ("Click the X button above, or go to x.com"). The `linkUrl` button alone isn't an instruction.
 - **Keep steps consistent**: anything step 1 says to collect, the later steps say to use or send.
 
-Linked guides get read by people outside LaunchList's usual audience, so keep the wording general ("a service", "a provider"), not only "your store".
+Linked guides get read by people outside Main Street Guides's usual audience, so keep the wording general ("a service", "a provider"), not only "your store".
 
 ## 4. Capture script
 

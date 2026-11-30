@@ -1,6 +1,6 @@
 ---
 name: writing-style
-description: The LaunchList writing style for every guide - region, shared, topic and translated - covering voice, reading level, titles, summaries, checklists, numbers, fees, dates, links, uncertain facts, terms, spelling per country and per-language notes. Use whenever you write, edit, review or translate guide content, captions or alt text.
+description: The Main Street Guides writing style for every guide - region, shared, topic and translated - covering voice, reading level, titles, summaries, checklists, numbers, fees, dates, links, uncertain facts, terms, spelling per country and per-language notes. Use whenever you write, edit, review or translate guide content, captions or alt text.
 ---
 
 # Writing style
@@ -19,10 +19,10 @@ So every sentence either tells them what to do or explains why it matters. If it
 
 - **Second person, active voice, present tense.** "You register online", not "Registration can be completed online" or "The owner will need to".
 - **Plain and calm.** No hype, no jokes, no exclamation marks, no "simply", "just" (as in "just click"), "easy", "obviously" or "of course": what is easy for us may not be for the reader.
-- **We** is LaunchList, and only for a recommendation: "We recommend registering from the start." Never "I".
+- **We** is Main Street Guides, and only for a recommendation: "We recommend registering from the start." Never "I".
 - **Information, not advice.** Say what the rules are and what most small sellers do. Where the answer depends on the reader's situation, say who decides it: "Ask an accountant whether...", "Check with your city". Never "you should file as..." or "you must incorporate".
 - **Direct about obligations.** If the law requires something, say so plainly and bold it once: "You **must register** once your sales pass $30,000."
-- Keep the wording general where a guide may be read outside LaunchList's usual audience: "a service", "a provider", not only "your store".
+- Keep the wording general where a guide may be read outside Main Street Guides's usual audience: "a service", "a provider", not only "your store".
 
 ## Reading level and sentences
 

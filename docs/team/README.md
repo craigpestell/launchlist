@@ -1,6 +1,6 @@
 # Team handbook
 
-LaunchList is built by a small company whose staff are Claude Code subagents from the `company-full` plugin in [company-kit](https://github.com/craigpestell/company-kit). The founder sets direction and approves anything that cannot be undone. The agents do the rest and work things out among themselves instead of sending questions back to the founder.
+Main Street Guides is built by a small company whose staff are Claude Code subagents from the `company-full` plugin in [company-kit](https://github.com/craigpestell/company-kit). The founder sets direction and approves anything that cannot be undone. The agents do the rest and work things out among themselves instead of sending questions back to the founder.
 
 Everything specific to this project (stack, commands, hosting, rules, deploy gate, what only the founder approves) is in [`project.md`](project.md). Every role reads it first.
 

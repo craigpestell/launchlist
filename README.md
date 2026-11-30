@@ -1,4 +1,4 @@
-# LaunchList
+# Main Street Guides
 
 Step-by-step checklists for launching and running an online store, with a guide at each step: setup guides for each province and territory, plus topic guides that apply to any store. Anonymous visitors: progress saved in the browser (localStorage), nothing sent to a server.
 Optional account (magic-link email login): progress saved to Postgres and synced across devices. Ticks already in the browser are merged into the account on first sign-in.
@@ -49,7 +49,7 @@ without `RESEND_API_KEY` the sign-in link is printed in the dev server console, 
 
 Production needs: `DATABASE_URL` (e.g. Neon via Vercel Marketplace; run `npm run db:migrate` against it),
 `RESEND_API_KEY` + `EMAIL_FROM` (verified sending domain), `NEXT_PUBLIC_TURNSTILE_SITE_KEY` + `TURNSTILE_SECRET_KEY`
-(production fails closed without Turnstile), `ADMIN_EMAIL` (only this account can open `/admin`), and `APP_URL` (`https://launchlist.bizrocket.ca`).
+(production fails closed without Turnstile), `ADMIN_EMAIL` (only this account can open `/admin`), and `APP_URL` (`https://mainstreetguides.com`).
 Optional: `NEXT_PUBLIC_GA_ID` turns on Google Analytics 4 (set it for Production only, then redeploy).
 
 Notes: sign-in tokens are hashed, single use and expire in 15 minutes; the link opens a confirm page so email scanners

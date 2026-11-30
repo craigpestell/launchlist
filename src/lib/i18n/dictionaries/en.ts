@@ -10,7 +10,7 @@ const plural = (n: number, one: string, many = `${one}s`) =>
 export const en = {
   languageName: "English",
   site: {
-    title: "LaunchList: Step-by-step business and help guides",
+    title: "Main Street Guides: Step-by-step help for small business owners",
     description: (coverage: string) =>
       `Step-by-step checklists for starting a business ${coverage}, plus quick how-tos for everyday tech and support tasks.`,
     and: "and",
@@ -122,7 +122,7 @@ export const en = {
     label: "Footer",
     guides: (n: number) => plural(n, "guide"),
     allGuides: (n: number) => `All ${plural(n, "guide")}`,
-    site: "LaunchList",
+    site: "Main Street Guides",
     home: "Home",
     account: "Your account",
     privacy: "Privacy",
@@ -135,7 +135,7 @@ export const en = {
     english: "",
   },
   install: {
-    title: "Add LaunchList to your phone",
+    title: "Add Main Street Guides to your phone",
     prompt: "Open your checklist from your home screen like an app.",
     iosShare: "Tap the Share button",
     iosShareEnd: "in the browser toolbar.",
