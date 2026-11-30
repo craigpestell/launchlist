@@ -1,5 +1,5 @@
 ---
-source: 312eb2cc1472
+source: 5eb87e717181
 title: "Revisar los impuestos locales sobre las ventas (no hay impuesto estatal)"
 summary: "Alaska no tiene impuesto estatal sobre las ventas, pero muchas ciudades y boroughs cobran el suyo."
 time: "45–90 minutos"
@@ -28,8 +28,8 @@ Si su negocio está en Alaska, cuente para los $100,000 solo las ventas que env�
 
 ## Comprar inventario para revender
 
-Los proveedores le pedirán un certificado de reventa antes de venderle sin impuesto. Una ciudad o un borough que cobra impuesto sobre las ventas emite el suyo. **Si su negocio está fuera de toda zona con impuesto, puede solicitar un certificado de reventa a la Commission.** La Commission también emite un certificado de revendedor a distancia (remote reseller certificate) para el inventario entregado en una zona miembro donde usted no tiene presencia local. El paso 13 menciona un número estatal de registro del impuesto sobre las ventas. En Alaska, use en su lugar su certificado local o de la Commission.
+Los proveedores le pedirán un certificado de reventa antes de venderle sin impuesto. Una ciudad o un borough que cobra impuesto sobre las ventas emite el suyo. **Si su negocio está fuera de toda zona con impuesto, puede solicitar un certificado de reventa a la Commission.** La Commission también emite un certificado de revendedor a distancia (remote reseller certificate) para el inventario entregado en una zona miembro donde usted no tiene presencia local. El paso 13 trata de las cuentas con proveedores.
 
 ## Vender a otros estados
 
-No tener impuesto estatal sobre las ventas no lo exime de los impuestos de otros estados. El paso 6 explica cuándo sus ventas en línea a otros estados le obligan a pagar su impuesto. Ese paso menciona un permiso del estado de origen. Alaska no tiene uno, así que entiéndalo como referido solo a otros estados.
+No tener impuesto estatal sobre las ventas no lo exime de los impuestos de otros estados. El paso 6 explica cuándo sus ventas en línea a otros estados le obligan a pagar su impuesto.

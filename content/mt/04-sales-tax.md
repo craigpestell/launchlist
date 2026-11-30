@@ -23,7 +23,7 @@ The state does have a few narrow taxes, such as those on lodging and rental vehi
 
 Suppliers in other states often ask for a resale certificate before they will sell to you without their state's sales tax. Montana has no permit number to give them. Instead, the Department of Revenue offers the **Montana Business Registry Resale Certificate.** You fill it in with your Secretary of State business registration number from step 2 and give it to the supplier. Do not send it to the Department of Revenue.
 
-The supplier may accept it but does not have to. Some states, including Washington, may ask for their own form. If a supplier refuses because you have no sales tax permit number, the Department of Revenue asks that the supplier contact it. Step 13 mentions a state sales tax registration number. In Montana, use this certificate and your business registration number instead.
+The supplier may accept it but does not have to. Some states, including Washington, may ask for their own form. If a supplier refuses because you have no sales tax permit number, the Department of Revenue asks that the supplier contact it. Step 13 covers supplier accounts.
 
 ## Local resort taxes
 
@@ -33,6 +33,6 @@ The Department of Revenue lists these places: Red Lodge, Virginia City, West Yel
 
 ## Selling to other states
 
-Having no sales tax at home does not excuse you from other states' taxes. The Department of Revenue notes that a Montana business selling online to buyers in a state that requires online retailers to collect will need to collect and pay that state's tax. Step 6 explains when that starts. That step mentions a Montana permit. There is none, so read it as covering other states only.
+Having no sales tax at home does not excuse you from other states' taxes. The Department of Revenue notes that a Montana business selling online to buyers in a state that requires online retailers to collect will need to collect and pay that state's tax. Step 6 explains when that starts.
 
 Sellers outside Montana have no Montana sales tax to collect on orders shipped here, and there is no sales threshold to watch.
