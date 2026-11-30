@@ -513,7 +513,11 @@
     "country": "US",
     "code": "ND",
     "name": "North Dakota",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-30",
+    "publishedAt": "2026-11-30",
+    "confidence": "high",
+    "note": "Researched 2026-11-30; sales tax permit fee not stated on official pages."
   },
   {
     "id": "us-oh",
