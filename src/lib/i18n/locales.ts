@@ -39,6 +39,17 @@ export function localeTag(locale: Locale, country?: CountryCode): string {
   return c.topics ?? Object.values(c.countries)[0] ?? locale;
 }
 
+/**
+ * The <html lang> for a language's pages: its one regional tag ("fr-CA"), or
+ * the bare language ("es") when it serves several countries' guides, since
+ * the root layout is shared by all of them. English uses "en".
+ */
+export function htmlLang(locale: Locale): string {
+  const c = LOCALES[locale];
+  const tags = new Set([...Object.values(c.countries), ...(c.topics ? [c.topics] : [])]);
+  return tags.size === 1 ? [...tags][0]! : locale;
+}
+
 export const coversCountry = (locale: Locale, country: CountryCode) =>
   Boolean(LOCALES[locale].countries[country]);
 

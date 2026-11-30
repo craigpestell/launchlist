@@ -1,7 +1,7 @@
 import { getLocalizedCoverage, siteDescription } from "@/lib/regions";
 import { SITE_NAME, SITE_URL, siteJsonLd } from "@/lib/seo";
 import { getDictionary } from "@/lib/i18n/dictionary";
-import { DEFAULT_LOCALE, isLocale, localePath, localeTag, locales } from "@/lib/i18n/locales";
+import { DEFAULT_LOCALE, htmlLang, isLocale, localePath, localeTag, locales } from "@/lib/i18n/locales";
 import { getLocalizedTopics } from "@/lib/topics";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { LocaleProvider } from "@/components/LocaleProvider";
@@ -75,7 +75,7 @@ export default async function RootLayout({ children, modal, params }: LayoutProp
   );
   return (
     <html
-      lang={lang === DEFAULT_LOCALE ? "en" : localeTag(lang)}
+      lang={htmlLang(lang)}
       className={`${geistSans.variable} h-full antialiased`}
       suppressHydrationWarning
     >
