@@ -86,8 +86,8 @@ export default async function RootLayout({ children, modal, params }: LayoutProp
         <LocaleProvider locale={lang}>
         <JsonLd data={siteJsonLd(siteDescription(lang), lang)} />
         <header className="border-b border-neutral-200 dark:border-neutral-800">
-          <div className="mx-auto flex max-w-2xl items-center justify-between px-4 py-4">
-            <Link href={localePath(lang, "/")} className="flex items-center gap-2 font-semibold">
+          <div className="mx-auto flex max-w-2xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-4">
+            <Link href={localePath(lang, "/")} className="flex shrink-0 items-center gap-2 font-semibold whitespace-nowrap">
               <Image
                 src="/logo.svg"
                 alt=""
@@ -95,7 +95,7 @@ export default async function RootLayout({ children, modal, params }: LayoutProp
                 height={28}
                 unoptimized
               />
-              LaunchList
+              Main Street Guides
             </Link>
             <div className="flex items-center gap-3">
               <LanguageSwitcher available={available} />

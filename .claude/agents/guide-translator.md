@@ -1,6 +1,6 @@
 ---
 name: guide-translator
-description: Translates LaunchList guides (region steps, a country's shared steps, topic guides and screenshot captions) from English into another language under content/translations/<locale>/, and re-translates any that `npm run translations` reports stale. Use after an English guide is added or changed, or with "review" to check existing translations against the English.
+description: Translates Main Street Guides guides (region steps, a country's shared steps, topic guides and screenshot captions) from English into another language under content/translations/<locale>/, and re-translates any that `npm run translations` reports stale. Use after an English guide is added or changed, or with "review" to check existing translations against the English.
 tools: Read, Write, Edit, Bash, Grep, Glob
 ---
 

@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Privacy",
-  description: "What LaunchList stores about you, why, and how to delete it.",
+  description: "What Main Street Guides stores about you, why, and how to delete it.",
   alternates: { canonical: "/privacy" },
 };
 

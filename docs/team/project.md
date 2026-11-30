@@ -1,10 +1,10 @@
 # Project profile
 
-Every role reads this file first. It holds everything specific to Launchlist, so the shared role agents from [company-kit](https://github.com/craigpestell/company-kit) stay generic. `talent-lead` keeps it current, with `engineering-lead` for the technical sections.
+Every role reads this file first. It holds everything specific to Main Street Guides, so the shared role agents from [company-kit](https://github.com/craigpestell/company-kit) stay generic. `talent-lead` keeps it current, with `engineering-lead` for the technical sections.
 
 ## Product
 
-- **Name:** LaunchList.
+- **Name:** Main Street Guides (renamed from LaunchList on 2026-11-30, when the site moved to mainstreetguides.com).
 - **What it is:** step-by-step checklists for launching and running an online store: a setup guide for each of Canada's 13 provinces and territories (all live) and, from 2026-11-26, US states (in progress), plus topic guides for any store, with annotated screenshots. Anonymous progress stays in the browser; an optional magic-link account syncs it to Postgres.
 - **Owner:** the founder's own product.
 - **Scope:** Canada and the United States, in this one app (founder's decision 2026-11-26, replacing the Canada-only decision of 2026-10-18). Each country's federal and country-wide steps are written and captured once (`content/shared/<country>/`, `guides/capture/shared-<country>/`); regions hold only what differs. Countries are data in `content/countries.json`.
@@ -35,7 +35,7 @@ The content pipeline has its own agents in `.claude/agents/`, run in order per r
 ## Hosting and deploys
 
 - **Host:** Vercel, with Neon Postgres from the Vercel Marketplace. Company skill: `vercel-hosting`.
-- **Production URL:** https://launchlist.bizrocket.ca (a CNAME to Vercel; `APP_URL` is set to it, and the Turnstile widget allows that hostname).
+- **Production URL:** https://mainstreetguides.com (registered on Vercel 2026-11-30; `APP_URL` is set to it, and the Turnstile widget allows that hostname). The old address, https://launchlist.bizrocket.ca, permanently redirects to it.
 - **How a change reaches production:** merge to `main`; Vercel deploys it. PRs get preview URLs. Run `npm run db:migrate` against production before merging a change that needs a new migration.
 - **Rollback:** promote the previous deployment in Vercel, then revert on `main`. Migrations aren't rolled back.
 - **Where secrets live:** Vercel environment variables (`DATABASE_URL`, `RESEND_API_KEY`, `EMAIL_FROM`, Turnstile keys, `ADMIN_EMAIL`, `APP_URL`, `NEXT_PUBLIC_GA_ID`); names in `.env.example`.

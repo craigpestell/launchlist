@@ -7,7 +7,7 @@ const plural = (n: number, one: string, many = `${one}s`) =>
 export const es: Dictionary = {
   languageName: "Español",
   site: {
-    title: "LaunchList: guías paso a paso para negocios y ayuda informática",
+    title: "Main Street Guides: guías paso a paso para negocios y ayuda informática",
     description: (coverage: string) =>
       `Listas de verificación paso a paso para iniciar un negocio ${coverage}, y guías breves para tareas informáticas y de soporte comunes.`,
     and: "y",
@@ -120,7 +120,7 @@ export const es: Dictionary = {
     label: "Pie de página",
     guides: (n: number) => plural(n, "guía"),
     allGuides: (n: number) => `Las ${plural(n, "guía")}`,
-    site: "LaunchList",
+    site: "Main Street Guides",
     home: "Inicio",
     account: "Su cuenta (en inglés)",
     privacy: "Privacidad (en inglés)",
@@ -135,7 +135,7 @@ export const es: Dictionary = {
     english: "Leer en inglés",
   },
   install: {
-    title: "Agregue LaunchList a su teléfono",
+    title: "Agregue Main Street Guides a su teléfono",
     prompt: "Abra su lista desde la pantalla de inicio, como una aplicación.",
     iosShare: "Toque el botón Compartir",
     iosShareEnd: "en la barra de herramientas del navegador.",
