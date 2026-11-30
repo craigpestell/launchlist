@@ -1,7 +1,7 @@
 ---
 jurisdiction: Ohio
 country: US
-researchedAt: 2026-11-26
+researchedAt: 2026-11-30
 confidence: low
 ---
 
@@ -117,6 +117,21 @@ Out of scope for a solo seller with no staff. If hiring: Ohio employer withholdi
 - Vendors brochure on dam.assets.ohio.gov (older edition, $25 fee, used only for "valid until canceled")
 - Search-engine result snippets of https://www.ohiosos.gov/business/business-filing-forms (page itself blocked)
 
+Re-read 2026-11-30: https://tax.ohio.gov/business/sales-and-use-tax
+
 Blocked: ohiosos.gov (pages and PDF forms) and ohiobusinesscentral.gov return a Cloudflare check or 403 to curl and WebFetch. tax.ohio.gov returns 403 to plain curl and 404 to WebFetch, but loads with curl plus browser Accept headers. codes.ohio.gov, lsc.ohio.gov and legislature.ohio.gov time out or refuse connections. franklincountyauditor.com returns Akamai Access Denied. business.ohio.gov, ohio.gov/business and development.ohio.gov business pages returned 404.
+
+## Re-check 2026-11-30 (fee confirmation attempt)
+
+Goal: confirm the $99 LLC fee and the $39 trade name fee on an official page other than ohiosos.gov. No workaround of the ohiosos.gov block was tried.
+
+- codes.ohio.gov (ORC 111.16, 1329.01): curl timed out after 25 seconds with no response, and WebFetch hit its 300-second deadline. **Not reached.**
+- lsc.ohio.gov "2025 state agency fees sos" PDF (Legislative Service Commission fee table, found by search): curl got no response and WebFetch returned connection refused. **Not reached.**
+- business.ohio.gov, gateway.ohio.gov and ohio.gov/business: 404.
+- Web search summaries again give $99 (Form 610) and $39 (Form 534A), and quote ORC 1329.01 as setting a $39 trade name fee. These are search summaries and third-party sites (Justia, formation services), not fetched official pages. **Both fees stay Not confirmed.**
+- tax.ohio.gov/business/sales-and-use-tax re-read 2026-11-30 (curl with browser Accept headers): vendor's license $50 for new applications from April 9, 2025; state rate 5.75%; local add-on up to 3%, combined maximum 8.75%; out-of-state threshold more than $100,000 or 200 or more separate sales. **Unchanged.**
+- CAT, municipal net profit tax, income tax and privacy facts were not re-read in this pass. The privacy and breach-law items remain Not confirmed (codes.ohio.gov unreachable).
+
+Result: held back again. Confidence stays low because the LLC and trade name fees can't be read on any official page reachable by automated fetch. Drafts remain in launchlist-us-notes/ohio-drafts; nothing was published.
 
 This is general information, not legal or tax advice.

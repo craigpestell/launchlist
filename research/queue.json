@@ -529,9 +529,9 @@
     "code": "OH",
     "name": "Ohio",
     "status": "blocked",
-    "researchedAt": "2026-11-26",
+    "researchedAt": "2026-11-30",
     "confidence": "low",
-    "note": "ohiosos.gov blocks automated access; LLC $99 and trade name $39 fees seen only in search snippets. Confirm https://www.ohiosos.gov/business/business-filing-forms in a normal browser, then restore the drafts."
+    "note": "Fees unconfirmed: ohiosos.gov blocked, codes.ohio.gov times out."
   },
   {
     "id": "us-ok",
