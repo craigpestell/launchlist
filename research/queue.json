@@ -227,7 +227,11 @@
     "country": "US",
     "code": "DC",
     "name": "District of Columbia",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-30",
+    "publishedAt": "2026-11-30",
+    "confidence": "medium",
+    "note": "Researched 2026-11-30; sales tax rises to 7% on 2027-10-01; unincorporated business franchise tax not covered by shared step 9; dob.dc.gov blocks automated requests."
   },
   {
     "id": "us-fl",
