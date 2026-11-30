@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CoverageMap } from "@/components/CoverageMap";
+import { MAPS } from "@/lib/maps";
+import { RegionPicker } from "@/components/RegionPicker";
+import { map as northAmerica } from "@/lib/maps/north-america";
 import { getDictionary } from "@/lib/i18n/dictionary";
 import { coveragePhrase } from "@/lib/i18n/content";
 import { localePath, type Locale } from "@/lib/i18n/locales";
@@ -37,9 +40,9 @@ function TopicCards({ topics, locale }: { topics: Topic[]; locale: Locale }) {
 export default async function Home(props: PageProps<"/[lang]">) {
   const { lang: locale } = await props.params;
   const t = getDictionary(locale);
-  // One block per country that has a guide in this language; a country shows
-  // up here, with its map and its coming-soon list, once its first region is
-  // published (and, in another language, translated).
+  // Every country that has a guide in this language; a country shows up here
+  // once its first region is published (and, in another language, translated).
+  // Countries come in content/countries.json order, largest first.
   const coverage = getLocalizedCoverage(locale).map((c) => ({
     ...c,
     available: c.regions
@@ -49,6 +52,9 @@ export default async function Home(props: PageProps<"/[lang]">) {
       .filter((r) => !r.available)
       .sort((a, b) => a.name.localeCompare(b.name, locale)),
   }));
+  const soon = coverage
+    .flatMap((c) => c.soon)
+    .sort((a, b) => a.name.localeCompare(b.name, locale));
   const guideCount = coverage.reduce((n, c) => n + c.available.length, 0);
   const unitWords = [...new Set(coverage.flatMap((c) => c.names.unit.split(` ${t.site.and} `)))];
   const units =
@@ -88,51 +94,55 @@ export default async function Home(props: PageProps<"/[lang]">) {
         </ul>
       </nav>
 
-      <div id="start" className="scroll-mt-6">
-        {coverage.map(({ country, names, regions, available, soon }) => (
-          <section
-            key={country.code}
-            id={`start-${country.slug}`}
-            className="mt-14 scroll-mt-6"
-            aria-labelledby={`start-${country.slug}-heading`}
-          >
-            <h2 id={`start-${country.slug}-heading`} className="text-xl font-semibold">
-              {t.home.startIn(names.in)}
-            </h2>
-            <p className={`mt-1 text-sm ${muted}`}>{t.home.startIntro(names.unit)}</p>
-            <CoverageMap country={country} names={names} regions={regions} locale={locale} />
-            <ul className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3">
-              {available.map((region) => (
-                <li key={region.slug}>
-                  <Link
-                    href={localePath(locale, `/${region.slug}`)}
-                    className="block h-full rounded-lg border border-neutral-200 px-3 py-2 text-sm font-medium transition hover:border-emerald-600 dark:border-neutral-800"
-                  >
-                    {region.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            {soon.length > 0 && (
-              <details className="mt-4">
-                <summary className={`cursor-pointer text-sm ${muted}`}>
-                  {t.home.soonMore(soon.length, names.unit)}
-                </summary>
-                <ul className="mt-3 flex flex-wrap gap-2">
-                  {soon.map((region) => (
-                    <li
-                      key={region.slug}
-                      className="rounded-full bg-neutral-100 px-3 py-1 text-sm text-neutral-600 dark:bg-neutral-900 dark:text-neutral-400"
-                    >
-                      {region.name}
-                    </li>
-                  ))}
-                </ul>
-              </details>
-            )}
-          </section>
-        ))}
-      </div>
+      {guideCount > 0 && (
+        <section id="start" className="mt-14 scroll-mt-6" aria-labelledby="start-heading">
+          <h2 id="start-heading" className="text-xl font-semibold">
+            {t.home.start}
+          </h2>
+          <p className={`mt-1 text-sm ${muted}`}>{t.home.startIntro(units)}</p>
+          <RegionPicker
+            groups={coverage.map((c) => ({
+              code: c.country.code,
+              title: c.names.name,
+              regions: c.available.map((r) => ({
+                slug: r.slug,
+                name: r.name,
+                href: localePath(locale, `/${r.slug}`),
+              })),
+            }))}
+            map={
+              coverage.length > 1 ? (
+                <CoverageMap
+                  names={{ in: where, unit: units }}
+                  regions={coverage.flatMap((c) => c.regions)}
+                  locale={locale}
+                  map={northAmerica}
+                />
+              ) : (
+                coverage.map((c) => (
+                  <CoverageMap
+                    key={c.country.code}
+                    names={c.names}
+                    regions={c.regions}
+                    locale={locale}
+                    map={MAPS[c.country.code]}
+                  />
+                ))
+              )
+            }
+            labels={{
+              find: t.home.find,
+              placeholder: t.home.findPlaceholder,
+              noMatch: t.home.noMatch,
+            }}
+          />
+          {soon.length > 0 && (
+            <p className={`mt-4 text-sm ${muted}`}>
+              {t.home.soonList(soon.map((r) => r.name).join(", "))}
+            </p>
+          )}
+        </section>
+      )}
 
       {business.length > 0 && (
         <section id="run" className="mt-14 scroll-mt-6" aria-labelledby="run-heading">
