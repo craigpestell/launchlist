@@ -1,7 +1,7 @@
 ---
 source: b619bf9dd87f
 title: "Ver qué reemplaza al impuesto sobre las ventas en Delaware (sin impuesto estatal sobre las ventas)"
-summary: "Delaware no tiene permiso de impuesto sobre las ventas, así que vea cómo funciona su impuesto sobre los ingresos brutos y cómo comprar inventario para revender."
+summary: "Delaware no cobra impuesto sobre las ventas; vea cómo funciona su impuesto sobre los ingresos brutos."
 time: "30–60 minutos"
 cost: "En Delaware no existe un permiso de impuesto sobre las ventas (la licencia comercial del paso 2 cubre el impuesto sobre los ingresos brutos)"
 linkLabel: "Delaware Division of Revenue — impuesto sobre los ingresos brutos"

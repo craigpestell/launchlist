@@ -1,7 +1,7 @@
 ---
 source: 312eb2cc1472
 title: "Revisar los impuestos locales sobre las ventas (no hay impuesto estatal)"
-summary: "Alaska no tiene impuesto estatal sobre las ventas, pero muchas ciudades y boroughs cobran el suyo, y las ventas a distancia pasan por una comisión común."
+summary: "Alaska no tiene impuesto estatal sobre las ventas, pero muchas ciudades y boroughs cobran el suyo."
 time: "45–90 minutos"
 cost: "Alaska no tiene permiso estatal de impuesto sobre las ventas (las tarifas locales varían; consulte con su ciudad o borough)"
 linkLabel: "Alaska Remote Seller Sales Tax Commission — guía para vendedores"

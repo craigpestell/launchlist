@@ -1,7 +1,7 @@
 ---
 source: ae3d819046e5
 title: "Obtener su permiso de impuesto sobre las ventas y el uso de Dakota del Norte (5%)"
-summary: "Obtenga un permiso de impuesto sobre las ventas y el uso de la Office of State Tax Commissioner antes de vender productos gravables."
+summary: "Obtenga un permiso de impuesto sobre las ventas de la Office of State Tax Commissioner antes de vender productos gravables."
 time: "30–60 minutos para solicitarlo, unos 30 días antes de abrir"
 cost: "No se indica tarifa (confírmelo al solicitarlo)"
 linkLabel: "Office of State Tax Commissioner — impuesto sobre las ventas y el uso"

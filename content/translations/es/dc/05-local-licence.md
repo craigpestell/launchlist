@@ -1,7 +1,7 @@
 ---
 source: 92d9cb79c75c
 title: "Obtener su Basic Business License de DC"
-summary: "Obtenga una licencia General Business del DLCP en BOSS, después de su permiso para el hogar o el local y una verificación Clean Hands."
+summary: "Obtenga una licencia General Business del DLCP en BOSS, tras su permiso de local y la verificación Clean Hands."
 time: "1–3 horas, más el tiempo del permiso para el hogar o el local"
 cost: "$99 por 2 años o $198 por 4 años, más cargos (visto en noviembre de 2026; confirme la tarifa vigente)"
 linkLabel: "DLCP — preguntas frecuentes sobre la Basic Business License"

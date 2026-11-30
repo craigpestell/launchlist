@@ -1,7 +1,7 @@
 ---
 source: c6270d0feb13
 title: "Obtener su licencia del impuesto sobre las ventas y el uso de Wyoming (4% más el local)"
-summary: "Solicite al Wyoming Department of Revenue una licencia del impuesto sobre las ventas y el uso antes de empezar a vender productos gravables."
+summary: "Solicite al Wyoming Department of Revenue una licencia del impuesto sobre las ventas antes de vender productos gravables."
 time: "30–60 minutos para presentar la solicitud, unas dos semanas para la aprobación"
 cost: "Tarifa de licencia de $60, no reembolsable (visto en noviembre de 2026; confirme la tarifa vigente)"
 linkLabel: "Wyoming Department of Revenue — registro del impuesto sobre las ventas y el uso"

@@ -1,7 +1,7 @@
 ---
 source: 10b3596ea4b6
 title: "Obtener su licencia de impuesto sobre las ventas de Dakota del Sur (4.2%)"
-summary: "Solicite al South Dakota Department of Revenue una licencia gratuita de impuesto sobre las ventas antes de vender productos gravables."
+summary: "Solicite al South Dakota Department of Revenue una licencia gratuita de impuesto sobre las ventas antes de vender."
 time: "30–60 minutos para solicitarla"
 cost: "La licencia no tiene costo (visto en noviembre de 2026; confírmelo al solicitarla)"
 linkLabel: "South Dakota Department of Revenue — impuesto sobre las ventas y el uso"

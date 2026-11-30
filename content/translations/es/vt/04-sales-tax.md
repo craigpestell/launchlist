@@ -1,7 +1,7 @@
 ---
 source: 72c3ce7e7583
 title: "Obtener su licencia de impuesto sobre las ventas y el uso de Vermont (6%)"
-summary: "Abra una Vermont Business Tax Account y obtenga una licencia de impuesto sobre las ventas y el uso antes de empezar a vender productos sujetos a impuestos."
+summary: "Abra una Vermont Business Tax Account y obtenga una licencia de impuesto sobre las ventas antes de vender."
 time: "30–60 minutos para solicitarla en línea"
 cost: "Sin costo (visto en noviembre de 2026; confírmelo con el Vermont Department of Taxes)"
 linkLabel: "Vermont Department of Taxes — primeros pasos con el impuesto sobre las ventas y el uso"

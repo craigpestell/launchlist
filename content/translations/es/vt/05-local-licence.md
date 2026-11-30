@@ -1,7 +1,7 @@
 ---
 source: 95413f9708a6
 title: "Verificar las licencias estatales, de la ciudad y del pueblo"
-summary: "Averigüe si sus productos o su ubicación necesitan una licencia o un permiso además de su licencia de impuesto sobre las ventas y el uso."
+summary: "Averigüe si sus productos o su ubicación necesitan otra licencia o permiso además de la de impuesto sobre las ventas."
 time: "30–60 minutos"
 cost: "Variable según el lugar y el producto (a menudo ninguna para una tienda en línea pequeña)"
 linkLabel: "Vermont Agency of Agriculture, Food and Markets"

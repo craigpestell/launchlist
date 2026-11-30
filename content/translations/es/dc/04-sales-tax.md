@@ -1,7 +1,7 @@
 ---
 source: 3b6a472b260c
 title: "Registrarse para el impuesto sobre las ventas y el uso de DC (6%)"
-summary: "Presente el FR-500 New Business Registration ante la Office of Tax and Revenue de DC antes de empezar a vender productos gravables."
+summary: "Presente el FR-500 New Business Registration ante la Office of Tax and Revenue antes de vender productos gravables."
 time: "30–60 minutos para presentar la solicitud"
 cost: "No se indica ninguna tarifa (confírmelo al solicitarlo)"
 linkLabel: "OTR — registro de negocios nuevos"

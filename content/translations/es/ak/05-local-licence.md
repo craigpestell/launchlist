@@ -1,7 +1,7 @@
 ---
 source: 105911ca9073
 title: "Verificar las licencias estatales, de la ciudad y del borough"
-summary: "Su licencia comercial estatal del paso 2 es la licencia principal, así que revise los endosos para ciertos productos y las reglas de su ciudad y su borough."
+summary: "Su licencia estatal del paso 2 es la principal; revise los endosos y las reglas de su ciudad y su borough."
 time: "1–2 horas"
 cost: "Variable según la ciudad y el borough (consulte con su oficina local)"
 checklist:
