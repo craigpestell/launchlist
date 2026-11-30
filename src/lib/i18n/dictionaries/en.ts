@@ -35,7 +35,6 @@ export const en = {
     helpBlurb: "Everyday tech and support tasks",
     helpIntro:
       "Short how-tos for when a website or support team asks you to do something on your computer or phone.",
-    startIn: (inCountry: string) => `Start a business ${inCountry}`,
     startIntro: (unit: string) =>
       `Register your business, sign up for tax accounts and get the licences you need. Rules differ across ${unit}, so choose where your business will be based.`,
     soon: "Coming soon",
@@ -60,7 +59,10 @@ export const en = {
         summary: "Food safety permits and the extra licences regulated products need.",
       },
     ],
-    soonMore: (n: number, unit: string) => `Coming soon: ${n} more ${unit}`,
+    find: "Find where your business is based",
+    findPlaceholder: "Type a name, like Texas or Ontario",
+    noMatch: "No guide matches “{query}” yet.",
+    soonList: (names: string) => `Coming soon: ${names}.`,
   },
   map: {
     label: (inCountry: string, unit: string) =>

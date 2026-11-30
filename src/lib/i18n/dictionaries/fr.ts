@@ -33,7 +33,6 @@ export const fr: Dictionary = {
     helpBlurb: "Tâches informatiques et de soutien courantes",
     helpIntro:
       "De courts guides pour les moments où un site Web ou un service de soutien vous demande de faire quelque chose sur votre ordinateur ou votre téléphone.",
-    startIn: (inCountry: string) => `Démarrer une entreprise ${inCountry}`,
     startIntro: (unit: string) =>
       `Enregistrez votre entreprise, inscrivez-vous aux comptes fiscaux et obtenez les permis nécessaires. Les règles diffèrent selon les ${unit}, alors choisissez l'endroit où votre entreprise sera établie.`,
     soon: "À venir",
@@ -60,7 +59,10 @@ export const fr: Dictionary = {
           "Permis de salubrité alimentaire et licences supplémentaires pour les produits réglementés.",
       },
     ],
-    soonMore: (n: number, unit: string) => `À venir${nb}: ${n} autres ${unit}`,
+    find: "Trouvez l'endroit où votre entreprise sera établie",
+    findPlaceholder: "Tapez un nom, comme l'Ontario ou le Québec",
+    noMatch: `Aucun guide ne correspond à «${nb}{query}${nb}» pour l'instant.`,
+    soonList: (names: string) => `À venir${nb}: ${names}.`,
   },
   map: {
     label: (inCountry: string, unit: string) =>

@@ -8,7 +8,7 @@ export type CountryMap = {
   /** Font size of the region code drawn on a shaded region, in map units. */
   label: number;
   /** Outline and label position per region code ("BC", "TX"). */
-  shapes: Record<string, { d: string; x: number; y: number }>;
+  shapes: Record<string, { d: string; x: number; y: number; small?: boolean }>;
 };
 
 export const MAPS: Record<CountryCode, CountryMap> = { CA: ca, US: us };

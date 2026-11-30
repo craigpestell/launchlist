@@ -32,9 +32,9 @@ export const es: Dictionary = {
     helpBlurb: "Tareas informáticas y de soporte comunes",
     helpIntro:
       "Guías breves para cuando un sitio web o un equipo de soporte le pide hacer algo en su computadora o su teléfono.",
-    startIn: (inCountry: string) => `Iniciar un negocio ${inCountry}`,
-    startIntro: (unit: string) =>
-      `Registre su negocio, inscríbase en las cuentas de impuestos y obtenga las licencias que necesita. Las reglas cambian según los ${unit}, así que elija dónde tendrá su negocio.`,
+    // Not "según los ${unit}": the units mix genders ("provincias, territorios y estados").
+    startIntro: () =>
+      "Registre su negocio, inscríbase en las cuentas de impuestos y obtenga las licencias que necesita. Las reglas no son iguales en todas partes, así que elija dónde tendrá su negocio.",
     soon: "Próximamente",
     soonIntro: "Otras guías de negocios que estamos preparando a partir de fuentes oficiales del gobierno.",
     upcoming: [
@@ -56,7 +56,10 @@ export const es: Dictionary = {
         summary: "Permisos de seguridad alimentaria y las licencias adicionales de los productos regulados.",
       },
     ],
-    soonMore: (n: number, unit: string) => `Próximamente: ${n} ${unit} más`,
+    find: "Busque dónde tendrá su negocio",
+    findPlaceholder: "Escriba un nombre, como Texas u Ontario",
+    noMatch: "Todavía no hay una guía para “{query}”.",
+    soonList: (names: string) => `Próximamente: ${names}.`,
   },
   map: {
     label: (inCountry: string, unit: string) =>

@@ -1,26 +1,27 @@
-import type { Country } from "@/lib/countries";
-import { MAPS } from "@/lib/maps";
+import type { CountryMap } from "@/lib/maps";
 import { getDictionary } from "@/lib/i18n/dictionary";
 import { localePath, type Locale } from "@/lib/i18n/locales";
 import type { LocalizedRegion } from "@/lib/regions";
 
 type Region = LocalizedRegion;
 
-/** Map of one country; regions with a guide are shaded and link to it. */
+/**
+ * Map of one country (MAPS[code]) or of several drawn together
+ * (maps/north-america); regions with a guide are shaded and link to it.
+ */
 export function CoverageMap({
-  country,
   names,
   regions,
   locale,
+  map,
 }: {
-  country: Country;
-  /** The country's names in this language (countryNames()). */
+  /** What the map covers, in this language: "in Canada", "provinces and territories". */
   names: { in: string; unit: string };
   regions: Region[];
   locale: Locale;
+  map: CountryMap;
 }) {
   const t = getDictionary(locale).map;
-  const map = MAPS[country.code];
   const shape = (r: Region) => map.shapes[r.slug.toUpperCase()];
   const shaped = regions.filter(shape);
   const available = shaped.filter((r) => r.available);
@@ -56,7 +57,7 @@ export function CoverageMap({
             </path>
           </a>
         ))}
-        {available.map((r) => (
+        {available.filter((r) => !shape(r).small).map((r) => (
           <text
             key={r.slug}
             x={shape(r).x}
