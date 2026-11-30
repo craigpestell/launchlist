@@ -216,7 +216,11 @@
     "country": "US",
     "code": "DE",
     "name": "Delaware",
-    "status": "pending"
+    "status": "done",
+    "researchedAt": "2026-11-30",
+    "publishedAt": "2026-11-30",
+    "confidence": "high",
+    "note": "Researched 2026-11-30; no sales tax (gross receipts tax instead); wilmingtonde.gov blocks automated requests; privacy-law threshold drops on 2027-01-01."
   },
   {
     "id": "us-dc",
