@@ -45,6 +45,60 @@
     "capturedAt": "2026-10-17"
   },
   {
+    "region": "ak",
+    "step": "01-structure-and-name",
+    "file": "guides/ak/01-structure-and-name/01.webp",
+    "url": "https://tax.alaska.gov/programs/programs/index.aspx?10001",
+    "alt": "Alaska Department of Revenue personal income tax page with the statement that Alaska does not have an individual income tax highlighted",
+    "caption": "The Department of Revenue confirms Alaska does not have an individual income tax, so your business profit has no state income tax.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "ak",
+    "step": "02-register-business",
+    "file": "guides/ak/02-register-business/01.webp",
+    "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=43.70.030&secEnd=43.70.030",
+    "alt": "Alaska Statutes section 43.70.030 with the $50 a year business license fee highlighted",
+    "caption": "Alaska law sets the state business license fee at $50 a year. Every business needs one, including a sole proprietor.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "ak",
+    "step": "02-register-business",
+    "file": "guides/ak/02-register-business/02.webp",
+    "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=3.16.065&secEnd=3.16.065",
+    "alt": "Alaska Administrative Code 3 AAC 16.065 with the $100 biennial report fee for a domestic limited liability company highlighted",
+    "caption": "An LLC files a biennial report every two years. The regulation sets the fee for an Alaska LLC at $100.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "ak",
+    "step": "04-sales-tax",
+    "file": "guides/ak/04-sales-tax/01.webp",
+    "url": "https://tax.alaska.gov/programs/programs/index.aspx?10002",
+    "alt": "Alaska Department of Revenue sales and use tax page with the statement that the state has no sales and use tax but some local jurisdictions do highlighted",
+    "caption": "The Department of Revenue confirms Alaska has no state sales tax, but some cities and boroughs charge their own.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "ak",
+    "step": "04-sales-tax",
+    "file": "guides/ak/04-sales-tax/02.webp",
+    "url": "https://arsstc.org/business-sellers/",
+    "alt": "Alaska Remote Seller Sales Tax Commission business sellers page with the $100,000 statewide threshold highlighted",
+    "caption": "The Remote Seller Sales Tax Commission says sellers with $100,000 in gross sales into Alaska must register and collect for its members.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "ak",
+    "step": "04-sales-tax",
+    "file": "guides/ak/04-sales-tax/03.webp",
+    "url": "https://arsstc.org/business-sellers/",
+    "alt": "Alaska Remote Seller Sales Tax Commission page with the Alaskan-Based Sellers section open and the resale certificate sentence highlighted",
+    "caption": "Open \"Alaskan-Based Sellers\". A seller outside any taxing area can apply to the Commission for a resale certificate.",
+    "capturedAt": "2026-11-30"
+  },
+  {
     "region": "al",
     "step": "01-structure-and-name",
     "file": "guides/al/01-structure-and-name/01.webp",
@@ -502,6 +556,141 @@
     "alt": "Business.CT.gov Business licenses and permits page with the New Business Checklist link highlighted",
     "caption": "Use the New Business Checklist to see which state licenses a business like yours needs.",
     "capturedAt": "2026-11-27"
+  },
+  {
+    "region": "dc",
+    "step": "01-structure-and-name",
+    "file": "guides/dc/01-structure-and-name/01.webp",
+    "url": "https://dlcp.dc.gov/service/domestic-limited-liability-company",
+    "alt": "DLCP Domestic Limited Liability Company page with the sentence on filing articles of organization highlighted",
+    "caption": "If you are weighing an LLC, read how DLCP says to file the articles of organization.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "dc",
+    "step": "01-structure-and-name",
+    "file": "guides/dc/01-structure-and-name/02.webp",
+    "url": "https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company",
+    "alt": "DLCP Corporations Division fees for limited liability companies with the certificate of organization fee highlighted",
+    "caption": "Check the LLC filing fee and the two-year report fee before you decide.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "dc",
+    "step": "02-register-business",
+    "file": "guides/dc/02-register-business/01.webp",
+    "url": "https://dlcp.dc.gov/service/trade-name",
+    "alt": "DLCP Trade Name page with the definition of a trade name highlighted",
+    "caption": "Check whether your business name counts as a trade name in DC.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "dc",
+    "step": "02-register-business",
+    "file": "guides/dc/02-register-business/02.webp",
+    "url": "https://dlcp.dc.gov/service/trade-name",
+    "alt": "DLCP Trade Name page with the Trade Name Filing Fees section highlighted",
+    "caption": "Note the trade name fee and that it renews every two years by April 1.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "dc",
+    "step": "04-sales-tax",
+    "file": "guides/dc/04-sales-tax/01.webp",
+    "url": "https://otr.cfo.dc.gov/page/new-business-registration",
+    "alt": "OTR New Business Registration page with the FR-500 New Business Registration link highlighted",
+    "caption": "Open the FR-500 New Business Registration on MyTax.DC.gov to get your sales tax account.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "dc",
+    "step": "04-sales-tax",
+    "file": "guides/dc/04-sales-tax/02.webp",
+    "url": "https://otr.cfo.dc.gov/page/new-business-registration",
+    "alt": "OTR New Business Registration page with the sentence on the order of DLCP and OTR registration highlighted",
+    "caption": "Follow OTR's order: DLCP first, then the FR-500, then your business license.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "dc",
+    "step": "05-local-licence",
+    "file": "guides/dc/05-local-licence/01.webp",
+    "url": "https://dlcp.dc.gov/page/business-licensing-faqs",
+    "alt": "DLCP Basic Business License FAQ with the sentence saying General Business licenses go to retail and online retail stores highlighted",
+    "caption": "Read who gets a General Business license, including online retail stores.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "dc",
+    "step": "05-local-licence",
+    "file": "guides/dc/05-local-licence/02.webp",
+    "url": "https://dlcp.dc.gov/page/general-sales-and-services",
+    "alt": "DLCP General Sales and Services page with the 2-year and 4-year license fees highlighted",
+    "caption": "Check the General Business license fee for a 2-year or 4-year license.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "de",
+    "step": "01-structure-and-name",
+    "file": "guides/de/01-structure-and-name/01.webp",
+    "url": "https://onestop.delaware.gov/Start_Structure",
+    "alt": "Delaware One Stop page on forming a business with the sentence on sole proprietors highlighted",
+    "caption": "Read how One Stop describes a sole proprietorship. It is not a legal entity, so there is nothing to form.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "de",
+    "step": "01-structure-and-name",
+    "file": "guides/de/01-structure-and-name/02.webp",
+    "url": "https://corp.delaware.gov/alt-entitytaxinstructions/",
+    "alt": "Delaware Division of Corporations LLC tax page with the $400 annual tax sentence highlighted",
+    "caption": "Compare the yearly cost of an LLC. Every Delaware LLC pays a $400 annual tax, due by June 1.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "de",
+    "step": "02-register-business",
+    "file": "guides/de/02-register-business/01.webp",
+    "url": "https://revenue.delaware.gov/frequently-asked-questions/business-licenses-faqs/",
+    "alt": "Delaware Division of Revenue business license FAQ with the answer on who needs a license highlighted",
+    "caption": "Start with the business license. The Division of Revenue says anyone doing business in Delaware needs one.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "de",
+    "step": "02-register-business",
+    "file": "guides/de/02-register-business/02.webp",
+    "url": "https://onestop.delaware.gov/Operate_TradeNames",
+    "alt": "Delaware One Stop trade name page with the $25 filing fee sentence highlighted",
+    "caption": "If you trade under another name, register it in One Stop. The fee is a one-time $25 per trade name.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "de",
+    "step": "04-sales-tax",
+    "file": "guides/de/04-sales-tax/01.webp",
+    "url": "https://revenue.delaware.gov/frequently-asked-questions/business-licenses-faqs/",
+    "alt": "Delaware Division of Revenue business license FAQ with the sentence saying there is no state sales tax highlighted",
+    "caption": "Delaware has no state sales tax. It taxes the gross receipts of most businesses instead.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "de",
+    "step": "04-sales-tax",
+    "file": "guides/de/04-sales-tax/02.webp",
+    "url": "https://revenue.delaware.gov/frequently-asked-questions/gross-receipts-tax-faqs/",
+    "alt": "Delaware Division of Revenue gross receipts tax FAQ with the answer on goods shipped out of state highlighted",
+    "caption": "Orders you ship to customers outside Delaware are not taxed. Keep proof of each shipment.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "de",
+    "step": "05-local-licence",
+    "file": "guides/de/05-local-licence/01.webp",
+    "url": "https://revenue.delaware.gov/frequently-asked-questions/business-licenses-faqs/",
+    "alt": "Delaware Division of Revenue business license FAQ with the sentence on city and county licenses highlighted",
+    "caption": "Your state license may not be the only one. Your city or county may need its own business license too.",
+    "capturedAt": "2026-11-30"
   },
   {
     "region": "fl",
@@ -1629,6 +1818,69 @@
     "capturedAt": "2026-11-27"
   },
   {
+    "region": "nd",
+    "step": "01-structure-and-name",
+    "file": "guides/nd/01-structure-and-name/01.webp",
+    "url": "https://www.sos.nd.gov/business/business-services/business-structures/sole-proprietorship",
+    "alt": "North Dakota Secretary of State Sole Proprietorship page with the sentence describing a sole proprietorship highlighted",
+    "caption": "Read the Secretary of State's overview of a sole proprietorship, the simplest way to start.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "nd",
+    "step": "01-structure-and-name",
+    "file": "guides/nd/01-structure-and-name/02.webp",
+    "url": "https://www.sos.nd.gov/business/business-services/business-structures/limited-liability-company-llc",
+    "alt": "North Dakota Secretary of State LLC page with the LLC registration fee highlighted",
+    "caption": "If you are weighing an LLC, open Business Limited Liability Company to see the registration and annual report fees.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "nd",
+    "step": "02-register-business",
+    "file": "guides/nd/02-register-business/01.webp",
+    "url": "https://www.sos.nd.gov/business/business-services/register-business",
+    "alt": "North Dakota Secretary of State Register a Business page with the trade name registration sentence highlighted",
+    "caption": "Open Trade Name to see that trade names are registered in the FirstStop Portal and renewed every 5 years.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "nd",
+    "step": "02-register-business",
+    "file": "guides/nd/02-register-business/02.webp",
+    "url": "https://www.sos.nd.gov/business/business-services/maintain-registration",
+    "alt": "North Dakota Secretary of State Maintain Registration page with the annual report timing sentence highlighted",
+    "caption": "If you form an LLC, open Annual Report Deadlines: LLC reports are due November 15, starting the year after you register.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "nd",
+    "step": "04-sales-tax",
+    "file": "guides/nd/04-sales-tax/01.webp",
+    "url": "https://www.tax.nd.gov/sales-and-use-tax",
+    "alt": "North Dakota Office of State Tax Commissioner Sales and Use Tax page with the 5% state rate highlighted",
+    "caption": "The state sales tax rate is 5% for most retail sales; cities and counties can add their own.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "nd",
+    "step": "04-sales-tax",
+    "file": "guides/nd/04-sales-tax/02.webp",
+    "url": "https://www.tax.nd.gov/sales-and-use-tax",
+    "alt": "North Dakota Office of State Tax Commissioner Sales and Use Tax page with the advice to apply 30 days before opening highlighted",
+    "caption": "Open Apply for a Sales and Use Tax Permit: apply in ND TAP 30 days before you open.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "nd",
+    "step": "05-local-licence",
+    "file": "guides/nd/05-local-licence/01.webp",
+    "url": "https://www.sos.nd.gov/business/business-services/start-business",
+    "alt": "North Dakota Secretary of State Start a Business page with the Getting Licensed section's opening sentence highlighted",
+    "caption": "Open Getting Licensed to see the state licenses issued by the Attorney General and the Secretary of State.",
+    "capturedAt": "2026-11-30"
+  },
+  {
     "region": "ne",
     "step": "01-structure-and-name",
     "file": "guides/ne/01-structure-and-name/01.webp",
@@ -2529,6 +2781,78 @@
     "capturedAt": "2026-11-27"
   },
   {
+    "region": "sd",
+    "step": "01-structure-and-name",
+    "file": "guides/sd/01-structure-and-name/01.webp",
+    "url": "https://sdsos.gov/general-information/filing-fees.aspx",
+    "alt": "South Dakota Secretary of State filing fees page with the Domestic Articles of Organization fees highlighted",
+    "caption": "Find Domestic Articles of Organization in the LLC section of the fee table: (1) the online fee and (2) the paper fee.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "sd",
+    "step": "01-structure-and-name",
+    "file": "guides/sd/01-structure-and-name/02.webp",
+    "url": "https://sosenterprise.sd.gov/BusinessServices/Business/NameAvailability.aspx",
+    "alt": "South Dakota Secretary of State business name availability search page with the search form highlighted",
+    "caption": "Search your business name in the Secretary of State's name availability search.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "sd",
+    "step": "01-structure-and-name",
+    "file": "guides/sd/01-structure-and-name/03.webp",
+    "url": "https://dor.sd.gov/individuals/taxes/",
+    "alt": "South Dakota Department of Revenue taxes page with the sentence saying the state has no income tax highlighted",
+    "caption": "Check the Income Tax section. South Dakota does not impose a state income tax.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "sd",
+    "step": "02-register-business",
+    "file": "guides/sd/02-register-business/01.webp",
+    "url": "https://sdsos.gov/general-information/filing-fees.aspx",
+    "alt": "South Dakota Secretary of State filing fees page with the DBA business name registration fee highlighted",
+    "caption": "Find the Register a DBA (Fictitious) Business Name table: (1) the registration fee and (2) the renewal fee.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "sd",
+    "step": "02-register-business",
+    "file": "guides/sd/02-register-business/02.webp",
+    "url": "https://sosenterprise.sd.gov/BusinessServices/Fictitious/FictitiousHome.aspx",
+    "alt": "South Dakota Secretary of State DBA business name services page with the Register a New DBA option highlighted",
+    "caption": "Open DBA business name services and choose Register a New DBA. Renewals are listed below it.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "sd",
+    "step": "04-sales-tax",
+    "file": "guides/sd/04-sales-tax/01.webp",
+    "url": "https://dor.sd.gov/businesses/taxes/sales-use-tax/",
+    "alt": "South Dakota Department of Revenue sales and use tax page with the 4.2% state rate highlighted",
+    "caption": "Check the state rate at the top of the Department of Revenue's sales and use tax page.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "sd",
+    "step": "04-sales-tax",
+    "file": "guides/sd/04-sales-tax/02.webp",
+    "url": "https://dor.sd.gov/businesses/taxes/sales-use-tax/",
+    "alt": "South Dakota Department of Revenue sales and use tax page with the How To Get A License section highlighted",
+    "caption": "Under How To Get A License, open the Tax License Application to apply online.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "sd",
+    "step": "04-sales-tax",
+    "file": "guides/sd/04-sales-tax/03.webp",
+    "url": "https://dor.sd.gov/businesses/taxes/municipal-tax/",
+    "alt": "South Dakota Department of Revenue municipal tax page with the county sales tax starting January 1, 2027 highlighted",
+    "caption": "Note the local taxes: (1) county sales tax from January 1, 2027 and (2) municipal sales tax, generally 1% to 2%.",
+    "capturedAt": "2026-11-30"
+  },
+  {
     "region": "shared-ca",
     "step": "business-number",
     "file": "guides/shared-ca/business-number/01.webp",
@@ -3076,6 +3400,69 @@
     "alt": "Business4WV licenses and permits page with the sentence about local business licenses highlighted",
     "caption": "The state's business site says most cities and counties require a local license or permit. Use its links to contact yours.",
     "capturedAt": "2026-11-28"
+  },
+  {
+    "region": "wy",
+    "step": "01-structure-and-name",
+    "file": "guides/wy/01-structure-and-name/01.webp",
+    "url": "https://sos.wyo.gov/faqs.aspx?root=BUS",
+    "alt": "Wyoming Secretary of State business FAQ with the answer about the $60 annual license tax highlighted",
+    "caption": "Check the yearly cost of an LLC. An LLC with $300,000 or less in Wyoming assets pays a $60 annual license tax.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "wy",
+    "step": "02-register-business",
+    "file": "guides/wy/02-register-business/01.webp",
+    "url": "https://sos.wyo.gov/faqs.aspx?root=BUS",
+    "alt": "Wyoming Secretary of State business FAQ with the answer that registering a DBA name is not mandatory highlighted",
+    "caption": "Read the Secretary of State's answer: registering a trade name (DBA) in Wyoming is optional.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "wy",
+    "step": "02-register-business",
+    "file": "guides/wy/02-register-business/02.webp",
+    "url": "https://sos.wyo.gov/faqs.aspx?root=BUS",
+    "alt": "Wyoming Secretary of State business FAQ with the annual report due date answer highlighted",
+    "caption": "If you form an LLC, its annual report is due on the first day of the month it was formed, every year.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "wy",
+    "step": "04-sales-tax",
+    "file": "guides/wy/04-sales-tax/01.webp",
+    "url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+    "alt": "Wyoming Department of Revenue excise tax FAQ with the answer about the two-step online application highlighted",
+    "caption": "Apply in two steps: open a WYIFS account, then apply for the sales/use tax license on the same system.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "wy",
+    "step": "04-sales-tax",
+    "file": "guides/wy/04-sales-tax/02.webp",
+    "url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+    "alt": "Wyoming Department of Revenue excise tax FAQ with the answer about the statewide 4% rate highlighted",
+    "caption": "The state rate is 4%, and counties can add voter-approved local taxes on top.",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "wy",
+    "step": "04-sales-tax",
+    "file": "guides/wy/04-sales-tax/03.webp",
+    "url": "https://excise-tax-div.wyo.gov/salesuselodging-tax/salesuselodging-registration",
+    "alt": "Wyoming Department of Revenue sales/use tax registration page with the Application - Regular Vendors link highlighted",
+    "caption": "To apply on paper instead, use the Application - Regular Vendors form and include the $60 fee (seen November 2026; confirm current fee).",
+    "capturedAt": "2026-11-30"
+  },
+  {
+    "region": "wy",
+    "step": "05-local-licence",
+    "file": "guides/wy/05-local-licence/01.webp",
+    "url": "https://sos.wyo.gov/faqs.aspx?root=BUS",
+    "alt": "Wyoming Secretary of State business FAQ with the answer about specific business licenses and the city clerk highlighted",
+    "caption": "Ask the clerk's office in the city where you do business which licenses or permits you need.",
+    "capturedAt": "2026-11-30"
   },
   {
     "region": "yt",
