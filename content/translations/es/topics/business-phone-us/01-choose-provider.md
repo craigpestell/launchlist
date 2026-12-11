@@ -1,5 +1,5 @@
 ---
-source: c7f21c7dacf0
+source: fffe0d764dab
 title: Elegir un servicio telefónico gratis
 summary: Elija un servicio gratis para que sus clientes llamen a un número de su negocio en EE. UU. y no a su celular personal.
 time: 15 minutos
@@ -24,8 +24,6 @@ Un número del negocio mantiene privado su celular personal. Va en su sitio web,
 ## Opciones que conviene evitar
 
 **Skype ya no existe.** Microsoft lo retiró en mayo de 2025, y las suscripciones a Skype Number terminaron en mayo de 2026 (visto en noviembre de 2026).
-
-**Fongo Works** da un número gratis solo en Canadá. Los números de EE. UU. son un complemento de pago, así que no es una opción gratis para un negocio en EE. UU. Si su negocio está en Canadá, use la [guía de teléfono para Canadá](/topics/business-phone).
 
 ## Los precios cambian
 
