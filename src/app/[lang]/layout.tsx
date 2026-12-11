@@ -18,6 +18,7 @@ import { AuthNav } from "@/components/AuthNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { InstallPrompt } from "@/components/InstallPrompt";
 import { ThemeToggle } from "@/components/ThemeToggle";
+import { TrackEvents } from "@/components/TrackEvents";
 import "../globals.css";
 
 const geistSans = Geist({
@@ -112,6 +113,7 @@ export default async function RootLayout({ children, modal, params }: LayoutProp
         <SiteFooter locale={lang} />
         </LocaleProvider>
         <Analytics />
+        <TrackEvents />
         <SpeedInsights />
       </body>
       {gaId && <GoogleAnalytics gaId={gaId} />}
