@@ -76,6 +76,8 @@ export function RegionPicker({
               <li key={region.slug} className="break-inside-avoid">
                 <Link
                   href={region.href}
+                  data-region={region.slug}
+                  data-source={searching ? "search" : "list"}
                   className="-mx-2 block rounded-md px-2 py-1.5 font-medium text-emerald-700 transition hover:bg-emerald-50 hover:text-emerald-800 dark:text-emerald-400 dark:hover:bg-emerald-950"
                 >
                   {region.name}

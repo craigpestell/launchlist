@@ -54,7 +54,9 @@ export default function PrivacyPage() {
       <p>
         We use Vercel Web Analytics, which is cookieless, for aggregate page
         views. We also use Google Analytics to understand how visitors find and
-        use the site. Google Analytics sets cookies and receives your IP
+        use the site. Both also count a few clicks: which region you pick,
+        switching language, and following a link to another site (we record
+        only that site&apos;s domain). Google Analytics sets cookies and receives your IP
         address, browser details and the pages you visit; Google describes how
         it handles this data in its{" "}
         <a href="https://policies.google.com/technologies/partner-sites">
