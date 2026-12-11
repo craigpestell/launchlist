@@ -24,8 +24,6 @@ A business number keeps your personal cell private. It goes on your website, inv
 
 **Skype is gone.** Microsoft retired it in May 2025, and Skype Number subscriptions ended in May 2026 (seen November 2026).
 
-**Fongo Works** gives a free number only in Canada. US numbers are a paid add-on, so it isn't a free option for a US business. If your business is in Canada, use the [Canadian phone guide](/topics/business-phone) instead.
-
 ## Prices change
 
 Both services are free today, with paid upgrades. Check each provider's current plan page before you choose.
