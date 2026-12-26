@@ -47,7 +47,7 @@ export function CoverageMap({
             </path>
           ))}
         {available.map((r) => (
-          <a key={r.slug} href={localePath(locale, `/${r.slug}`)} aria-label={r.name} className="group outline-none">
+          <a key={r.slug} href={localePath(locale, `/${r.slug}`)} data-region={r.slug} data-source="map" aria-label={r.name} className="group outline-none">
             <path
               d={shape(r).d}
               className="fill-emerald-600 stroke-white transition-colors group-hover:fill-emerald-700 group-focus-visible:fill-emerald-800 dark:stroke-neutral-950"

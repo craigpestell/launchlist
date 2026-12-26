@@ -41,6 +41,7 @@ export function LanguageSwitcher({
             <a
               href={localePath(l, rest)}
               hrefLang={localeTag(l)}
+              data-language={l}
               lang={localeTag(l)}
               className="font-medium text-neutral-600 hover:underline dark:text-neutral-400"
             >
